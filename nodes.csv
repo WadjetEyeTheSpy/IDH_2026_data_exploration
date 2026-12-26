@@ -1,0 +1,429 @@
+Id,Label,role,pedagogy,n_pedagogies,n_notebooks,pedagogy_group
+"Adams, Henricus Franciscus","Adams, Henricus Franciscus",student,Falconis,1,1,Falconis
+"Allard, Huych","Allard, Huych",engraver,Castri,1,1,Castri
+"Amand, Thomas Josephus","Amand, Thomas Josephus",professor,Lilii,1,1,Lilii
+"Audenaert, Aegidius Franciscus","Audenaert, Aegidius Franciscus",professor,Castri,1,1,Castri
+"Baes, Martin","Baes, Martin",engraver,Falconis,1,1,Falconis
+"Baillij, Joannes Franciscus","Baillij, Joannes Franciscus",professor,Falconis,1,2,Falconis
+"Bardoul, Nicolaus","Bardoul, Nicolaus",professor,Falconis,1,1,Falconis
+"Barjon, Caesarius","Barjon, Caesarius",student,Castri,1,1,Castri
+"Beaucarne, Jacobus Ludovicus","Beaucarne, Jacobus Ludovicus",student,Castri,1,1,Castri
+"Beaucarne, Joannes Baptista","Beaucarne, Joannes Baptista",student,Castri,1,1,Castri
+"Beaucarne, Joannes Franciscus","Beaucarne, Joannes Franciscus",student,Castri,1,3,Castri
+"Becker, Charles","Becker, Charles",engraver,Porci,4,114,multiple
+"Bermyn, Joannes Baptista","Bermyn, Joannes Baptista",professor,Lilii,1,2,Lilii
+"Bernardin, Antonius","Bernardin, Antonius",student,Porci,1,1,Porci
+"Bertram, Ludovicus Alexander","Bertram, Ludovicus Alexander",student,Lilii,1,9,Lilii
+"Bessemers, Michael","Bessemers, Michael",professor,Falconis,1,2,Falconis
+"Billiet, Augustinus","Billiet, Augustinus",student,Lilii,2,6,multiple
+"Birlens, Symon","Birlens, Symon",professor,Castri,1,2,Castri
+"Blanche, Andreas","Blanche, Andreas",professor,Lilii,1,5,Lilii
+"Blendeff, Lambert","Blendeff, Lambert",engraver,Lilii,4,11,multiple
+"Bleuwart, Nicolaus","Bleuwart, Nicolaus",professor,Falconis,1,1,Falconis
+"Blommaert, Franciscus","Blommaert, Franciscus",student,Falconis,1,1,Falconis
+"Boel, Quirin","Boel, Quirin",engraver,Porci,4,19,multiple
+"Bolle, Petrus","Bolle, Petrus",student,Falconis,1,1,Falconis
+"Bolswert, Boëtius Adamsz","Bolswert, Boëtius Adamsz",engraver,Castri,1,3,Castri
+"Bonnart, Jean-Baptiste","Bonnart, Jean-Baptiste",engraver,Lilii,1,1,Lilii
+"Boonen, Petrus","Boonen, Petrus",student,Castri,1,1,Castri
+"Boreux, Joannes Josephus Natalis","Boreux, Joannes Josephus Natalis",student,Porci,1,1,Porci
+"Borghs, Guilielmus","Borghs, Guilielmus",student,Lilii,1,1,Lilii
+"Bosch, Jacobus","Bosch, Jacobus",professor,Castri,1,8,Castri
+"Bossart, Joannes Franciscus","Bossart, Joannes Franciscus",student,Porci,1,1,Porci
+"Boudart, Jacobus","Boudart, Jacobus",professor,Castri,1,1,Castri
+"Bouqueau, Carolus","Bouqueau, Carolus",student,Falconis,1,1,Falconis
+"Bouttats, Frederik","Bouttats, Frederik",engraver,Lilii,3,5,multiple
+"Brabant, Aegidius","Brabant, Aegidius",professor,Lilii,1,1,Lilii
+"Bricoult, Petrus Josephus","Bricoult, Petrus Josephus",student,Falconis,1,1,Falconis
+"Broechem, Eustachius","Broechem, Eustachius",professor,Porci,1,1,Porci
+"Broers, Joannes Guillelmus","Broers, Joannes Guillelmus",student,Porci,1,1,Porci
+"Brongnart, Ogerus","Brongnart, Ogerus",student,Castri,1,1,Castri
+"Brouwers, P. M","Brouwers, P. M",student,Porci,1,1,Porci
+"Brunin, Petrus Josephus","Brunin, Petrus Josephus",student,Falconis,1,1,Falconis
+"Buisserez, Nicolaus Josephus","Buisserez, Nicolaus Josephus",student,Porci,1,1,Porci
+"Bultot, Joannes Baptista","Bultot, Joannes Baptista",professor,Porci,1,2,Porci
+"Bunnen, Ludovicus","Bunnen, Ludovicus",student,Castri,1,1,Castri
+"Chainaie, Hubertus","Chainaie, Hubertus",student,Lilii,1,1,Lilii
+"Chaster, Joannes Baptista","Chaster, Joannes Baptista",student,Falconis,1,1,Falconis
+"Chokier, Jacobus Mathias","Chokier, Jacobus Mathias",professor,Lilii,1,1,Lilii
+"Cinck, Antonius","Cinck, Antonius",professor,Porci,1,3,Porci
+"Claude, Guilielmus","Claude, Guilielmus",student,Castri,1,1,Castri
+"Cocquette, Joannes Baptista","Cocquette, Joannes Baptista",professor,Lilii,1,1,Lilii
+"Coggeman, Simon","Coggeman, Simon",student,Porci,1,2,Porci
+"Colaert, Joannes","Colaert, Joannes",student,Falconis,1,1,Falconis
+"Colins, Antonius","Colins, Antonius",professor,Castri,1,1,Castri
+"Collet, Jacobus","Collet, Jacobus",student,Porci,1,1,Porci
+"Collet, Petrus Jacobus Josephus","Collet, Petrus Jacobus Josephus",student,Lilii,1,1,Lilii
+"Cools, Joannes Baptista","Cools, Joannes Baptista",student,Porci,1,1,Porci
+"Cornet, Hubertus","Cornet, Hubertus",professor,Lilii,1,4,Lilii
+"Corselis, Josephus","Corselis, Josephus",student,Falconis,1,1,Falconis
+"Cox, Balthasar","Cox, Balthasar",student,Lilii,1,1,Lilii
+"Crampen, Henricus","Crampen, Henricus",student,Porci,1,1,Porci
+"Crepy, Louis","Crepy, Louis",engraver,Lilii,1,1,Lilii
+"Cruijt, Jacobus Bernardus","Cruijt, Jacobus Bernardus",student,Falconis,1,2,Falconis
+"Cuisset, Theodorus Franciscus","Cuisset, Theodorus Franciscus",professor,Falconis,1,2,Falconis
+"D'aubioul, Clemens Josephus","D'aubioul, Clemens Josephus",student,Falconis,1,1,Falconis
+"Daco, Leo Josephus","Daco, Leo Josephus",student,Lilii,1,1,Lilii
+"Damaij, Simon Petrus","Damaij, Simon Petrus",student,Lilii,1,1,Lilii
+"Damas, Ignatius","Damas, Ignatius",professor,Lilii,1,3,Lilii
+"Damman, Petrus","Damman, Petrus",professor,Lilii,1,9,Lilii
+"De Decker, Léger Charles","De Decker, Léger Charles",professor,Castri,1,2,Castri
+"De Goes, Carolus","De Goes, Carolus",student,Castri,1,10,Castri
+"De Kock, Laurentius Franciscus","De Kock, Laurentius Franciscus",student,Castri,1,2,Castri
+"De Leuse, Dionius Josephus","De Leuse, Dionius Josephus",student,Lilii,1,1,Lilii
+"De Libotton, Joannes Josephus","De Libotton, Joannes Josephus",student,Porci,1,1,Porci
+"De Moitemont, Nicolaus Josephus Maximilianus","De Moitemont, Nicolaus Josephus Maximilianus",student,Falconis,1,1,Falconis
+"De Noefbourgh, Joannes Franciscus Josephus","De Noefbourgh, Joannes Franciscus Josephus",student,Castri,1,1,Castri
+"De Vries, Ludovicus Josephus","De Vries, Ludovicus Josephus",student,Castri,1,2,Castri
+"Debiefve, Carolus Josephus","Debiefve, Carolus Josephus",student,Porci,1,1,Porci
+"Deboeck, Bernardus Josephus","Deboeck, Bernardus Josephus",student,Lilii,1,1,Lilii
+"Deckers, Gerardus","Deckers, Gerardus",professor,Porci,1,2,Porci
+"Delloye, Joannes","Delloye, Joannes",professor,Castri,1,1,Castri
+"Demarbaix, Carolus Josephus Xaverius","Demarbaix, Carolus Josephus Xaverius",student,Falconis,1,3,Falconis
+"Denique, Petrus Augustinus","Denique, Petrus Augustinus",engraver,Castri,4,49,multiple
+"Desmarets, Ferdinandus Josephus","Desmarets, Ferdinandus Josephus",professor,Castri,1,1,Castri
+"Devisscher, Christophorus","Devisscher, Christophorus",student,Castri,1,2,Castri
+"Dewael, Henricus","Dewael, Henricus",student,Falconis,1,3,Falconis
+"Diepenbeeck, Abraham van","Diepenbeeck, Abraham van",engraver,Lilii,1,1,Lilii
+"Drugman, Josephus","Drugman, Josephus",student,Lilii,1,1,Lilii
+"Du Bois, Natalis","Du Bois, Natalis",professor,Porci,1,3,Porci
+"Du Bois, Nicolas","Du Bois, Nicolas",professor,Porci,1,4,Porci
+"Du Chesne, Andreas","Du Chesne, Andreas",professor,Falconis,1,1,Falconis
+"Dubois, Joannes Laurentius","Dubois, Joannes Laurentius",student,Falconis,1,1,Falconis
+"Dues, Arnoldus Godefridus","Dues, Arnoldus Godefridus",student,Porci,1,4,Porci
+"Duquesne, Robertus Josephus","Duquesne, Robertus Josephus",student,Porci,1,1,Porci
+"During, Joseph","During, Joseph",student,Porci,1,1,Porci
+"Eelkens, Petrus Carolus Josephus","Eelkens, Petrus Carolus Josephus",student,Falconis,1,2,Falconis
+"Eliart, Joannes Baptista","Eliart, Joannes Baptista",student,Falconis,1,2,Falconis
+"Engelbert, Antonius Josephus","Engelbert, Antonius Josephus",professor,Lilii,1,1,Lilii
+"Engelbert, Franciscus Josephus","Engelbert, Franciscus Josephus",professor,Lilii,1,1,Lilii
+"Enoch, Gaspar Jean","Enoch, Gaspar Jean",professor,Castri,1,1,Castri
+"Estievenart, Joannes Baptista","Estievenart, Joannes Baptista",student,Porci,1,1,Porci
+"Eyben, Arnoldus","Eyben, Arnoldus",professor,Porci,1,2,Porci
+"Faes, Cornelius","Faes, Cornelius",professor,Lilii,1,4,Lilii
+"Fery, Martinus","Fery, Martinus",professor,Castri,1,6,Castri
+"Flemalle, Ludovicus","Flemalle, Ludovicus",professor,Castri,1,2,Castri
+"Forgeur, Josephus","Forgeur, Josephus",professor,Lilii,1,11,Lilii
+"Forrette, Joannes Franciscus","Forrette, Joannes Franciscus",student,Lilii,1,1,Lilii
+"Fortune, Nicolaus","Fortune, Nicolaus",professor,Porci,1,3,Porci
+"Francke, Hermannus","Francke, Hermannus",student,Castri,1,1,Castri
+"Froidebize, Matthias","Froidebize, Matthias",professor,Falconis,1,1,Falconis
+"Fruytiers, Lodewyck Joseph","Fruytiers, Lodewyck Joseph",engraver,Falconis,1,1,Falconis
+"Gaethoffs, Joannes Michael","Gaethoffs, Joannes Michael",student,Porci,1,1,Porci
+"Gaiffier, Henricus","Gaiffier, Henricus",professor,Porci,1,1,Porci
+"Galle, Cornelius","Galle, Cornelius",engraver,Castri,2,2,multiple
+"Galle, Joannes","Galle, Joannes",engraver,Porci,2,4,multiple
+"Galle, Theodoor","Galle, Theodoor",engraver,Castri,2,2,multiple
+"Geerts, Tilmannus","Geerts, Tilmannus",student,Castri,1,2,Castri
+"Gelders, Jacobus Josephus Emmanuel","Gelders, Jacobus Josephus Emmanuel",student,Falconis,1,1,Falconis
+"Gerard, Joannes Josephus","Gerard, Joannes Josephus",professor,Porci,1,6,Porci
+"Gheersen, Benedictus Josephus Dijonisius","Gheersen, Benedictus Josephus Dijonisius",student,Lilii,1,2,Lilii
+"Ghenne, Thomas Lambertus","Ghenne, Thomas Lambertus",professor,Falconis,1,2,Falconis
+"Gigault, Carolus Leopoldus Josephus","Gigault, Carolus Leopoldus Josephus",student,Lilii,1,1,Lilii
+"Gijsens, Martinus","Gijsens, Martinus",student,Porci,1,1,Porci
+"Gillieaux, Franciscus","Gillieaux, Franciscus",student,Castri,1,1,Castri
+"Gobbe, Norbertus","Gobbe, Norbertus",student,Porci,1,2,Porci
+"Goffoul, Joannes Baptista","Goffoul, Joannes Baptista",professor,Castri,1,1,Castri
+"Gonzalez, Franciscus Josephus","Gonzalez, Franciscus Josephus",student,Lilii,1,1,Lilii
+"Goronne, Martinus Andreas","Goronne, Martinus Andreas",professor,Lilii,1,1,Lilii
+"Goubau, Eugenius","Goubau, Eugenius",student,Lilii,1,1,Lilii
+"Goudt, Philippus","Goudt, Philippus",professor,Falconis,1,1,Falconis
+"Graven, Franciscus Antonius","Graven, Franciscus Antonius",professor,Lilii,1,3,Lilii
+"Grondel, Judocus Henricus","Grondel, Judocus Henricus",student,Lilii,1,1,Lilii
+"Grosse, Joannes Franciscus","Grosse, Joannes Franciscus",professor,Porci,1,2,Porci
+"Guillielmi, Guillielmus","Guillielmi, Guillielmus",student,Porci,1,1,Porci
+"Haen, Matthias","Haen, Matthias",professor,Lilii,1,1,Lilii
+"Harrewijn, François","Harrewijn, François",engraver,Porci,4,20,multiple
+"Haye, Michael","Haye, Michael",engraver,Castri,4,39,multiple
+"Heijlen, Petrus Josephus","Heijlen, Petrus Josephus",professor,Falconis,1,7,Falconis
+"Henry, Eduardus Josephus Alexander","Henry, Eduardus Josephus Alexander",student,Porci,1,1,Porci
+"Hermans, Antonius","Hermans, Antonius",student,Porci,1,1,Porci
+"Hermans, Carolus","Hermans, Carolus",professor,Falconis,1,3,Falconis
+"Hermans, Thomas","Hermans, Thomas",student,Falconis,1,1,Falconis
+"Hertel, Johann Georg","Hertel, Johann Georg",engraver,Lilii,1,3,Lilii
+"Hoecx, Lambertus","Hoecx, Lambertus",professor,Porci,1,2,Porci
+"Hologne, Guilielmus","Hologne, Guilielmus",student,Falconis,1,1,Falconis
+"Houbraken, Judocus","Houbraken, Judocus",professor,Porci,1,2,Porci
+"Huart, Carolus Dominicus","Huart, Carolus Dominicus",student,Porci,1,1,Porci
+"Huart, Philippus","Huart, Philippus",professor,Porci,1,1,Porci
+"Huens, Joannes","Huens, Joannes",student,Castri,1,1,Castri
+"Huijgen, Thomas","Huijgen, Thomas",student,Porci,1,1,Porci
+"Huleu, Joannes Franciscus Gislenus","Huleu, Joannes Franciscus Gislenus",student,Porci,1,1,Porci
+"Huveners, Joannes Franciscus","Huveners, Joannes Franciscus",student,Lilii,1,1,Lilii
+"Huybrechts, Peeter","Huybrechts, Peeter",engraver,Castri,3,6,multiple
+"Huygens, Gommarus","Huygens, Gommarus",professor,Falconis,1,1,Falconis
+"Hövelman, Johannes Wilhelmus","Hövelman, Johannes Wilhelmus",professor,Castri,1,1,Castri
+"Jacobi, Joannes","Jacobi, Joannes",student,Porci,1,1,Porci
+"Jacquelart, Xavier","Jacquelart, Xavier",student,Porci,1,3,Porci
+"Jacquet, Servatius Josephus","Jacquet, Servatius Josephus",professor,Falconis,1,1,Falconis
+"Janssens, Joannes Bernardus","Janssens, Joannes Bernardus",student,Lilii,1,1,Lilii
+"Jodoigne, Georgius","Jodoigne, Georgius",student,Falconis,1,1,Falconis
+"Jonckers, Antonius Josephus","Jonckers, Antonius Josephus",student,Lilii,1,3,Lilii
+"Ketelers, Augustinus","Ketelers, Augustinus",student,Falconis,1,3,Falconis
+"Lahaye, Franciscus Josephus","Lahaye, Franciscus Josephus",student,Falconis,1,6,Falconis
+"Lambillon, Joannes Josephus","Lambillon, Joannes Josephus",student,Porci,1,2,Porci
+"Lamine, Nicolaus","Lamine, Nicolaus",professor,Castri,1,2,Castri
+"Lauvaux, Joannes","Lauvaux, Joannes",professor,Castri,1,1,Castri
+"Lauwers, Coenraad","Lauwers, Coenraad",engraver,Lilii,1,1,Lilii
+"Lauwkens, Laurentius","Lauwkens, Laurentius",professor,Castri,1,1,Castri
+"Le Comte, Philippus Josephus","Le Comte, Philippus Josephus",student,Falconis,1,1,Falconis
+"Le Febvre, Sismundus","Le Febvre, Sismundus",student,Lilii,1,1,Lilii
+"Le Grand, Carolus","Le Grand, Carolus",student,Porci,1,2,Porci
+"Le Lievre, Joachim","Le Lievre, Joachim",student,Porci,1,1,Porci
+"Le Page, Guilielmus","Le Page, Guilielmus",student,Falconis,1,1,Falconis
+"Lelievre, Josephus","Lelievre, Josephus",student,Porci,1,3,Porci
+"Lengellez, Henricus","Lengellez, Henricus",student,Porci,1,1,Porci
+"Leonardi, Anthonius","Leonardi, Anthonius",student,Castri,1,1,Castri
+"Liebaert, Jean-Baptiste","Liebaert, Jean-Baptiste",professor,Lilii,1,1,Lilii
+"Liebaert, Joannes Baptista","Liebaert, Joannes Baptista",professor,Lilii,1,3,Lilii
+"Lilivelt, Laurentius","Lilivelt, Laurentius",professor,Falconis,1,1,Falconis
+"Limnander, Amandus Benedictus","Limnander, Amandus Benedictus",student,Castri,1,1,Castri
+"Lippens, Joannes Franciscus","Lippens, Joannes Franciscus",professor,Castri,1,1,Castri
+"Lisiers, Norbertus Josephus","Lisiers, Norbertus Josephus",student,Castri,1,2,Castri
+"Lodewijckx, Dominicus Josephus","Lodewijckx, Dominicus Josephus",student,Porci,1,1,Porci
+"Loemans, Arnold","Loemans, Arnold",engraver,Castri,4,20,multiple
+"Lombaert, Joannes","Lombaert, Joannes",student,Castri,1,1,Castri
+"Lommelin, Adriaen","Lommelin, Adriaen",engraver,Castri,2,2,multiple
+"Loncinus, Matthias","Loncinus, Matthias",professor,Castri,1,1,Castri
+"Lunden, Joannes Baptista","Lunden, Joannes Baptista",student,Porci,1,6,Porci
+"Lunden, Joannes Josephus","Lunden, Joannes Josephus",student,Porci,1,6,Porci
+"Magermans, Gaspar","Magermans, Gaspar",professor,Falconis,1,2,Falconis
+"Malderus, Joannes","Malderus, Joannes",professor,Porci,1,3,Porci
+"Mannaij, Joannes Petrus","Mannaij, Joannes Petrus",student,Porci,1,1,Porci
+"Marij, Maximilianus Emmanuel","Marij, Maximilianus Emmanuel",student,Falconis,1,1,Falconis
+"Marselle, Joannes Josephus","Marselle, Joannes Josephus",student,Falconis,1,2,Falconis
+"Martini, Aegidius","Martini, Aegidius",professor,Porci,1,2,Porci
+"Masselis, Guilielmus Judocus","Masselis, Guilielmus Judocus",student,Castri,1,1,Castri
+"Massongne, Joannes","Massongne, Joannes",student,Porci,1,1,Porci
+"Mastelein, Joannes Franciscus","Mastelein, Joannes Franciscus",student,Falconis,1,1,Falconis
+"Meesters, Arnoldus","Meesters, Arnoldus",student,Falconis,1,1,Falconis
+"Meeusen, Adrianus","Meeusen, Adrianus",student,Falconis,1,1,Falconis
+"Mennekens, Arnoldus","Mennekens, Arnoldus",professor,Porci,1,10,Porci
+"Mertens, Joannes Baptista","Mertens, Joannes Baptista",student,Porci,1,1,Porci
+"Mertens, Matthias","Mertens, Matthias",student,Falconis,1,1,Falconis
+"Meuclet, Ph.","Meuclet, Ph.",student,Falconis,1,1,Falconis
+"Meyssen, joannes","Meyssen, joannes",engraver,Lilii,1,1,Lilii
+"Meyssens, Joannes","Meyssens, Joannes",engraver,Lilii,2,2,multiple
+"Michon, Petrus","Michon, Petrus",student,Castri,1,1,Castri
+"Minckelers, Jan-Pieter","Minckelers, Jan-Pieter",professor,Falconis,1,5,Falconis
+"Misonne, Augustus Josephus","Misonne, Augustus Josephus",student,Porci,1,1,Porci
+"Moers, Joannes","Moers, Joannes",student,Lilii,1,1,Lilii
+"Moituyer, Matthaeus","Moituyer, Matthaeus",professor,Castri,1,2,Castri
+"Molyn, Joannes Baptista Josephus","Molyn, Joannes Baptista Josephus",student,Porci,1,1,Porci
+"Mormael, Joannes Baptista","Mormael, Joannes Baptista",student,Porci,1,1,Porci
+"Mottin, Joannes Josephus","Mottin, Joannes Josephus",professor,Falconis,1,4,Falconis
+"Muel, Egidius","Muel, Egidius",professor,Lilii,1,1,Lilii
+"Narez, Ursmarus","Narez, Ursmarus",professor,Porci,1,1,Porci
+"Nys, Petrus Franciscus","Nys, Petrus Franciscus",student,Porci,1,1,Porci
+"Page, Martinus","Page, Martinus",professor,Porci,1,8,Porci
+"Pannecoeck, Hieronimus","Pannecoeck, Hieronimus",student,Falconis,1,1,Falconis
+"Paridanus, Henricus","Paridanus, Henricus",professor,Porci,1,1,Porci
+"Paulus, Joannes","Paulus, Joannes",professor,Porci,1,1,Porci
+"Peeters, Jan","Peeters, Jan",engraver,Lilii,1,1,Lilii
+"Persijn, Aegidius Augustus","Persijn, Aegidius Augustus",student,Castri,1,1,Castri
+"Petit, Hermannus Josephus","Petit, Hermannus Josephus",professor,Falconis,1,3,Falconis
+"Petit-Jean, Gaspar Josephus","Petit-Jean, Gaspar Josephus",student,Porci,1,1,Porci
+"Philippi, Guilielmus","Philippi, Guilielmus",professor,Lilii,1,3,Lilii
+"Piccino, J.","Piccino, J.",engraver,Lilii,1,1,Lilii
+Piermans,Piermans,engraver,Porci,1,1,Porci
+"Pierssens, Joannes Antonius","Pierssens, Joannes Antonius",student,Castri,1,1,Castri
+"Pirmez, Joannes Baptista","Pirmez, Joannes Baptista",student,Castri,1,1,Castri
+"Placeur, Henricus","Placeur, Henricus",student,Lilii,1,1,Lilii
+"Plischart, Maximillianus","Plischart, Maximillianus",student,Lilii,1,1,Lilii
+"Possemier, A.","Possemier, A.",engraver,Castri,1,1,Castri
+"Poullet, Ivo Josephus","Poullet, Ivo Josephus",student,Porci,1,6,Porci
+"Proost, Joannes","Proost, Joannes",student,Lilii,1,1,Lilii
+"Quellinus, Erasmus","Quellinus, Erasmus",engraver,Falconis,1,1,Falconis
+"Quewet, Joannes Josephus","Quewet, Joannes Josephus",student,Porci,1,3,Porci
+"Quisthoudt, Guilielmus","Quisthoudt, Guilielmus",student,Porci,1,1,Porci
+"Radoux, Franciscus","Radoux, Franciscus",student,Falconis,1,1,Falconis
+"Raelen, Hubertus","Raelen, Hubertus",professor,Porci,1,1,Porci
+"Ramoen, Jacobus","Ramoen, Jacobus",student,Porci,1,1,Porci
+"Randaxhe, Joannes Udalricus","Randaxhe, Joannes Udalricus",professor,Castri,1,1,Castri
+"Reijnaerts, Christianus","Reijnaerts, Christianus",student,Falconis,1,1,Falconis
+"Renard, Sebastianus Josephus","Renard, Sebastianus Josephus",student,Porci,1,1,Porci
+"Renardi, Guilielmus","Renardi, Guilielmus",professor,Porci,1,1,Porci
+"Rossi, Carolus Hieronymus Victor","Rossi, Carolus Hieronymus Victor",student,Castri,1,6,Castri
+"Roucourt, Joannes","Roucourt, Joannes",professor,Castri,1,2,Castri
+"Rucholle, Peeter","Rucholle, Peeter",engraver,Porci,3,12,multiple
+"Rucquoy, Michael Josephus","Rucquoy, Michael Josephus",student,Porci,1,1,Porci
+"Ruinet, Ludovicus","Ruinet, Ludovicus",student,Lilii,1,1,Lilii
+"Ryckaert, Petrus","Ryckaert, Petrus",professor,Lilii,1,1,Lilii
+"Salembier, Petrus","Salembier, Petrus",professor,Castri,1,1,Castri
+"Sarens, Guilielmus","Sarens, Guilielmus",professor,Porci,1,1,Porci
+"Sauvage, Joannes Petrus","Sauvage, Joannes Petrus",professor,Falconis,1,8,Falconis
+"Schadaeus, Joannes","Schadaeus, Joannes",professor,Porci,1,1,Porci
+"Schandelius, Tilmannus","Schandelius, Tilmannus",student,Castri,1,1,Castri
+"Scheppers, Joannes","Scheppers, Joannes",student,Castri,1,4,Castri
+"Scheppers, Joannes Baptista","Scheppers, Joannes Baptista",professor,Porci,1,3,Porci
+"Schiets, Judocus","Schiets, Judocus",professor,Castri,1,1,Castri
+"Schruers, Joannes Cyprianus","Schruers, Joannes Cyprianus",student,Falconis,1,3,Falconis
+"Seiger, Joannes Ferdinandus","Seiger, Joannes Ferdinandus",student,Falconis,1,1,Falconis
+"Sentelet, Joannes Ferdinandus","Sentelet, Joannes Ferdinandus",professor,Lilii,1,1,Lilii
+"Servatii, Simon","Servatii, Simon",professor,Porci,1,1,Porci
+"Sillevoorts, Joannes","Sillevoorts, Joannes",student,Falconis,1,1,Falconis
+"Simons, Antonius","Simons, Antonius",professor,Porci,1,5,Porci
+"Sirjacob, Joannes Baptista","Sirjacob, Joannes Baptista",student,Porci,1,4,Porci
+"Smeisters, Wilhelmus","Smeisters, Wilhelmus",student,Porci,1,1,Porci
+"Snellaerts, Dominicus","Snellaerts, Dominicus",professor,Falconis,1,1,Falconis
+"Souppart, Joannes Bernardus","Souppart, Joannes Bernardus",student,Lilii,1,1,Lilii
+"Sproclants, Joannes Libertus","Sproclants, Joannes Libertus",student,Falconis,1,1,Falconis
+"Stalon, Joannes Franciscus","Stalon, Joannes Franciscus",student,Falconis,1,1,Falconis
+"Stapleaux, Hendricus","Stapleaux, Hendricus",student,Lilii,1,1,Lilii
+"Stas, Joannes","Stas, Joannes",student,Porci,1,2,Porci
+"Staumont, Andreas Josephus","Staumont, Andreas Josephus",student,Castri,1,1,Castri
+"Staumont, Remigius Franciscus","Staumont, Remigius Franciscus",student,Castri,1,1,Castri
+"Steijart, Jacobus","Steijart, Jacobus",student,Porci,1,1,Porci
+"Sterpin, Lambertus Antonius","Sterpin, Lambertus Antonius",student,Porci,1,1,Porci
+"Stevenart, Joannes Baptista","Stevenart, Joannes Baptista",student,Porci,1,1,Porci
+"Stevenot, Joannes","Stevenot, Joannes",professor,Porci,1,2,Porci
+"Steyaert, Martin","Steyaert, Martin",professor,Falconis,1,1,Falconis
+"Stienon, Lambertus Josephus","Stienon, Lambertus Josephus",student,Lilii,1,1,Lilii
+"Stockmans, Sebastianus","Stockmans, Sebastianus",professor,Lilii,1,2,Lilii
+"Stoffels, Adamus","Stoffels, Adamus",professor,Porci,1,1,Porci
+"Stoupy, Joannes Franciscus","Stoupy, Joannes Franciscus",professor,Lilii,1,1,Lilii
+"Swillens, Martinus","Swillens, Martinus",student,Porci,1,1,Porci
+"T'Sas, Cornelius","T'Sas, Cornelius",professor,Castri,1,1,Castri
+"Taijmont, Vincentius","Taijmont, Vincentius",student,Castri,1,1,Castri
+"Tambuyser, Servatius","Tambuyser, Servatius",professor,Castri,1,2,Castri
+"Thibaut, Sebastianus","Thibaut, Sebastianus",professor,Castri,1,3,Castri
+"Thijsbaert, Franciscus Joannes","Thijsbaert, Franciscus Joannes",professor,Castri,1,1,Castri
+"Thomas, Jan","Thomas, Jan",engraver,Falconis,2,2,multiple
+"Tielemans, H.","Tielemans, H.",engraver,Castri,2,2,multiple
+"Tilman, Henricus Jacobus Josephus","Tilman, Henricus Jacobus Josephus",student,Falconis,1,1,Falconis
+"Timmermans, Petrus","Timmermans, Petrus",professor,Castri,1,1,Castri
+"Ullens, Gaspar","Ullens, Gaspar",student,Falconis,1,2,Falconis
+"Vaes, Lambertus","Vaes, Lambertus",student,Falconis,1,1,Falconis
+"Valdor, Joannes","Valdor, Joannes",engraver,Porci,1,1,Porci
+"Van Aerschot, Michael","Van Aerschot, Michael",student,Falconis,1,2,Falconis
+"Van Audenrode, Petrus","Van Audenrode, Petrus",professor,Porci,1,1,Porci
+"Van Audenrode, Petrus Franciscus","Van Audenrode, Petrus Franciscus",professor,Porci,1,5,Porci
+"Van Esse, Joannes","Van Esse, Joannes",student,Falconis,1,1,Falconis
+"Van Gameren, Henricus Gabriël","Van Gameren, Henricus Gabriël",professor,Castri,1,2,Castri
+"Van Horick, Andreas","Van Horick, Andreas",professor,Castri,1,1,Castri
+"Van Nuffel, Joannes","Van Nuffel, Joannes",student,Porci,1,1,Porci
+"Van Peteghem, Joannes Guilielmus","Van Peteghem, Joannes Guilielmus",professor,Porci,1,1,Porci
+"Van Tieghem, Petrus Josephus","Van Tieghem, Petrus Josephus",professor,Falconis,1,1,Falconis
+"Van Vergelo, Philippus","Van Vergelo, Philippus",student,Porci,1,1,Porci
+"Van Vianen, Franciscus","Van Vianen, Franciscus",professor,Falconis,1,2,Falconis
+"Van Vianen, Matthaeus","Van Vianen, Matthaeus",professor,Falconis,1,1,Falconis
+"Van Waes, Jacobus","Van Waes, Jacobus",professor,Falconis,1,2,Falconis
+"Van Wijckersloot, Cornelius","Van Wijckersloot, Cornelius",student,Porci,1,2,Porci
+"Van den Gheyn, Emmanuel Balthasar","Van den Gheyn, Emmanuel Balthasar",professor,Castri,1,4,Castri
+"Van der Linden, Petrus Bernardus","Van der Linden, Petrus Bernardus",professor,Porci,1,4,Porci
+"Van der Stucken, Petrus Celestinus","Van der Stucken, Petrus Celestinus",student,Porci,1,1,Porci
+"Vande Cruys, Sebastianus","Vande Cruys, Sebastianus",professor,Castri,1,1,Castri
+"Vanden Kerckhoven, Daniel","Vanden Kerckhoven, Daniel",student,Porci,1,1,Porci
+"Vandeneede, Marcus Antonius","Vandeneede, Marcus Antonius",student,Falconis,1,1,Falconis
+"Vandepoele, Josephus Robertus","Vandepoele, Josephus Robertus",student,Lilii,1,1,Lilii
+"Vanderheeren, Bernardus","Vanderheeren, Bernardus",student,Lilii,1,2,Lilii
+"Vanderlinde, Joannes","Vanderlinde, Joannes",student,Porci,1,1,Porci
+"Verberght, Joannes Franciscus","Verberght, Joannes Franciscus",professor,Porci,1,2,Porci
+"Verbois, Carolus Alexander","Verbois, Carolus Alexander",professor,Lilii,1,1,Lilii
+"Verdonck, Martinus","Verdonck, Martinus",student,Castri,1,3,Castri
+"Verherent, Antonius","Verherent, Antonius",student,Porci,1,1,Porci
+"Verheyden, Engelbertus","Verheyden, Engelbertus",professor,Castri,1,11,Castri
+"Verhoeven, Joannes","Verhoeven, Joannes",engraver,Porci,4,35,multiple
+"Verhulst, Petrus Josephus","Verhulst, Petrus Josephus",student,Porci,1,3,Porci
+"Verlaine, Carolus","Verlaine, Carolus",professor,Porci,1,4,Porci
+"Verlat, Mattheus","Verlat, Mattheus",professor,Porci,1,5,Porci
+"Verspecht, Henricus","Verspecht, Henricus",student,Falconis,1,1,Falconis
+"Vincent, Lambertus","Vincent, Lambertus",professor,Falconis,1,4,Falconis
+"Vrammout, Petrus Josephus","Vrammout, Petrus Josephus",professor,Lilii,1,5,Lilii
+Wagemaeckers Abrahamus,Wagemaeckers Abrahamus,student,Castri,1,1,Castri
+"Walkiers, Petrus Jacobus Franciscus","Walkiers, Petrus Jacobus Franciscus",student,Porci,1,3,Porci
+"Wandre, Philippus","Wandre, Philippus",student,Lilii,1,1,Lilii
+"Warmans, Coenraad","Warmans, Coenraad",engraver,Lilii,1,1,Lilii
+"Watier, Petrus","Watier, Petrus",student,Porci,1,1,Porci
+"Wauckier, Joannes Baptista","Wauckier, Joannes Baptista",professor,Lilii,1,2,Lilii
+"Waumans, Coenraad","Waumans, Coenraad",engraver,Porci,1,1,Porci
+"Wauters, Gisbertus","Wauters, Gisbertus",student,Castri,1,1,Castri
+"Wautier, Carolus Georgius","Wautier, Carolus Georgius",student,Porci,1,1,Porci
+"Werici, Deodatus","Werici, Deodatus",professor,Lilii,1,1,Lilii
+"Werpin, Henricus","Werpin, Henricus",professor,Falconis,1,3,Falconis
+Wibert,Wibert,professor,Porci,1,1,Porci
+"Wierix, Hieronymus","Wierix, Hieronymus",engraver,Porci,1,1,Porci
+"Willems, Guilielmus","Willems, Guilielmus",student,Lilii,1,1,Lilii
+"Wouters, Joannes","Wouters, Joannes",student,Porci,1,1,Porci
+"Wustenraedt, Adrianus","Wustenraedt, Adrianus",student,Porci,1,2,Porci
+"Wuyts, Petrus","Wuyts, Petrus",professor,Porci,1,7,Porci
+"Wyckmans, François","Wyckmans, François",engraver,Castri,4,12,multiple
+"Xhignesse, Antonius Josephus","Xhignesse, Antonius Josephus",student,Porci,1,1,Porci
+"Yernaux, Franciscus","Yernaux, Franciscus",student,Porci,1,1,Porci
+"Yernaux, Ingelbertus","Yernaux, Ingelbertus",student,Porci,1,1,Porci
+"Zagers, Cornelius","Zagers, Cornelius",professor,Castri,1,1,Castri
+"Zaman, Joannes Franciscus","Zaman, Joannes Franciscus",professor,Lilii,1,6,Lilii
+"ab Angelis, Guilielmus","ab Angelis, Guilielmus",professor,Porci,1,1,Porci
+"de Backer, Ludovicus","de Backer, Ludovicus",student,Castri,1,1,Castri
+"de Blanckart, Franciscus Theodoricus","de Blanckart, Franciscus Theodoricus",student,Castri,1,1,Castri
+"de Brienen, Carolus Maximilianus","de Brienen, Carolus Maximilianus",student,Falconis,1,1,Falconis
+"de Bundele, Johannes","de Bundele, Johannes",student,Castri,1,1,Castri
+"de Fode, Jacobus","de Fode, Jacobus",student,Porci,1,1,Porci
+"de Gosen, Hieronymus Iacobus","de Gosen, Hieronymus Iacobus",engraver,Porci,4,14,multiple
+"de His, Carolus","de His, Carolus",student,Lilii,1,1,Lilii
+"de Hollander, Gaspar","de Hollander, Gaspar",engraver,Lilii,4,8,multiple
+"de Huesden, Anthonius","de Huesden, Anthonius",professor,Castri,1,1,Castri
+"de Jode, Pieter","de Jode, Pieter",engraver,Lilii,3,6,multiple
+"de Laudnoys, Nicolaus","de Laudnoys, Nicolaus",student,Lilii,1,1,Lilii
+"de Lerze, Anthonius","de Lerze, Anthonius",student,Porci,1,1,Porci
+"de Leu, Thomas","de Leu, Thomas",engraver,Castri,1,1,Castri
+"de Leuze, Joannes Ludovicus","de Leuze, Joannes Ludovicus",student,Porci,1,1,Porci
+"de Loen, Johannes","de Loen, Johannes",professor,Castri,1,1,Castri
+"de Mallery, Charles","de Mallery, Charles",engraver,Castri,1,1,Castri
+"de Meezemaker, Josephus Martinus Antonius","de Meezemaker, Josephus Martinus Antonius",professor,Lilii,1,2,Lilii
+"de Meulder, Franciscus","de Meulder, Franciscus",student,Lilii,1,2,Lilii
+"de Molder, Petrus","de Molder, Petrus",student,Falconis,1,1,Falconis
+"de Neve, Adrianus","de Neve, Adrianus",professor,Porci,1,2,Porci
+"de Nison, Remigius Josephus","de Nison, Remigius Josephus",student,Porci,1,5,Porci
+"de Novilia, Robertus","de Novilia, Robertus",professor,Falconis,1,3,Falconis
+"de Passe, Crispijn","de Passe, Crispijn",engraver,Falconis,2,4,multiple
+"de Ponthier, Joannes Lambertus","de Ponthier, Joannes Lambertus",student,Porci,1,1,Porci
+"de Quareux, Gerardus Josephus","de Quareux, Gerardus Josephus",professor,Castri,1,3,Castri
+"de Smet, Laurentius","de Smet, Laurentius",professor,Castri,1,1,Castri
+"de Villegas, Franciscus","de Villegas, Franciscus",student,Porci,1,1,Porci
+"de Wael, Jacobus","de Wael, Jacobus",student,Porci,1,1,Porci
+"de Wauldret, Philippus C.","de Wauldret, Philippus C.",student,Lilii,1,1,Lilii
+"de Wees, N.","de Wees, N.",engraver,Lilii,2,2,multiple
+"du Bois, Philippus","du Bois, Philippus",student,Lilii,1,1,Lilii
+"du Mont, Joannes","du Mont, Joannes",student,Castri,1,2,Castri
+"le Roy, Jacques","le Roy, Jacques",engraver,Lilii,1,1,Lilii
+"van Alphen, Antonius","van Alphen, Antonius",student,Castri,1,1,Castri
+"van Anderwerelt, Joannes","van Anderwerelt, Joannes",student,Falconis,1,1,Falconis
+"van Beynen, Waltherus","van Beynen, Waltherus",student,Porci,1,1,Porci
+"van Billoen, Philippus","van Billoen, Philippus",professor,Falconis,1,3,Falconis
+"van Bommel, Cornelius","van Bommel, Cornelius",student,Castri,1,1,Castri
+"van Broeckhoven, Guilielmus","van Broeckhoven, Guilielmus",student,Porci,1,1,Porci
+"van Cantelbeke, Henricus Joannes","van Cantelbeke, Henricus Joannes",student,Lilii,1,7,Lilii
+"van Colen, Ludovicus","van Colen, Ludovicus",student,Falconis,1,2,Falconis
+"van Cutsem, Guilielmus","van Cutsem, Guilielmus",professor,Lilii,1,3,Lilii
+"van Damme, Joannes","van Damme, Joannes",professor,Castri,1,7,Castri
+"van Dyck, Joannes","van Dyck, Joannes",student,Porci,1,1,Porci
+"van Geest, Joannes","van Geest, Joannes",student,Porci,1,1,Porci
+"van Ginderthalen, Philippus","van Ginderthalen, Philippus",student,Castri,1,2,Castri
+"van Goirle, Gaspar","van Goirle, Gaspar",professor,Castri,1,2,Castri
+"van Haecht, Joannes","van Haecht, Joannes",professor,Falconis,1,4,Falconis
+"van Hamont, Christianus","van Hamont, Christianus",professor,Porci,1,3,Porci
+"van Hamont, Joannes Guilielmus","van Hamont, Joannes Guilielmus",professor,Porci,1,2,Porci
+"van Henis, Henricus Joannes","van Henis, Henricus Joannes",student,Porci,1,1,Porci
+"van Houthem, Joannes","van Houthem, Joannes",student,Falconis,1,2,Falconis
+"van Kampen, Guilielmus","van Kampen, Guilielmus",student,Castri,1,1,Castri
+"van Kessel, Petrus Franciscus","van Kessel, Petrus Franciscus",professor,Porci,1,2,Porci
+"van Leempoel, Willem Walric","van Leempoel, Willem Walric",professor,Porci,1,6,Porci
+"van Lisebetten, Peter","van Lisebetten, Peter",engraver,Falconis,1,1,Falconis
+"van Lissum, Ignatius","van Lissum, Ignatius",student,Castri,1,1,Castri
+"van Meldert, Joannes Josephus","van Meldert, Joannes Josephus",student,Porci,1,1,Porci
+"van Merlen, Theodor Joannes","van Merlen, Theodor Joannes",engraver,Lilii,4,8,multiple
+"van Muijsen, Aegidius","van Muijsen, Aegidius",student,Porci,1,2,Porci
+"van Overloop, Benedictus","van Overloop, Benedictus",student,Castri,1,1,Castri
+"van Parijs, Joannes Emmanuel","van Parijs, Joannes Emmanuel",student,Lilii,1,1,Lilii
+"van Riethoven, Cornelius","van Riethoven, Cornelius",student,Castri,1,1,Castri
+"van Schoor, Dionisius","van Schoor, Dionisius",student,Lilii,1,1,Lilii
+"van Spoelberch, Joannes Henricus Josephus","van Spoelberch, Joannes Henricus Josephus",student,Lilii,1,1,Lilii
+"van Winde, Henricus","van Winde, Henricus",student,Lilii,1,1,Lilii
+"van Zandycke, Franciscus","van Zandycke, Franciscus",student,Lilii,1,4,Lilii
+"van den Biesche, Michael","van den Biesche, Michael",student,Porci,1,1,Porci
+"van den Hove, Joannes","van den Hove, Joannes",professor,Castri,1,4,Castri
+"van der Goos, Alexander","van der Goos, Alexander",student,Lilii,1,1,Lilii
+"van der Masen, Gerardus","van der Masen, Gerardus",student,Castri,1,2,Castri
+"van der Meersche, Franciscus","van der Meersche, Franciscus",student,Porci,1,1,Porci
+"van der Meren, Franciscus","van der Meren, Franciscus",student,Porci,1,1,Porci

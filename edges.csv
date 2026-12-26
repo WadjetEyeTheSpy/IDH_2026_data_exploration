@@ -1,0 +1,1345 @@
+Source,Target,Weight,Type
+"Becker, Charles","Denique, Petrus Augustinus",15,Undirected
+"Denique, Petrus Augustinus","Harrewijn, François",14,Undirected
+"Haye, Michael","Loemans, Arnold",12,Undirected
+"Boel, Quirin","de Gosen, Hieronymus Iacobus",11,Undirected
+"Denique, Petrus Augustinus","Verhoeven, Joannes",10,Undirected
+"Becker, Charles","Verheyden, Engelbertus",9,Undirected
+"Loemans, Arnold","Wyckmans, François",9,Undirected
+"Becker, Charles","Harrewijn, François",8,Undirected
+"Damman, Petrus","van Cantelbeke, Henricus Joannes",7,Undirected
+"Blendeff, Lambert","Haye, Michael",7,Undirected
+"Haye, Michael","Huybrechts, Peeter",6,Undirected
+"Becker, Charles","Verhoeven, Joannes",6,Undirected
+"Lunden, Joannes Baptista","Lunden, Joannes Josephus",6,Undirected
+"Denique, Petrus Augustinus","Verheyden, Engelbertus",6,Undirected
+"Haye, Michael","Wyckmans, François",6,Undirected
+"Harrewijn, François","Verhoeven, Joannes",5,Undirected
+"Page, Martinus","Verhoeven, Joannes",5,Undirected
+"Becker, Charles","Bertram, Ludovicus Alexander",5,Undirected
+"Damman, Petrus","Haye, Michael",5,Undirected
+"Haye, Michael","de Hollander, Gaspar",5,Undirected
+"Haye, Michael","van Cantelbeke, Henricus Joannes",5,Undirected
+"Haye, Michael","van Merlen, Theodor Joannes",5,Undirected
+"Becker, Charles","Bosch, Jacobus",5,Undirected
+"Bosch, Jacobus","Verheyden, Engelbertus",5,Undirected
+"Blendeff, Lambert","Loemans, Arnold",5,Undirected
+"Mennekens, Arnoldus","Rucholle, Peeter",5,Undirected
+"Becker, Charles","Forgeur, Josephus",5,Undirected
+"Denique, Petrus Augustinus","Haye, Michael",5,Undirected
+"Boel, Quirin","Rucholle, Peeter",5,Undirected
+"Rucholle, Peeter","de Gosen, Hieronymus Iacobus",5,Undirected
+"Denique, Petrus Augustinus","Page, Martinus",5,Undirected
+"Becker, Charles","Rossi, Carolus Hieronymus Victor",5,Undirected
+"Becker, Charles","Heijlen, Petrus Josephus",4,Undirected
+"Becker, Charles","Sauvage, Joannes Petrus",4,Undirected
+"Damman, Petrus","Faes, Cornelius",4,Undirected
+"Damman, Petrus","de Hollander, Gaspar",4,Undirected
+"Faes, Cornelius","van Cantelbeke, Henricus Joannes",4,Undirected
+"Verhoeven, Joannes","de Gosen, Hieronymus Iacobus",4,Undirected
+"de Hollander, Gaspar","van Cantelbeke, Henricus Joannes",4,Undirected
+"de Hollander, Gaspar","van Merlen, Theodor Joannes",4,Undirected
+"Boel, Quirin","Haye, Michael",4,Undirected
+"Boel, Quirin","Loemans, Arnold",4,Undirected
+"Denique, Petrus Augustinus","Heijlen, Petrus Josephus",4,Undirected
+"Du Bois, Nicolas","Mennekens, Arnoldus",4,Undirected
+"Becker, Charles","Sirjacob, Joannes Baptista",4,Undirected
+"Forgeur, Josephus","Vrammout, Petrus Josephus",4,Undirected
+"Denique, Petrus Augustinus","Forgeur, Josephus",4,Undirected
+"Blendeff, Lambert","Denique, Petrus Augustinus",4,Undirected
+"Becker, Charles","Lahaye, Franciscus Josephus",4,Undirected
+"Denique, Petrus Augustinus","Rossi, Carolus Hieronymus Victor",4,Undirected
+"Rossi, Carolus Hieronymus Victor","Verheyden, Engelbertus",4,Undirected
+"Becker, Charles","Fery, Martinus",4,Undirected
+"Billiet, Augustinus","van Zandycke, Franciscus",4,Undirected
+"de Hollander, Gaspar","de Jode, Pieter",3,Undirected
+"Heijlen, Petrus Josephus","Sauvage, Joannes Petrus",3,Undirected
+"Verhoeven, Joannes","van Hamont, Christianus",3,Undirected
+"Bertram, Ludovicus Alexander","Hertel, Johann Georg",3,Undirected
+"Galle, Joannes","van Merlen, Theodor Joannes",3,Undirected
+"Loemans, Arnold","Verhoeven, Joannes",3,Undirected
+"Faes, Cornelius","Haye, Michael",3,Undirected
+"Haye, Michael","Verhoeven, Joannes",3,Undirected
+"Haye, Michael","de Gosen, Hieronymus Iacobus",3,Undirected
+"de Gosen, Hieronymus Iacobus","de Hollander, Gaspar",3,Undirected
+"de Gosen, Hieronymus Iacobus","van Merlen, Theodor Joannes",3,Undirected
+"Damman, Petrus","de Jode, Pieter",3,Undirected
+"de Jode, Pieter","van Cantelbeke, Henricus Joannes",3,Undirected
+"Blanche, Andreas","Damman, Petrus",3,Undirected
+"Blanche, Andreas","Haye, Michael",3,Undirected
+"Blanche, Andreas","van Cantelbeke, Henricus Joannes",3,Undirected
+"Blendeff, Lambert","Boel, Quirin",3,Undirected
+"Boel, Quirin","Bouttats, Frederik",3,Undirected
+"Bouttats, Frederik","van Merlen, Theodor Joannes",3,Undirected
+"Galle, Joannes","Wyckmans, François",3,Undirected
+"Boel, Quirin","Mennekens, Arnoldus",3,Undirected
+"Boel, Quirin","Wyckmans, François",3,Undirected
+"Becker, Charles","Quewet, Joannes Josephus",3,Undirected
+"Becker, Charles","Simons, Antonius",3,Undirected
+"Becker, Charles","Lunden, Joannes Baptista",3,Undirected
+"Becker, Charles","Lunden, Joannes Josephus",3,Undirected
+"Becker, Charles","Poullet, Ivo Josephus",3,Undirected
+"Becker, Charles","van Leempoel, Willem Walric",3,Undirected
+"Forgeur, Josephus","Jonckers, Antonius Josephus",3,Undirected
+"Jonckers, Antonius Josephus","Vrammout, Petrus Josephus",3,Undirected
+"Becker, Charles","Vrammout, Petrus Josephus",3,Undirected
+"Becker, Charles","Van den Gheyn, Emmanuel Balthasar",3,Undirected
+"Becker, Charles","Van Audenrode, Petrus Franciscus",3,Undirected
+"Boel, Quirin","Verhoeven, Joannes",3,Undirected
+"Thibaut, Sebastianus","Verdonck, Martinus",3,Undirected
+"Ketelers, Augustinus","Werpin, Henricus",3,Undirected
+"Haye, Michael","van den Hove, Joannes",3,Undirected
+"Loemans, Arnold","de Quareux, Gerardus Josephus",3,Undirected
+"Loemans, Arnold","van den Hove, Joannes",3,Undirected
+"de Quareux, Gerardus Josephus","van den Hove, Joannes",3,Undirected
+"Du Bois, Nicolas","Rucholle, Peeter",3,Undirected
+"Damas, Ignatius","Verhoeven, Joannes",3,Undirected
+"Bosch, Jacobus","Denique, Petrus Augustinus",3,Undirected
+"Becker, Charles","Minckelers, Jan-Pieter",3,Undirected
+"Denique, Petrus Augustinus","Loemans, Arnold",3,Undirected
+"Becker, Charles","Gerard, Joannes Josephus",3,Undirected
+"Harrewijn, François","Heijlen, Petrus Josephus",3,Undirected
+"Becker, Charles","Lelievre, Josephus",3,Undirected
+"Cinck, Antonius","Dues, Arnoldus Godefridus",3,Undirected
+"Du Bois, Natalis","Dues, Arnoldus Godefridus",3,Undirected
+"Scheppers, Joannes","van Damme, Joannes",3,Undirected
+"Becker, Charles","Billiet, Augustinus",3,Undirected
+"Becker, Charles","Eelkens, Petrus Carolus Josephus",2,Undirected
+"Eelkens, Petrus Carolus Josephus","Heijlen, Petrus Josephus",2,Undirected
+"Eelkens, Petrus Carolus Josephus","Sauvage, Joannes Petrus",2,Undirected
+"Cuisset, Theodorus Franciscus","Magermans, Gaspar",2,Undirected
+"Page, Martinus","van Hamont, Christianus",2,Undirected
+"Becker, Charles","Hertel, Johann Georg",2,Undirected
+"Forgeur, Josephus","Zaman, Joannes Franciscus",2,Undirected
+"Galle, Cornelius","Galle, Joannes",2,Undirected
+"Galle, Joannes","Galle, Theodoor",2,Undirected
+"Galle, Theodoor","van Merlen, Theodor Joannes",2,Undirected
+"Cornet, Hubertus","Loemans, Arnold",2,Undirected
+"Becker, Charles","Haye, Michael",2,Undirected
+"Damman, Petrus","van Merlen, Theodor Joannes",2,Undirected
+"Faes, Cornelius","de Hollander, Gaspar",2,Undirected
+"Meyssens, Joannes","van Merlen, Theodor Joannes",2,Undirected
+"van Cantelbeke, Henricus Joannes","van Merlen, Theodor Joannes",2,Undirected
+"Bouttats, Frederik","Lommelin, Adriaen",2,Undirected
+"Bouttats, Frederik","de Hollander, Gaspar",2,Undirected
+"Bouttats, Frederik","de Jode, Pieter",2,Undirected
+"Lommelin, Adriaen","de Hollander, Gaspar",2,Undirected
+"Damman, Petrus","de Passe, Crispijn",2,Undirected
+"Haye, Michael","de Passe, Crispijn",2,Undirected
+"de Passe, Crispijn","van Cantelbeke, Henricus Joannes",2,Undirected
+"Blanche, Andreas","de Jode, Pieter",2,Undirected
+"Blanche, Andreas","de Hollander, Gaspar",2,Undirected
+"Harrewijn, François","Haye, Michael",2,Undirected
+"Harrewijn, François","Loemans, Arnold",2,Undirected
+"Boel, Quirin","van Merlen, Theodor Joannes",2,Undirected
+"Bouttats, Frederik","Haye, Michael",2,Undirected
+"Bouttats, Frederik","Loemans, Arnold",2,Undirected
+"Loemans, Arnold","van Merlen, Theodor Joannes",2,Undirected
+"Birlens, Symon","Rucholle, Peeter",2,Undirected
+"Haye, Michael","Rucholle, Peeter",2,Undirected
+"Ghenne, Thomas Lambertus","Petit, Hermannus Josephus",2,Undirected
+"Ghenne, Thomas Lambertus","Verhoeven, Joannes",2,Undirected
+"Petit, Hermannus Josephus","Van Aerschot, Michael",2,Undirected
+"Petit, Hermannus Josephus","Verhoeven, Joannes",2,Undirected
+"Denique, Petrus Augustinus","Sauvage, Joannes Petrus",2,Undirected
+"Denique, Petrus Augustinus","Ullens, Gaspar",2,Undirected
+"Heijlen, Petrus Josephus","Ullens, Gaspar",2,Undirected
+"Becker, Charles","Hermans, Carolus",2,Undirected
+"Becker, Charles","Schruers, Joannes Cyprianus",2,Undirected
+"Becker, Charles","van Haecht, Joannes",2,Undirected
+"de Hollander, Gaspar","de Passe, Crispijn",2,Undirected
+"Coggeman, Simon","Malderus, Joannes",2,Undirected
+"Bouttats, Frederik","Mennekens, Arnoldus",2,Undirected
+"Bouttats, Frederik","Wyckmans, François",2,Undirected
+"Galle, Joannes","Mennekens, Arnoldus",2,Undirected
+"Galle, Joannes","Rucholle, Peeter",2,Undirected
+"Mennekens, Arnoldus","Wyckmans, François",2,Undirected
+"Mennekens, Arnoldus","van Merlen, Theodor Joannes",2,Undirected
+"Rucholle, Peeter","Wyckmans, François",2,Undirected
+"Rucholle, Peeter","van Merlen, Theodor Joannes",2,Undirected
+"Wyckmans, François","van Merlen, Theodor Joannes",2,Undirected
+"Boel, Quirin","de Jode, Pieter",2,Undirected
+"Bouttats, Frederik","de Gosen, Hieronymus Iacobus",2,Undirected
+"Mennekens, Arnoldus","de Gosen, Hieronymus Iacobus",2,Undirected
+"de Gosen, Hieronymus Iacobus","de Jode, Pieter",2,Undirected
+"Boel, Quirin","Martini, Aegidius",2,Undirected
+"Haye, Michael","Stevenot, Joannes",2,Undirected
+"Denique, Petrus Augustinus","Wuyts, Petrus",2,Undirected
+"Becker, Charles","de Nison, Remigius Josephus",2,Undirected
+"Becker, Charles","Verlat, Mattheus",2,Undirected
+"Quewet, Joannes Josephus","Verlat, Mattheus",2,Undirected
+"Becker, Charles","van Kessel, Petrus Franciscus",2,Undirected
+"Becker, Charles","Fortune, Nicolaus",2,Undirected
+"Simons, Antonius","Verhoeven, Joannes",2,Undirected
+"Becker, Charles","Walkiers, Petrus Jacobus Franciscus",2,Undirected
+"Van der Linden, Petrus Bernardus","Verhulst, Petrus Josephus",2,Undirected
+"Forgeur, Josephus","Verhoeven, Joannes",2,Undirected
+"Jonckers, Antonius Josephus","Verhoeven, Joannes",2,Undirected
+"Verhoeven, Joannes","Vrammout, Petrus Josephus",2,Undirected
+"Becker, Charles","Jonckers, Antonius Josephus",2,Undirected
+"Denique, Petrus Augustinus","Jonckers, Antonius Josephus",2,Undirected
+"Denique, Petrus Augustinus","Vrammout, Petrus Josephus",2,Undirected
+"Forgeur, Josephus","Harrewijn, François",2,Undirected
+"Beaucarne, Joannes Franciscus","Becker, Charles",2,Undirected
+"Beaucarne, Joannes Franciscus","Van den Gheyn, Emmanuel Balthasar",2,Undirected
+"Becker, Charles","van Damme, Joannes",2,Undirected
+"Harrewijn, François","Verheyden, Engelbertus",2,Undirected
+"Denique, Petrus Augustinus","Van Gameren, Henricus Gabriël",2,Undirected
+"Denique, Petrus Augustinus","van Ginderthalen, Philippus",2,Undirected
+"Van Gameren, Henricus Gabriël","van Ginderthalen, Philippus",2,Undirected
+"Denique, Petrus Augustinus","Devisscher, Christophorus",2,Undirected
+"Denique, Petrus Augustinus","Huybrechts, Peeter",2,Undirected
+"Boel, Quirin","Thibaut, Sebastianus",2,Undirected
+"Boel, Quirin","Verdonck, Martinus",2,Undirected
+"Flemalle, Ludovicus","Haye, Michael",2,Undirected
+"Flemalle, Ludovicus","Loemans, Arnold",2,Undirected
+"Flemalle, Ludovicus","Thibaut, Sebastianus",2,Undirected
+"Flemalle, Ludovicus","Verdonck, Martinus",2,Undirected
+"Flemalle, Ludovicus","Wyckmans, François",2,Undirected
+"Haye, Michael","Thibaut, Sebastianus",2,Undirected
+"Haye, Michael","Verdonck, Martinus",2,Undirected
+"Loemans, Arnold","Thibaut, Sebastianus",2,Undirected
+"Loemans, Arnold","Verdonck, Martinus",2,Undirected
+"Loemans, Arnold","de Hollander, Gaspar",2,Undirected
+"Thibaut, Sebastianus","Wyckmans, François",2,Undirected
+"Thibaut, Sebastianus","de Gosen, Hieronymus Iacobus",2,Undirected
+"Verdonck, Martinus","Wyckmans, François",2,Undirected
+"Verdonck, Martinus","de Gosen, Hieronymus Iacobus",2,Undirected
+"Wyckmans, François","de Hollander, Gaspar",2,Undirected
+"Ketelers, Augustinus","Van Vianen, Franciscus",2,Undirected
+"Van Vianen, Franciscus","Werpin, Henricus",2,Undirected
+"Boel, Quirin","Houbraken, Judocus",2,Undirected
+"Eyben, Arnoldus","de Neve, Adrianus",2,Undirected
+"Loemans, Arnold","Rucholle, Peeter",2,Undirected
+"Haye, Michael","Lisiers, Norbertus Josephus",2,Undirected
+"Haye, Michael","de Quareux, Gerardus Josephus",2,Undirected
+"Lisiers, Norbertus Josephus","Loemans, Arnold",2,Undirected
+"Lisiers, Norbertus Josephus","de Quareux, Gerardus Josephus",2,Undirected
+"Lisiers, Norbertus Josephus","van den Hove, Joannes",2,Undirected
+"Huybrechts, Peeter","Loemans, Arnold",2,Undirected
+"Du Bois, Nicolas","Van Wijckersloot, Cornelius",2,Undirected
+"Mennekens, Arnoldus","Van Wijckersloot, Cornelius",2,Undirected
+"Rucholle, Peeter","Van Wijckersloot, Cornelius",2,Undirected
+"Dewael, Henricus","Van Waes, Jacobus",2,Undirected
+"Verhoeven, Joannes","Zaman, Joannes Franciscus",2,Undirected
+"Philippi, Guilielmus","Stockmans, Sebastianus",2,Undirected
+"Bosch, Jacobus","De Kock, Laurentius Franciscus",2,Undirected
+"Bultot, Joannes Baptista","Denique, Petrus Augustinus",2,Undirected
+"Bultot, Joannes Baptista","Page, Martinus",2,Undirected
+"Denique, Petrus Augustinus","Lambillon, Joannes Josephus",2,Undirected
+"Lambillon, Joannes Josephus","Page, Martinus",2,Undirected
+"Becker, Charles","Van der Linden, Petrus Bernardus",2,Undirected
+"Boel, Quirin","Page, Martinus",2,Undirected
+"Bessemers, Michael","Haye, Michael",2,Undirected
+"Blendeff, Lambert","Verhoeven, Joannes",2,Undirected
+"Becker, Charles","Marselle, Joannes Josephus",2,Undirected
+"Marselle, Joannes Josephus","Minckelers, Jan-Pieter",2,Undirected
+"Becker, Charles","Mottin, Joannes Josephus",2,Undirected
+"Lahaye, Franciscus Josephus","Mottin, Joannes Josephus",2,Undirected
+"De Decker, Léger Charles","Haye, Michael",2,Undirected
+"De Decker, Léger Charles","van Goirle, Gaspar",2,Undirected
+"Haye, Michael","van Goirle, Gaspar",2,Undirected
+"Becker, Charles","Gobbe, Norbertus",2,Undirected
+"Gobbe, Norbertus","Quewet, Joannes Josephus",2,Undirected
+"Blanche, Andreas","Loemans, Arnold",2,Undirected
+"Blanche, Andreas","Wauckier, Joannes Baptista",2,Undirected
+"Blanche, Andreas","Wyckmans, François",2,Undirected
+"Loemans, Arnold","Wauckier, Joannes Baptista",2,Undirected
+"Wauckier, Joannes Baptista","Wyckmans, François",2,Undirected
+"Boel, Quirin","Scheppers, Joannes Baptista",2,Undirected
+"Rucholle, Peeter","Scheppers, Joannes Baptista",2,Undirected
+"Scheppers, Joannes Baptista","de Gosen, Hieronymus Iacobus",2,Undirected
+"Vincent, Lambertus","de Novilia, Robertus",2,Undirected
+"Vincent, Lambertus","van Colen, Ludovicus",2,Undirected
+"de Novilia, Robertus","van Colen, Ludovicus",2,Undirected
+"Becker, Charles","Wuyts, Petrus",2,Undirected
+"Demarbaix, Carolus Josephus Xaverius","Denique, Petrus Augustinus",2,Undirected
+"Heijlen, Petrus Josephus","Verhoeven, Joannes",2,Undirected
+"Wuyts, Petrus","van Muijsen, Aegidius",2,Undirected
+"Becker, Charles","Stas, Joannes",2,Undirected
+"Blendeff, Lambert","Huybrechts, Peeter",2,Undirected
+"Blendeff, Lambert","Wyckmans, François",2,Undirected
+"Bolswert, Boëtius Adamsz","Haye, Michael",2,Undirected
+"Bolswert, Boëtius Adamsz","Huybrechts, Peeter",2,Undirected
+"Haye, Michael","Lamine, Nicolaus",2,Undirected
+"Haye, Michael","Thomas, Jan",2,Undirected
+"Loemans, Arnold","Thomas, Jan",2,Undirected
+"Blendeff, Lambert","Page, Martinus",2,Undirected
+"Blendeff, Lambert","Verlaine, Carolus",2,Undirected
+"Denique, Petrus Augustinus","Verlaine, Carolus",2,Undirected
+"Page, Martinus","Verlaine, Carolus",2,Undirected
+"Cinck, Antonius","Du Bois, Natalis",2,Undirected
+"Becker, Charles","Blendeff, Lambert",2,Undirected
+"Bosch, Jacobus","Rossi, Carolus Hieronymus Victor",2,Undirected
+"Becker, Charles","Scheppers, Joannes",2,Undirected
+"Becker, Charles","van Zandycke, Franciscus",2,Undirected
+"Lilivelt, Laurentius","Seiger, Joannes Ferdinandus",1,Undirected
+"Lilivelt, Laurentius","Steyaert, Martin",1,Undirected
+"Lilivelt, Laurentius","Verhoeven, Joannes",1,Undirected
+"Lilivelt, Laurentius","van Billoen, Philippus",1,Undirected
+"Seiger, Joannes Ferdinandus","Steyaert, Martin",1,Undirected
+"Seiger, Joannes Ferdinandus","Verhoeven, Joannes",1,Undirected
+"Seiger, Joannes Ferdinandus","van Billoen, Philippus",1,Undirected
+"Steyaert, Martin","Verhoeven, Joannes",1,Undirected
+"Steyaert, Martin","van Billoen, Philippus",1,Undirected
+"Verhoeven, Joannes","van Billoen, Philippus",1,Undirected
+"Denique, Petrus Augustinus","Huart, Carolus Dominicus",1,Undirected
+"Denique, Petrus Augustinus","Verlat, Mattheus",1,Undirected
+"Denique, Petrus Augustinus","van Hamont, Joannes Guilielmus",1,Undirected
+"Huart, Carolus Dominicus","Verlat, Mattheus",1,Undirected
+"Huart, Carolus Dominicus","van Hamont, Joannes Guilielmus",1,Undirected
+"Verlat, Mattheus","van Hamont, Joannes Guilielmus",1,Undirected
+"Adams, Henricus Franciscus","de Hollander, Gaspar",1,Undirected
+"Adams, Henricus Franciscus","de Jode, Pieter",1,Undirected
+"Chaster, Joannes Baptista","Mottin, Joannes Josephus",1,Undirected
+"Cuisset, Theodorus Franciscus","Denique, Petrus Augustinus",1,Undirected
+"Cuisset, Theodorus Franciscus","Tilman, Henricus Jacobus Josephus",1,Undirected
+"Denique, Petrus Augustinus","Magermans, Gaspar",1,Undirected
+"Denique, Petrus Augustinus","Tilman, Henricus Jacobus Josephus",1,Undirected
+"Magermans, Gaspar","Tilman, Henricus Jacobus Josephus",1,Undirected
+"Harrewijn, François","Page, Martinus",1,Undirected
+"Harrewijn, François","Renard, Sebastianus Josephus",1,Undirected
+"Harrewijn, François","van Hamont, Christianus",1,Undirected
+"Page, Martinus","Renard, Sebastianus Josephus",1,Undirected
+"Renard, Sebastianus Josephus","Verhoeven, Joannes",1,Undirected
+"Renard, Sebastianus Josephus","van Hamont, Christianus",1,Undirected
+"Bertram, Ludovicus Alexander","van Cutsem, Guilielmus",1,Undirected
+"Gheersen, Benedictus Josephus Dijonisius","Haen, Matthias",1,Undirected
+"Gheersen, Benedictus Josephus Dijonisius","Liebaert, Joannes Baptista",1,Undirected
+"Gheersen, Benedictus Josephus Dijonisius","Sentelet, Joannes Ferdinandus",1,Undirected
+"Haen, Matthias","Liebaert, Joannes Baptista",1,Undirected
+"Haen, Matthias","Sentelet, Joannes Ferdinandus",1,Undirected
+"Liebaert, Joannes Baptista","Sentelet, Joannes Ferdinandus",1,Undirected
+"Damaij, Simon Petrus","Damman, Petrus",1,Undirected
+"Damaij, Simon Petrus","le Roy, Jacques",1,Undirected
+"Damman, Petrus","le Roy, Jacques",1,Undirected
+"Gheersen, Benedictus Josephus Dijonisius","Verbois, Carolus Alexander",1,Undirected
+"Forgeur, Josephus","Vandepoele, Josephus Robertus",1,Undirected
+"Vandepoele, Josephus Robertus","Zaman, Joannes Franciscus",1,Undirected
+"Philippi, Guilielmus","van der Goos, Alexander",1,Undirected
+"Allard, Huych","Galle, Cornelius",1,Undirected
+"Allard, Huych","Galle, Joannes",1,Undirected
+"Allard, Huych","Galle, Theodoor",1,Undirected
+"Allard, Huych","Randaxhe, Joannes Udalricus",1,Undirected
+"Allard, Huych","Roucourt, Joannes",1,Undirected
+"Allard, Huych","de Mallery, Charles",1,Undirected
+"Allard, Huych","van Merlen, Theodor Joannes",1,Undirected
+"Allard, Huych","van der Masen, Gerardus",1,Undirected
+"Galle, Cornelius","Galle, Theodoor",1,Undirected
+"Galle, Cornelius","Randaxhe, Joannes Udalricus",1,Undirected
+"Galle, Cornelius","Roucourt, Joannes",1,Undirected
+"Galle, Cornelius","de Mallery, Charles",1,Undirected
+"Galle, Cornelius","van Merlen, Theodor Joannes",1,Undirected
+"Galle, Cornelius","van der Masen, Gerardus",1,Undirected
+"Galle, Joannes","Randaxhe, Joannes Udalricus",1,Undirected
+"Galle, Joannes","Roucourt, Joannes",1,Undirected
+"Galle, Joannes","de Mallery, Charles",1,Undirected
+"Galle, Joannes","van der Masen, Gerardus",1,Undirected
+"Galle, Theodoor","Randaxhe, Joannes Udalricus",1,Undirected
+"Galle, Theodoor","Roucourt, Joannes",1,Undirected
+"Galle, Theodoor","de Mallery, Charles",1,Undirected
+"Galle, Theodoor","van der Masen, Gerardus",1,Undirected
+"Randaxhe, Joannes Udalricus","Roucourt, Joannes",1,Undirected
+"Randaxhe, Joannes Udalricus","de Mallery, Charles",1,Undirected
+"Randaxhe, Joannes Udalricus","van Merlen, Theodor Joannes",1,Undirected
+"Randaxhe, Joannes Udalricus","van der Masen, Gerardus",1,Undirected
+"Roucourt, Joannes","de Mallery, Charles",1,Undirected
+"Roucourt, Joannes","van Merlen, Theodor Joannes",1,Undirected
+"Roucourt, Joannes","van der Masen, Gerardus",1,Undirected
+"de Mallery, Charles","van Merlen, Theodor Joannes",1,Undirected
+"de Mallery, Charles","van der Masen, Gerardus",1,Undirected
+"van Merlen, Theodor Joannes","van der Masen, Gerardus",1,Undirected
+"Cornet, Hubertus","Souppart, Joannes Bernardus",1,Undirected
+"Cornet, Hubertus","Verhoeven, Joannes",1,Undirected
+"Loemans, Arnold","Souppart, Joannes Bernardus",1,Undirected
+"Souppart, Joannes Bernardus","Verhoeven, Joannes",1,Undirected
+"Becker, Charles","Pirmez, Joannes Baptista",1,Undirected
+"Haye, Michael","Pirmez, Joannes Baptista",1,Undirected
+"Harrewijn, François","du Mont, Joannes",1,Undirected
+"Damman, Petrus","Meyssen, joannes",1,Undirected
+"Damman, Petrus","Meyssens, Joannes",1,Undirected
+"Damman, Petrus","Verhoeven, Joannes",1,Undirected
+"Damman, Petrus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Faes, Cornelius","Meyssen, joannes",1,Undirected
+"Faes, Cornelius","Meyssens, Joannes",1,Undirected
+"Faes, Cornelius","Verhoeven, Joannes",1,Undirected
+"Faes, Cornelius","de Gosen, Hieronymus Iacobus",1,Undirected
+"Faes, Cornelius","van Merlen, Theodor Joannes",1,Undirected
+"Haye, Michael","Meyssen, joannes",1,Undirected
+"Haye, Michael","Meyssens, Joannes",1,Undirected
+"Meyssen, joannes","Meyssens, Joannes",1,Undirected
+"Meyssen, joannes","Verhoeven, Joannes",1,Undirected
+"Meyssen, joannes","de Gosen, Hieronymus Iacobus",1,Undirected
+"Meyssen, joannes","de Hollander, Gaspar",1,Undirected
+"Meyssen, joannes","van Cantelbeke, Henricus Joannes",1,Undirected
+"Meyssen, joannes","van Merlen, Theodor Joannes",1,Undirected
+"Meyssens, Joannes","Verhoeven, Joannes",1,Undirected
+"Meyssens, Joannes","de Gosen, Hieronymus Iacobus",1,Undirected
+"Meyssens, Joannes","de Hollander, Gaspar",1,Undirected
+"Meyssens, Joannes","van Cantelbeke, Henricus Joannes",1,Undirected
+"Verhoeven, Joannes","de Hollander, Gaspar",1,Undirected
+"Verhoeven, Joannes","van Cantelbeke, Henricus Joannes",1,Undirected
+"Verhoeven, Joannes","van Merlen, Theodor Joannes",1,Undirected
+"de Gosen, Hieronymus Iacobus","van Cantelbeke, Henricus Joannes",1,Undirected
+"Bouttats, Frederik","Damman, Petrus",1,Undirected
+"Bouttats, Frederik","Diepenbeeck, Abraham van",1,Undirected
+"Bouttats, Frederik","Faes, Cornelius",1,Undirected
+"Bouttats, Frederik","Warmans, Coenraad",1,Undirected
+"Bouttats, Frederik","de Wees, N.",1,Undirected
+"Bouttats, Frederik","van Cantelbeke, Henricus Joannes",1,Undirected
+"Damman, Petrus","Diepenbeeck, Abraham van",1,Undirected
+"Damman, Petrus","Lommelin, Adriaen",1,Undirected
+"Damman, Petrus","Warmans, Coenraad",1,Undirected
+"Damman, Petrus","de Wees, N.",1,Undirected
+"Diepenbeeck, Abraham van","Faes, Cornelius",1,Undirected
+"Diepenbeeck, Abraham van","Lommelin, Adriaen",1,Undirected
+"Diepenbeeck, Abraham van","Warmans, Coenraad",1,Undirected
+"Diepenbeeck, Abraham van","de Hollander, Gaspar",1,Undirected
+"Diepenbeeck, Abraham van","de Jode, Pieter",1,Undirected
+"Diepenbeeck, Abraham van","de Wees, N.",1,Undirected
+"Diepenbeeck, Abraham van","van Cantelbeke, Henricus Joannes",1,Undirected
+"Faes, Cornelius","Lommelin, Adriaen",1,Undirected
+"Faes, Cornelius","Warmans, Coenraad",1,Undirected
+"Faes, Cornelius","de Jode, Pieter",1,Undirected
+"Faes, Cornelius","de Wees, N.",1,Undirected
+"Lommelin, Adriaen","Warmans, Coenraad",1,Undirected
+"Lommelin, Adriaen","de Jode, Pieter",1,Undirected
+"Lommelin, Adriaen","de Wees, N.",1,Undirected
+"Lommelin, Adriaen","van Cantelbeke, Henricus Joannes",1,Undirected
+"Warmans, Coenraad","de Hollander, Gaspar",1,Undirected
+"Warmans, Coenraad","de Jode, Pieter",1,Undirected
+"Warmans, Coenraad","de Wees, N.",1,Undirected
+"Warmans, Coenraad","van Cantelbeke, Henricus Joannes",1,Undirected
+"de Hollander, Gaspar","de Wees, N.",1,Undirected
+"de Jode, Pieter","de Wees, N.",1,Undirected
+"de Wees, N.","van Cantelbeke, Henricus Joannes",1,Undirected
+"Damman, Petrus","Piccino, J.",1,Undirected
+"Faes, Cornelius","Piccino, J.",1,Undirected
+"Faes, Cornelius","de Passe, Crispijn",1,Undirected
+"Haye, Michael","Piccino, J.",1,Undirected
+"Piccino, J.","de Passe, Crispijn",1,Undirected
+"Piccino, J.","van Cantelbeke, Henricus Joannes",1,Undirected
+"Becker, Charles","Masselis, Guilielmus Judocus",1,Undirected
+"Bosch, Jacobus","Masselis, Guilielmus Judocus",1,Undirected
+"Masselis, Guilielmus Judocus","Verheyden, Engelbertus",1,Undirected
+"Haye, Michael","de Jode, Pieter",1,Undirected
+"Blanche, Andreas","van Merlen, Theodor Joannes",1,Undirected
+"Blendeff, Lambert","Cornet, Hubertus",1,Undirected
+"Blendeff, Lambert","Engelbert, Franciscus Josephus",1,Undirected
+"Blendeff, Lambert","Gonzalez, Franciscus Josephus",1,Undirected
+"Blendeff, Lambert","Harrewijn, François",1,Undirected
+"Cornet, Hubertus","Engelbert, Franciscus Josephus",1,Undirected
+"Cornet, Hubertus","Gonzalez, Franciscus Josephus",1,Undirected
+"Cornet, Hubertus","Harrewijn, François",1,Undirected
+"Cornet, Hubertus","Haye, Michael",1,Undirected
+"Engelbert, Franciscus Josephus","Gonzalez, Franciscus Josephus",1,Undirected
+"Engelbert, Franciscus Josephus","Harrewijn, François",1,Undirected
+"Engelbert, Franciscus Josephus","Haye, Michael",1,Undirected
+"Engelbert, Franciscus Josephus","Loemans, Arnold",1,Undirected
+"Gonzalez, Franciscus Josephus","Harrewijn, François",1,Undirected
+"Gonzalez, Franciscus Josephus","Haye, Michael",1,Undirected
+"Gonzalez, Franciscus Josephus","Loemans, Arnold",1,Undirected
+"Boudart, Jacobus","Taijmont, Vincentius",1,Undirected
+"Becker, Charles","Timmermans, Petrus",1,Undirected
+"Becker, Charles","van Overloop, Benedictus",1,Undirected
+"Timmermans, Petrus","van Overloop, Benedictus",1,Undirected
+"Lombaert, Joannes","de Huesden, Anthonius",1,Undirected
+"Lombaert, Joannes","de Loen, Johannes",1,Undirected
+"de Huesden, Anthonius","de Loen, Johannes",1,Undirected
+"Blendeff, Lambert","Bouttats, Frederik",1,Undirected
+"Blendeff, Lambert","Cox, Balthasar",1,Undirected
+"Blendeff, Lambert","Muel, Egidius",1,Undirected
+"Blendeff, Lambert","Peeters, Jan",1,Undirected
+"Blendeff, Lambert","Werici, Deodatus",1,Undirected
+"Blendeff, Lambert","van Merlen, Theodor Joannes",1,Undirected
+"Boel, Quirin","Cox, Balthasar",1,Undirected
+"Boel, Quirin","Muel, Egidius",1,Undirected
+"Boel, Quirin","Peeters, Jan",1,Undirected
+"Boel, Quirin","Werici, Deodatus",1,Undirected
+"Bouttats, Frederik","Cox, Balthasar",1,Undirected
+"Bouttats, Frederik","Muel, Egidius",1,Undirected
+"Bouttats, Frederik","Peeters, Jan",1,Undirected
+"Bouttats, Frederik","Werici, Deodatus",1,Undirected
+"Cox, Balthasar","Haye, Michael",1,Undirected
+"Cox, Balthasar","Loemans, Arnold",1,Undirected
+"Cox, Balthasar","Muel, Egidius",1,Undirected
+"Cox, Balthasar","Peeters, Jan",1,Undirected
+"Cox, Balthasar","Werici, Deodatus",1,Undirected
+"Cox, Balthasar","van Merlen, Theodor Joannes",1,Undirected
+"Haye, Michael","Muel, Egidius",1,Undirected
+"Haye, Michael","Peeters, Jan",1,Undirected
+"Haye, Michael","Werici, Deodatus",1,Undirected
+"Loemans, Arnold","Muel, Egidius",1,Undirected
+"Loemans, Arnold","Peeters, Jan",1,Undirected
+"Loemans, Arnold","Werici, Deodatus",1,Undirected
+"Muel, Egidius","Peeters, Jan",1,Undirected
+"Muel, Egidius","Werici, Deodatus",1,Undirected
+"Muel, Egidius","van Merlen, Theodor Joannes",1,Undirected
+"Peeters, Jan","Werici, Deodatus",1,Undirected
+"Peeters, Jan","van Merlen, Theodor Joannes",1,Undirected
+"Werici, Deodatus","van Merlen, Theodor Joannes",1,Undirected
+"Birlens, Symon","Brongnart, Ogerus",1,Undirected
+"Birlens, Symon","Haye, Michael",1,Undirected
+"Brongnart, Ogerus","Haye, Michael",1,Undirected
+"Brongnart, Ogerus","Rucholle, Peeter",1,Undirected
+"Baillij, Joannes Franciscus","D'aubioul, Clemens Josephus",1,Undirected
+"Ghenne, Thomas Lambertus","Van Aerschot, Michael",1,Undirected
+"Van Aerschot, Michael","Verhoeven, Joannes",1,Undirected
+"Sauvage, Joannes Petrus","Ullens, Gaspar",1,Undirected
+"Hermans, Carolus","Schruers, Joannes Cyprianus",1,Undirected
+"Mottin, Joannes Josephus","Schruers, Joannes Cyprianus",1,Undirected
+"Bleuwart, Nicolaus","Vaes, Lambertus",1,Undirected
+"Blanche, Andreas","de Passe, Crispijn",1,Undirected
+"de Jode, Pieter","de Passe, Crispijn",1,Undirected
+"Du Bois, Nicolas","Watier, Petrus",1,Undirected
+"Mennekens, Arnoldus","Watier, Petrus",1,Undirected
+"Bouttats, Frederik","Galle, Joannes",1,Undirected
+"Bouttats, Frederik","Guillielmi, Guillielmus",1,Undirected
+"Bouttats, Frederik","Meyssens, Joannes",1,Undirected
+"Bouttats, Frederik",Piermans,1,Undirected
+"Bouttats, Frederik","Rucholle, Peeter",1,Undirected
+"Bouttats, Frederik","Swillens, Martinus",1,Undirected
+"Bouttats, Frederik","Waumans, Coenraad",1,Undirected
+"Bouttats, Frederik","Wierix, Hieronymus",1,Undirected
+"Galle, Joannes","Guillielmi, Guillielmus",1,Undirected
+"Galle, Joannes","Meyssens, Joannes",1,Undirected
+"Galle, Joannes",Piermans,1,Undirected
+"Galle, Joannes","Swillens, Martinus",1,Undirected
+"Galle, Joannes","Waumans, Coenraad",1,Undirected
+"Galle, Joannes","Wierix, Hieronymus",1,Undirected
+"Guillielmi, Guillielmus","Mennekens, Arnoldus",1,Undirected
+"Guillielmi, Guillielmus","Meyssens, Joannes",1,Undirected
+"Guillielmi, Guillielmus",Piermans,1,Undirected
+"Guillielmi, Guillielmus","Rucholle, Peeter",1,Undirected
+"Guillielmi, Guillielmus","Swillens, Martinus",1,Undirected
+"Guillielmi, Guillielmus","Waumans, Coenraad",1,Undirected
+"Guillielmi, Guillielmus","Wierix, Hieronymus",1,Undirected
+"Guillielmi, Guillielmus","Wyckmans, François",1,Undirected
+"Guillielmi, Guillielmus","van Merlen, Theodor Joannes",1,Undirected
+"Mennekens, Arnoldus","Meyssens, Joannes",1,Undirected
+"Mennekens, Arnoldus",Piermans,1,Undirected
+"Mennekens, Arnoldus","Swillens, Martinus",1,Undirected
+"Mennekens, Arnoldus","Waumans, Coenraad",1,Undirected
+"Mennekens, Arnoldus","Wierix, Hieronymus",1,Undirected
+"Meyssens, Joannes",Piermans,1,Undirected
+"Meyssens, Joannes","Rucholle, Peeter",1,Undirected
+"Meyssens, Joannes","Swillens, Martinus",1,Undirected
+"Meyssens, Joannes","Waumans, Coenraad",1,Undirected
+"Meyssens, Joannes","Wierix, Hieronymus",1,Undirected
+"Meyssens, Joannes","Wyckmans, François",1,Undirected
+Piermans,"Rucholle, Peeter",1,Undirected
+Piermans,"Swillens, Martinus",1,Undirected
+Piermans,"Waumans, Coenraad",1,Undirected
+Piermans,"Wierix, Hieronymus",1,Undirected
+Piermans,"Wyckmans, François",1,Undirected
+Piermans,"van Merlen, Theodor Joannes",1,Undirected
+"Rucholle, Peeter","Swillens, Martinus",1,Undirected
+"Rucholle, Peeter","Waumans, Coenraad",1,Undirected
+"Rucholle, Peeter","Wierix, Hieronymus",1,Undirected
+"Swillens, Martinus","Waumans, Coenraad",1,Undirected
+"Swillens, Martinus","Wierix, Hieronymus",1,Undirected
+"Swillens, Martinus","Wyckmans, François",1,Undirected
+"Swillens, Martinus","van Merlen, Theodor Joannes",1,Undirected
+"Waumans, Coenraad","Wierix, Hieronymus",1,Undirected
+"Waumans, Coenraad","Wyckmans, François",1,Undirected
+"Waumans, Coenraad","van Merlen, Theodor Joannes",1,Undirected
+"Wierix, Hieronymus","Wyckmans, François",1,Undirected
+"Wierix, Hieronymus","van Merlen, Theodor Joannes",1,Undirected
+"Radoux, Franciscus","Verhoeven, Joannes",1,Undirected
+"Radoux, Franciscus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Massongne, Joannes","Mennekens, Arnoldus",1,Undirected
+"Massongne, Joannes","Scheppers, Joannes Baptista",1,Undirected
+"Mennekens, Arnoldus","Scheppers, Joannes Baptista",1,Undirected
+"Boel, Quirin","van der Meren, Franciscus",1,Undirected
+"Bouttats, Frederik","van der Meren, Franciscus",1,Undirected
+"Mennekens, Arnoldus","de Jode, Pieter",1,Undirected
+"Mennekens, Arnoldus","van der Meren, Franciscus",1,Undirected
+"de Gosen, Hieronymus Iacobus","van der Meren, Franciscus",1,Undirected
+"de Jode, Pieter","van Merlen, Theodor Joannes",1,Undirected
+"de Jode, Pieter","van der Meren, Franciscus",1,Undirected
+"van Merlen, Theodor Joannes","van der Meren, Franciscus",1,Undirected
+"Haye, Michael","Jodoigne, Georgius",1,Undirected
+"Haye, Michael","Snellaerts, Dominicus",1,Undirected
+"Haye, Michael","Van Esse, Joannes",1,Undirected
+"Haye, Michael","de Molder, Petrus",1,Undirected
+"Haye, Michael","de Novilia, Robertus",1,Undirected
+"Huybrechts, Peeter","Jodoigne, Georgius",1,Undirected
+"Huybrechts, Peeter","Snellaerts, Dominicus",1,Undirected
+"Huybrechts, Peeter","Van Esse, Joannes",1,Undirected
+"Huybrechts, Peeter","de Molder, Petrus",1,Undirected
+"Huybrechts, Peeter","de Novilia, Robertus",1,Undirected
+"Jodoigne, Georgius","Snellaerts, Dominicus",1,Undirected
+"Jodoigne, Georgius","Van Esse, Joannes",1,Undirected
+"Jodoigne, Georgius","de Molder, Petrus",1,Undirected
+"Jodoigne, Georgius","de Novilia, Robertus",1,Undirected
+"Snellaerts, Dominicus","Van Esse, Joannes",1,Undirected
+"Snellaerts, Dominicus","de Molder, Petrus",1,Undirected
+"Snellaerts, Dominicus","de Novilia, Robertus",1,Undirected
+"Van Esse, Joannes","de Molder, Petrus",1,Undirected
+"Van Esse, Joannes","de Novilia, Robertus",1,Undirected
+"de Molder, Petrus","de Novilia, Robertus",1,Undirected
+"Boel, Quirin","Galle, Cornelius",1,Undirected
+"Boel, Quirin","Galle, Joannes",1,Undirected
+"Boel, Quirin","de Wael, Jacobus",1,Undirected
+"Boel, Quirin","de Wees, N.",1,Undirected
+"Galle, Cornelius","Martini, Aegidius",1,Undirected
+"Galle, Cornelius","Mennekens, Arnoldus",1,Undirected
+"Galle, Cornelius","Wyckmans, François",1,Undirected
+"Galle, Cornelius","de Wael, Jacobus",1,Undirected
+"Galle, Cornelius","de Wees, N.",1,Undirected
+"Galle, Joannes","Martini, Aegidius",1,Undirected
+"Galle, Joannes","de Wael, Jacobus",1,Undirected
+"Galle, Joannes","de Wees, N.",1,Undirected
+"Martini, Aegidius","Mennekens, Arnoldus",1,Undirected
+"Martini, Aegidius","Wyckmans, François",1,Undirected
+"Martini, Aegidius","de Wael, Jacobus",1,Undirected
+"Martini, Aegidius","de Wees, N.",1,Undirected
+"Mennekens, Arnoldus","de Wael, Jacobus",1,Undirected
+"Mennekens, Arnoldus","de Wees, N.",1,Undirected
+"Wyckmans, François","de Wael, Jacobus",1,Undirected
+"Wyckmans, François","de Wees, N.",1,Undirected
+"de Wael, Jacobus","de Wees, N.",1,Undirected
+"Haye, Michael","van den Biesche, Michael",1,Undirected
+"Stevenot, Joannes","van den Biesche, Michael",1,Undirected
+"Grosse, Joannes Franciscus","Hoecx, Lambertus",1,Undirected
+"Grosse, Joannes Franciscus","de Ponthier, Joannes Lambertus",1,Undirected
+"Hoecx, Lambertus","de Ponthier, Joannes Lambertus",1,Undirected
+"Harrewijn, François","Verlat, Mattheus",1,Undirected
+"Harrewijn, François","van Henis, Henricus Joannes",1,Undirected
+"Verlat, Mattheus","van Henis, Henricus Joannes",1,Undirected
+"Broers, Joannes Guillelmus","Denique, Petrus Augustinus",1,Undirected
+"Broers, Joannes Guillelmus","Wuyts, Petrus",1,Undirected
+"Denique, Petrus Augustinus","van Kessel, Petrus Franciscus",1,Undirected
+"Harrewijn, François","van Kessel, Petrus Franciscus",1,Undirected
+"Becker, Charles","Gaethoffs, Joannes Michael",1,Undirected
+"Fortune, Nicolaus","Gaethoffs, Joannes Michael",1,Undirected
+"Fortune, Nicolaus","Simons, Antonius",1,Undirected
+"Fortune, Nicolaus","Verhoeven, Joannes",1,Undirected
+"Gaethoffs, Joannes Michael","Simons, Antonius",1,Undirected
+"Gaethoffs, Joannes Michael","Verhoeven, Joannes",1,Undirected
+"Grosse, Joannes Franciscus","van Broeckhoven, Guilielmus",1,Undirected
+"Haye, Michael","Sirjacob, Joannes Baptista",1,Undirected
+"Haye, Michael","van Leempoel, Willem Walric",1,Undirected
+"Sirjacob, Joannes Baptista","van Leempoel, Willem Walric",1,Undirected
+"Verhulst, Petrus Josephus","van Leempoel, Willem Walric",1,Undirected
+"Becker, Charles","Xhignesse, Antonius Josephus",1,Undirected
+"Becker, Charles","Boreux, Joannes Josephus Natalis",1,Undirected
+"Harrewijn, François","Jonckers, Antonius Josephus",1,Undirected
+"Harrewijn, François","Vrammout, Petrus Josephus",1,Undirected
+"Becker, Charles","Crampen, Henricus",1,Undirected
+"Crampen, Henricus","van Leempoel, Willem Walric",1,Undirected
+"Becker, Charles","Bouqueau, Carolus",1,Undirected
+"Becker, Charles","Staumont, Andreas Josephus",1,Undirected
+"Becker, Charles","Liebaert, Jean-Baptiste",1,Undirected
+"Becker, Charles","Ruinet, Ludovicus",1,Undirected
+"Liebaert, Jean-Baptiste","Ruinet, Ludovicus",1,Undirected
+"Van Audenrode, Petrus Franciscus","Van der Linden, Petrus Bernardus",1,Undirected
+"Van Audenrode, Petrus Franciscus","Wautier, Carolus Georgius",1,Undirected
+"Van der Linden, Petrus Bernardus","Wautier, Carolus Georgius",1,Undirected
+"Becker, Charles","de Brienen, Carolus Maximilianus",1,Undirected
+"Becker, Charles","de Backer, Ludovicus",1,Undirected
+"de Backer, Ludovicus","van Damme, Joannes",1,Undirected
+"Becker, Charles","Stevenart, Joannes Baptista",1,Undirected
+"Stevenart, Joannes Baptista","Van Audenrode, Petrus Franciscus",1,Undirected
+"Becker, Charles","Estievenart, Joannes Baptista",1,Undirected
+"Estievenart, Joannes Baptista","Simons, Antonius",1,Undirected
+"Estievenart, Joannes Baptista","Verhoeven, Joannes",1,Undirected
+"Le Grand, Carolus","van Hamont, Joannes Guilielmus",1,Undirected
+"Becker, Charles","Le Grand, Carolus",1,Undirected
+"Beaucarne, Joannes Baptista","Bosch, Jacobus",1,Undirected
+"Beaucarne, Jacobus Ludovicus","Becker, Charles",1,Undirected
+"Beaucarne, Jacobus Ludovicus","Denique, Petrus Augustinus",1,Undirected
+"Beaucarne, Jacobus Ludovicus","Harrewijn, François",1,Undirected
+"Beaucarne, Jacobus Ludovicus","Verheyden, Engelbertus",1,Undirected
+"Beaucarne, Jacobus Ludovicus","Verhoeven, Joannes",1,Undirected
+"Verheyden, Engelbertus","Verhoeven, Joannes",1,Undirected
+"Becker, Charles","Sterpin, Lambertus Antonius",1,Undirected
+"Sterpin, Lambertus Antonius","Van Audenrode, Petrus Franciscus",1,Undirected
+"Becker, Charles","Cruijt, Jacobus Bernardus",1,Undirected
+"Cruijt, Jacobus Bernardus","Heijlen, Petrus Josephus",1,Undirected
+"Thijsbaert, Franciscus Joannes","Van Horick, Andreas",1,Undirected
+"Thijsbaert, Franciscus Joannes","du Mont, Joannes",1,Undirected
+"Van Horick, Andreas","du Mont, Joannes",1,Undirected
+"Fortune, Nicolaus","Ramoen, Jacobus",1,Undirected
+"Brabant, Aegidius","Damman, Petrus",1,Undirected
+"Brabant, Aegidius","Loemans, Arnold",1,Undirected
+"Brabant, Aegidius","Wyckmans, François",1,Undirected
+"Brabant, Aegidius","van Winde, Henricus",1,Undirected
+"Damman, Petrus","Loemans, Arnold",1,Undirected
+"Damman, Petrus","Wyckmans, François",1,Undirected
+"Damman, Petrus","van Winde, Henricus",1,Undirected
+"Loemans, Arnold","van Winde, Henricus",1,Undirected
+"Wyckmans, François","van Winde, Henricus",1,Undirected
+"Becker, Charles","Dubois, Joannes Laurentius",1,Undirected
+"Dubois, Joannes Laurentius","Sauvage, Joannes Petrus",1,Undirected
+"Dubois, Joannes Laurentius","Verhoeven, Joannes",1,Undirected
+"Sauvage, Joannes Petrus","Verhoeven, Joannes",1,Undirected
+"Boel, Quirin","Hermans, Antonius",1,Undirected
+"Boel, Quirin","Tielemans, H.",1,Undirected
+"Hermans, Antonius","Martini, Aegidius",1,Undirected
+"Hermans, Antonius","Tielemans, H.",1,Undirected
+"Hermans, Antonius","Verhoeven, Joannes",1,Undirected
+"Hermans, Antonius","de Gosen, Hieronymus Iacobus",1,Undirected
+"Martini, Aegidius","Tielemans, H.",1,Undirected
+"Martini, Aegidius","Verhoeven, Joannes",1,Undirected
+"Martini, Aegidius","de Gosen, Hieronymus Iacobus",1,Undirected
+"Tielemans, H.","Verhoeven, Joannes",1,Undirected
+"Tielemans, H.","de Gosen, Hieronymus Iacobus",1,Undirected
+"Denique, Petrus Augustinus","Zagers, Cornelius",1,Undirected
+"Denique, Petrus Augustinus","de Smet, Laurentius",1,Undirected
+"Van Gameren, Henricus Gabriël","Zagers, Cornelius",1,Undirected
+"Van Gameren, Henricus Gabriël","de Smet, Laurentius",1,Undirected
+"Zagers, Cornelius","de Smet, Laurentius",1,Undirected
+"Zagers, Cornelius","van Ginderthalen, Philippus",1,Undirected
+"de Smet, Laurentius","van Ginderthalen, Philippus",1,Undirected
+"Denique, Petrus Augustinus","Goffoul, Joannes Baptista",1,Undirected
+"Devisscher, Christophorus","Goffoul, Joannes Baptista",1,Undirected
+"Audenaert, Aegidius Franciscus","Denique, Petrus Augustinus",1,Undirected
+"Audenaert, Aegidius Franciscus","Devisscher, Christophorus",1,Undirected
+"Audenaert, Aegidius Franciscus","Haye, Michael",1,Undirected
+"Audenaert, Aegidius Franciscus","Huybrechts, Peeter",1,Undirected
+"Devisscher, Christophorus","Haye, Michael",1,Undirected
+"Devisscher, Christophorus","Huybrechts, Peeter",1,Undirected
+"Cuisset, Theodorus Franciscus","Haye, Michael",1,Undirected
+"Cuisset, Theodorus Franciscus","Vandeneede, Marcus Antonius",1,Undirected
+"Haye, Michael","Magermans, Gaspar",1,Undirected
+"Haye, Michael","Vandeneede, Marcus Antonius",1,Undirected
+"Magermans, Gaspar","Vandeneede, Marcus Antonius",1,Undirected
+"Boel, Quirin","Flemalle, Ludovicus",1,Undirected
+"Boel, Quirin","Lommelin, Adriaen",1,Undirected
+"Boel, Quirin","de Hollander, Gaspar",1,Undirected
+"Bouttats, Frederik","Flemalle, Ludovicus",1,Undirected
+"Bouttats, Frederik","Thibaut, Sebastianus",1,Undirected
+"Bouttats, Frederik","Verdonck, Martinus",1,Undirected
+"Flemalle, Ludovicus","Lommelin, Adriaen",1,Undirected
+"Flemalle, Ludovicus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Flemalle, Ludovicus","de Hollander, Gaspar",1,Undirected
+"Haye, Michael","Lommelin, Adriaen",1,Undirected
+"Loemans, Arnold","Lommelin, Adriaen",1,Undirected
+"Loemans, Arnold","de Gosen, Hieronymus Iacobus",1,Undirected
+"Lommelin, Adriaen","Thibaut, Sebastianus",1,Undirected
+"Lommelin, Adriaen","Verdonck, Martinus",1,Undirected
+"Lommelin, Adriaen","Wyckmans, François",1,Undirected
+"Lommelin, Adriaen","de Gosen, Hieronymus Iacobus",1,Undirected
+"Thibaut, Sebastianus","de Hollander, Gaspar",1,Undirected
+"Verdonck, Martinus","de Hollander, Gaspar",1,Undirected
+"Wyckmans, François","de Gosen, Hieronymus Iacobus",1,Undirected
+"Flemalle, Ludovicus","Tielemans, H.",1,Undirected
+"Haye, Michael","Tielemans, H.",1,Undirected
+"Loemans, Arnold","Tielemans, H.",1,Undirected
+"Thibaut, Sebastianus","Tielemans, H.",1,Undirected
+"Tielemans, H.","Verdonck, Martinus",1,Undirected
+"Tielemans, H.","Wyckmans, François",1,Undirected
+"Boel, Quirin","Quisthoudt, Guilielmus",1,Undirected
+"Boel, Quirin","Servatii, Simon",1,Undirected
+"Houbraken, Judocus","Quisthoudt, Guilielmus",1,Undirected
+"Houbraken, Judocus","Servatii, Simon",1,Undirected
+"Quisthoudt, Guilielmus","Servatii, Simon",1,Undirected
+"Becker, Charles","During, Joseph",1,Undirected
+"Verberght, Joannes Franciscus","Verhoeven, Joannes",1,Undirected
+"Verberght, Joannes Franciscus","van Hamont, Christianus",1,Undirected
+"Eyben, Arnoldus","Galle, Joannes",1,Undirected
+"Eyben, Arnoldus","Galle, Theodoor",1,Undirected
+"Eyben, Arnoldus","Haye, Michael",1,Undirected
+"Eyben, Arnoldus","Loemans, Arnold",1,Undirected
+"Eyben, Arnoldus","Rucholle, Peeter",1,Undirected
+"Eyben, Arnoldus","Sarens, Guilielmus",1,Undirected
+"Eyben, Arnoldus","Stoffels, Adamus",1,Undirected
+"Eyben, Arnoldus","Wyckmans, François",1,Undirected
+"Eyben, Arnoldus","de Fode, Jacobus",1,Undirected
+"Eyben, Arnoldus","de Hollander, Gaspar",1,Undirected
+"Eyben, Arnoldus","van Merlen, Theodor Joannes",1,Undirected
+"Galle, Joannes","Haye, Michael",1,Undirected
+"Galle, Joannes","Loemans, Arnold",1,Undirected
+"Galle, Joannes","Sarens, Guilielmus",1,Undirected
+"Galle, Joannes","Stoffels, Adamus",1,Undirected
+"Galle, Joannes","de Fode, Jacobus",1,Undirected
+"Galle, Joannes","de Hollander, Gaspar",1,Undirected
+"Galle, Joannes","de Neve, Adrianus",1,Undirected
+"Galle, Theodoor","Haye, Michael",1,Undirected
+"Galle, Theodoor","Loemans, Arnold",1,Undirected
+"Galle, Theodoor","Rucholle, Peeter",1,Undirected
+"Galle, Theodoor","Sarens, Guilielmus",1,Undirected
+"Galle, Theodoor","Stoffels, Adamus",1,Undirected
+"Galle, Theodoor","Wyckmans, François",1,Undirected
+"Galle, Theodoor","de Fode, Jacobus",1,Undirected
+"Galle, Theodoor","de Hollander, Gaspar",1,Undirected
+"Galle, Theodoor","de Neve, Adrianus",1,Undirected
+"Haye, Michael","Sarens, Guilielmus",1,Undirected
+"Haye, Michael","Stoffels, Adamus",1,Undirected
+"Haye, Michael","de Fode, Jacobus",1,Undirected
+"Haye, Michael","de Neve, Adrianus",1,Undirected
+"Loemans, Arnold","Sarens, Guilielmus",1,Undirected
+"Loemans, Arnold","Stoffels, Adamus",1,Undirected
+"Loemans, Arnold","de Fode, Jacobus",1,Undirected
+"Loemans, Arnold","de Neve, Adrianus",1,Undirected
+"Rucholle, Peeter","Sarens, Guilielmus",1,Undirected
+"Rucholle, Peeter","Stoffels, Adamus",1,Undirected
+"Rucholle, Peeter","de Fode, Jacobus",1,Undirected
+"Rucholle, Peeter","de Hollander, Gaspar",1,Undirected
+"Rucholle, Peeter","de Neve, Adrianus",1,Undirected
+"Sarens, Guilielmus","Stoffels, Adamus",1,Undirected
+"Sarens, Guilielmus","Wyckmans, François",1,Undirected
+"Sarens, Guilielmus","de Fode, Jacobus",1,Undirected
+"Sarens, Guilielmus","de Hollander, Gaspar",1,Undirected
+"Sarens, Guilielmus","de Neve, Adrianus",1,Undirected
+"Sarens, Guilielmus","van Merlen, Theodor Joannes",1,Undirected
+"Stoffels, Adamus","Wyckmans, François",1,Undirected
+"Stoffels, Adamus","de Fode, Jacobus",1,Undirected
+"Stoffels, Adamus","de Hollander, Gaspar",1,Undirected
+"Stoffels, Adamus","de Neve, Adrianus",1,Undirected
+"Stoffels, Adamus","van Merlen, Theodor Joannes",1,Undirected
+"Wyckmans, François","de Fode, Jacobus",1,Undirected
+"Wyckmans, François","de Neve, Adrianus",1,Undirected
+"de Fode, Jacobus","de Hollander, Gaspar",1,Undirected
+"de Fode, Jacobus","de Neve, Adrianus",1,Undirected
+"de Fode, Jacobus","van Merlen, Theodor Joannes",1,Undirected
+"de Hollander, Gaspar","de Neve, Adrianus",1,Undirected
+"de Neve, Adrianus","van Merlen, Theodor Joannes",1,Undirected
+"Becker, Charles","Meeusen, Adrianus",1,Undirected
+"Mennekens, Arnoldus","Paulus, Joannes",1,Undirected
+"Mennekens, Arnoldus","Wouters, Joannes",1,Undirected
+"Paulus, Joannes","Rucholle, Peeter",1,Undirected
+"Paulus, Joannes","Wouters, Joannes",1,Undirected
+"Rucholle, Peeter","Wouters, Joannes",1,Undirected
+"Blendeff, Lambert","Lisiers, Norbertus Josephus",1,Undirected
+"Blendeff, Lambert","de Quareux, Gerardus Josephus",1,Undirected
+"Blendeff, Lambert","van den Hove, Joannes",1,Undirected
+"Boel, Quirin","Lisiers, Norbertus Josephus",1,Undirected
+"Boel, Quirin","de Quareux, Gerardus Josephus",1,Undirected
+"Boel, Quirin","van den Hove, Joannes",1,Undirected
+"Huybrechts, Peeter","Lisiers, Norbertus Josephus",1,Undirected
+"Huybrechts, Peeter","de Quareux, Gerardus Josephus",1,Undirected
+"Huybrechts, Peeter","van den Hove, Joannes",1,Undirected
+"Haye, Michael","Placeur, Henricus",1,Undirected
+"Haye, Michael","Stoupy, Joannes Franciscus",1,Undirected
+"Placeur, Henricus","Stoupy, Joannes Franciscus",1,Undirected
+"Baillij, Joannes Franciscus","Dewael, Henricus",1,Undirected
+"Dewael, Henricus","Harrewijn, François",1,Undirected
+"Harrewijn, François","Van Waes, Jacobus",1,Undirected
+"Baes, Martin","Denique, Petrus Augustinus",1,Undirected
+"Baes, Martin","Meuclet, Ph.",1,Undirected
+"Baes, Martin","van Haecht, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Meuclet, Ph.",1,Undirected
+"Denique, Petrus Augustinus","van Haecht, Joannes",1,Undirected
+"Meuclet, Ph.","van Haecht, Joannes",1,Undirected
+"Huveners, Joannes Franciscus","Liebaert, Joannes Baptista",1,Undirected
+"Chainaie, Hubertus","Graven, Franciscus Antonius",1,Undirected
+"Chainaie, Hubertus","de Meezemaker, Josephus Martinus Antonius",1,Undirected
+"Graven, Franciscus Antonius","de Meezemaker, Josephus Martinus Antonius",1,Undirected
+"Henry, Eduardus Josephus Alexander","Raelen, Hubertus",1,Undirected
+"Henry, Eduardus Josephus Alexander","Renardi, Guilielmus",1,Undirected
+"Henry, Eduardus Josephus Alexander",Wibert,1,Undirected
+"Henry, Eduardus Josephus Alexander","Yernaux, Franciscus",1,Undirected
+"Henry, Eduardus Josephus Alexander","Yernaux, Ingelbertus",1,Undirected
+"Raelen, Hubertus","Renardi, Guilielmus",1,Undirected
+"Raelen, Hubertus",Wibert,1,Undirected
+"Raelen, Hubertus","Yernaux, Franciscus",1,Undirected
+"Raelen, Hubertus","Yernaux, Ingelbertus",1,Undirected
+"Renardi, Guilielmus",Wibert,1,Undirected
+"Renardi, Guilielmus","Yernaux, Franciscus",1,Undirected
+"Renardi, Guilielmus","Yernaux, Ingelbertus",1,Undirected
+Wibert,"Yernaux, Franciscus",1,Undirected
+Wibert,"Yernaux, Ingelbertus",1,Undirected
+"Yernaux, Franciscus","Yernaux, Ingelbertus",1,Undirected
+"Gaiffier, Henricus","Haye, Michael",1,Undirected
+"Gaiffier, Henricus","Paridanus, Henricus",1,Undirected
+"Gaiffier, Henricus","Verherent, Antonius",1,Undirected
+"Haye, Michael","Paridanus, Henricus",1,Undirected
+"Haye, Michael","Verherent, Antonius",1,Undirected
+"Paridanus, Henricus","Verherent, Antonius",1,Undirected
+"Jacquelart, Xavier","Simons, Antonius",1,Undirected
+"Damas, Ignatius","Gigault, Carolus Leopoldus Josephus",1,Undirected
+"Damas, Ignatius","Zaman, Joannes Franciscus",1,Undirected
+"Gigault, Carolus Leopoldus Josephus","Verhoeven, Joannes",1,Undirected
+"Gigault, Carolus Leopoldus Josephus","Zaman, Joannes Franciscus",1,Undirected
+"Philippi, Guilielmus","de Wauldret, Philippus C.",1,Undirected
+"Stockmans, Sebastianus","de Wauldret, Philippus C.",1,Undirected
+"Birlens, Symon","Boel, Quirin",1,Undirected
+"Birlens, Symon","Bunnen, Ludovicus",1,Undirected
+"Birlens, Symon","Lauwkens, Laurentius",1,Undirected
+"Birlens, Symon","de Gosen, Hieronymus Iacobus",1,Undirected
+"Boel, Quirin","Bunnen, Ludovicus",1,Undirected
+"Boel, Quirin","Lauwkens, Laurentius",1,Undirected
+"Bunnen, Ludovicus","Lauwkens, Laurentius",1,Undirected
+"Bunnen, Ludovicus","Rucholle, Peeter",1,Undirected
+"Bunnen, Ludovicus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Lauwkens, Laurentius","Rucholle, Peeter",1,Undirected
+"Lauwkens, Laurentius","de Gosen, Hieronymus Iacobus",1,Undirected
+"Hologne, Guilielmus","Pannecoeck, Hieronimus",1,Undirected
+"Hologne, Guilielmus","Vincent, Lambertus",1,Undirected
+"Pannecoeck, Hieronimus","Vincent, Lambertus",1,Undirected
+"De Kock, Laurentius Franciscus","Denique, Petrus Augustinus",1,Undirected
+"De Kock, Laurentius Franciscus","Verheyden, Engelbertus",1,Undirected
+"Bosch, Jacobus","Verhoeven, Joannes",1,Undirected
+"De Kock, Laurentius Franciscus","Verhoeven, Joannes",1,Undirected
+"Gillieaux, Franciscus","van Damme, Joannes",1,Undirected
+"Bultot, Joannes Baptista","Lambillon, Joannes Josephus",1,Undirected
+"Bultot, Joannes Baptista","Verhoeven, Joannes",1,Undirected
+"Lambillon, Joannes Josephus","Verhoeven, Joannes",1,Undirected
+"Forgeur, Josephus","Stienon, Lambertus Josephus",1,Undirected
+"Stienon, Lambertus Josephus","Zaman, Joannes Franciscus",1,Undirected
+"Deckers, Gerardus","Huleu, Joannes Franciscus Gislenus",1,Undirected
+"Deckers, Gerardus","Wuyts, Petrus",1,Undirected
+"Deckers, Gerardus","van Meldert, Joannes Josephus",1,Undirected
+"Huleu, Joannes Franciscus Gislenus","Wuyts, Petrus",1,Undirected
+"Huleu, Joannes Franciscus Gislenus","van Meldert, Joannes Josephus",1,Undirected
+"Wuyts, Petrus","van Meldert, Joannes Josephus",1,Undirected
+"Loemans, Arnold",Wagemaeckers Abrahamus,1,Undirected
+"Rucholle, Peeter",Wagemaeckers Abrahamus,1,Undirected
+"Rucholle, Peeter","de Quareux, Gerardus Josephus",1,Undirected
+"Rucholle, Peeter","van den Hove, Joannes",1,Undirected
+Wagemaeckers Abrahamus,"de Quareux, Gerardus Josephus",1,Undirected
+Wagemaeckers Abrahamus,"van den Hove, Joannes",1,Undirected
+"Becker, Charles","De Leuse, Dionius Josephus",1,Undirected
+"Cornet, Hubertus","Graven, Franciscus Antonius",1,Undirected
+"Cornet, Hubertus","Grondel, Judocus Henricus",1,Undirected
+"Graven, Franciscus Antonius","Grondel, Judocus Henricus",1,Undirected
+"Becker, Charles","de Leuze, Joannes Ludovicus",1,Undirected
+"Van Audenrode, Petrus Franciscus","de Leuze, Joannes Ludovicus",1,Undirected
+"Becker, Charles","van Lissum, Ignatius",1,Undirected
+"Becker, Charles","Verhulst, Petrus Josephus",1,Undirected
+"Becker, Charles","Chokier, Jacobus Mathias",1,Undirected
+"Becker, Charles","Forrette, Joannes Franciscus",1,Undirected
+"Chokier, Jacobus Mathias","Forrette, Joannes Franciscus",1,Undirected
+"Chokier, Jacobus Mathias","Vrammout, Petrus Josephus",1,Undirected
+"Forrette, Joannes Franciscus","Vrammout, Petrus Josephus",1,Undirected
+"Damas, Ignatius","Graven, Franciscus Antonius",1,Undirected
+"Damas, Ignatius","Loemans, Arnold",1,Undirected
+"Damas, Ignatius","van Parijs, Joannes Emmanuel",1,Undirected
+"Graven, Franciscus Antonius","Loemans, Arnold",1,Undirected
+"Graven, Franciscus Antonius","Verhoeven, Joannes",1,Undirected
+"Graven, Franciscus Antonius","van Parijs, Joannes Emmanuel",1,Undirected
+"Loemans, Arnold","van Parijs, Joannes Emmanuel",1,Undirected
+"Verhoeven, Joannes","van Parijs, Joannes Emmanuel",1,Undirected
+"Boel, Quirin","Bossart, Joannes Franciscus",1,Undirected
+"Boel, Quirin","Bultot, Joannes Baptista",1,Undirected
+"Boel, Quirin","Denique, Petrus Augustinus",1,Undirected
+"Bossart, Joannes Franciscus","Bultot, Joannes Baptista",1,Undirected
+"Bossart, Joannes Franciscus","Denique, Petrus Augustinus",1,Undirected
+"Bossart, Joannes Franciscus","Page, Martinus",1,Undirected
+"Bessemers, Michael","Harrewijn, François",1,Undirected
+"Bessemers, Michael","van Anderwerelt, Joannes",1,Undirected
+"Harrewijn, François","van Anderwerelt, Joannes",1,Undirected
+"Haye, Michael","van Anderwerelt, Joannes",1,Undirected
+"Becker, Charles","Collet, Petrus Jacobus Josephus",1,Undirected
+"Gerard, Joannes Josephus","Poullet, Ivo Josephus",1,Undirected
+"Haye, Michael","Narez, Ursmarus",1,Undirected
+"Haye, Michael","Steijart, Jacobus",1,Undirected
+"Narez, Ursmarus","Steijart, Jacobus",1,Undirected
+"Amand, Thomas Josephus","Blendeff, Lambert",1,Undirected
+"Amand, Thomas Josephus","Cocquette, Joannes Baptista",1,Undirected
+"Amand, Thomas Josephus","Crepy, Louis",1,Undirected
+"Amand, Thomas Josephus","Denique, Petrus Augustinus",1,Undirected
+"Amand, Thomas Josephus","Haye, Michael",1,Undirected
+"Amand, Thomas Josephus","Plischart, Maximillianus",1,Undirected
+"Amand, Thomas Josephus","Verhoeven, Joannes",1,Undirected
+"Blendeff, Lambert","Cocquette, Joannes Baptista",1,Undirected
+"Blendeff, Lambert","Crepy, Louis",1,Undirected
+"Blendeff, Lambert","Plischart, Maximillianus",1,Undirected
+"Cocquette, Joannes Baptista","Crepy, Louis",1,Undirected
+"Cocquette, Joannes Baptista","Denique, Petrus Augustinus",1,Undirected
+"Cocquette, Joannes Baptista","Haye, Michael",1,Undirected
+"Cocquette, Joannes Baptista","Plischart, Maximillianus",1,Undirected
+"Cocquette, Joannes Baptista","Verhoeven, Joannes",1,Undirected
+"Crepy, Louis","Denique, Petrus Augustinus",1,Undirected
+"Crepy, Louis","Haye, Michael",1,Undirected
+"Crepy, Louis","Plischart, Maximillianus",1,Undirected
+"Crepy, Louis","Verhoeven, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Plischart, Maximillianus",1,Undirected
+"Haye, Michael","Plischart, Maximillianus",1,Undirected
+"Plischart, Maximillianus","Verhoeven, Joannes",1,Undirected
+"Philippi, Guilielmus","Wandre, Philippus",1,Undirected
+"Stockmans, Sebastianus","Wandre, Philippus",1,Undirected
+"Becker, Charles","Staumont, Remigius Franciscus",1,Undirected
+"Staumont, Remigius Franciscus","Verheyden, Engelbertus",1,Undirected
+"Becker, Charles","Blommaert, Franciscus",1,Undirected
+"Lahaye, Franciscus Josephus","van Haecht, Joannes",1,Undirected
+"Mottin, Joannes Josephus","van Haecht, Joannes",1,Undirected
+"Boonen, Petrus","De Decker, Léger Charles",1,Undirected
+"Boonen, Petrus","Haye, Michael",1,Undirected
+"Boonen, Petrus","van Goirle, Gaspar",1,Undirected
+"Becker, Charles","Geerts, Tilmannus",1,Undirected
+"Barjon, Caesarius","Verheyden, Engelbertus",1,Undirected
+"Haye, Michael","Persijn, Aegidius Augustus",1,Undirected
+"Haye, Michael","Possemier, A.",1,Undirected
+"Persijn, Aegidius Augustus","Possemier, A.",1,Undirected
+"Boel, Quirin","Mastelein, Joannes Franciscus",1,Undirected
+"Boel, Quirin","Vincent, Lambertus",1,Undirected
+"Mastelein, Joannes Franciscus","Vincent, Lambertus",1,Undirected
+"Mastelein, Joannes Franciscus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Vincent, Lambertus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Lengellez, Henricus","Wuyts, Petrus",1,Undirected
+"Damas, Ignatius","Le Febvre, Sismundus",1,Undirected
+"Le Febvre, Sismundus","Verhoeven, Joannes",1,Undirected
+"Eelkens, Petrus Carolus Josephus","Hermans, Carolus",1,Undirected
+"Heijlen, Petrus Josephus","Hermans, Carolus",1,Undirected
+"Hermans, Carolus","Sauvage, Joannes Petrus",1,Undirected
+"Gobbe, Norbertus","Verlat, Mattheus",1,Undirected
+"Blanche, Andreas","Daco, Leo Josephus",1,Undirected
+"Blanche, Andreas","Lauwers, Coenraad",1,Undirected
+"Daco, Leo Josephus","Haye, Michael",1,Undirected
+"Daco, Leo Josephus","Lauwers, Coenraad",1,Undirected
+"Daco, Leo Josephus","Loemans, Arnold",1,Undirected
+"Daco, Leo Josephus","Wauckier, Joannes Baptista",1,Undirected
+"Daco, Leo Josephus","Wyckmans, François",1,Undirected
+"Haye, Michael","Lauwers, Coenraad",1,Undirected
+"Haye, Michael","Wauckier, Joannes Baptista",1,Undirected
+"Lauwers, Coenraad","Loemans, Arnold",1,Undirected
+"Lauwers, Coenraad","Wauckier, Joannes Baptista",1,Undirected
+"Lauwers, Coenraad","Wyckmans, François",1,Undirected
+"Boel, Quirin","Valdor, Joannes",1,Undirected
+"Boel, Quirin","van der Meersche, Franciscus",1,Undirected
+"Rucholle, Peeter","Valdor, Joannes",1,Undirected
+"Rucholle, Peeter","van der Meersche, Franciscus",1,Undirected
+"Scheppers, Joannes Baptista","Valdor, Joannes",1,Undirected
+"Scheppers, Joannes Baptista","van der Meersche, Franciscus",1,Undirected
+"Valdor, Joannes","de Gosen, Hieronymus Iacobus",1,Undirected
+"Valdor, Joannes","van der Meersche, Franciscus",1,Undirected
+"de Gosen, Hieronymus Iacobus","van der Meersche, Franciscus",1,Undirected
+"Boel, Quirin","Petit-Jean, Gaspar Josephus",1,Undirected
+"Boel, Quirin","van Hamont, Christianus",1,Undirected
+"Page, Martinus","Petit-Jean, Gaspar Josephus",1,Undirected
+"Petit-Jean, Gaspar Josephus","Verhoeven, Joannes",1,Undirected
+"Petit-Jean, Gaspar Josephus","van Hamont, Christianus",1,Undirected
+"Blendeff, Lambert","Verspecht, Henricus",1,Undirected
+"Haye, Michael","Verspecht, Henricus",1,Undirected
+"Becker, Charles","Pierssens, Joannes Antonius",1,Undirected
+"Pierssens, Joannes Antonius","Van den Gheyn, Emmanuel Balthasar",1,Undirected
+"Pierssens, Joannes Antonius","Verheyden, Engelbertus",1,Undirected
+"Van den Gheyn, Emmanuel Balthasar","Verheyden, Engelbertus",1,Undirected
+"Malderus, Joannes","de Villegas, Franciscus",1,Undirected
+"Becker, Charles","Le Comte, Philippus Josephus",1,Undirected
+"Le Comte, Philippus Josephus","Minckelers, Jan-Pieter",1,Undirected
+"Denique, Petrus Augustinus","Limnander, Amandus Benedictus",1,Undirected
+"Denique, Petrus Augustinus","van Damme, Joannes",1,Undirected
+"Limnander, Amandus Benedictus","van Damme, Joannes",1,Undirected
+"Becker, Charles","Janssens, Joannes Bernardus",1,Undirected
+"Becker, Charles","Liebaert, Joannes Baptista",1,Undirected
+"Becker, Charles","van Cutsem, Guilielmus",1,Undirected
+"Janssens, Joannes Bernardus","Liebaert, Joannes Baptista",1,Undirected
+"Janssens, Joannes Bernardus","van Cutsem, Guilielmus",1,Undirected
+"Liebaert, Joannes Baptista","van Cutsem, Guilielmus",1,Undirected
+"Becker, Charles","Cools, Joannes Baptista",1,Undirected
+"Cools, Joannes Baptista","Gerard, Joannes Josephus",1,Undirected
+"Cools, Joannes Baptista","Wuyts, Petrus",1,Undirected
+"Gerard, Joannes Josephus","Wuyts, Petrus",1,Undirected
+"Forgeur, Josephus","Ryckaert, Petrus",1,Undirected
+"Forgeur, Josephus","Willems, Guilielmus",1,Undirected
+"Ryckaert, Petrus","Willems, Guilielmus",1,Undirected
+"Becker, Charles","Demarbaix, Carolus Josephus Xaverius",1,Undirected
+"Leonardi, Anthonius","Moituyer, Matthaeus",1,Undirected
+"Leonardi, Anthonius","T'Sas, Cornelius",1,Undirected
+"Leonardi, Anthonius","van der Masen, Gerardus",1,Undirected
+"Moituyer, Matthaeus","T'Sas, Cornelius",1,Undirected
+"Moituyer, Matthaeus","van der Masen, Gerardus",1,Undirected
+"T'Sas, Cornelius","van der Masen, Gerardus",1,Undirected
+"De Vries, Ludovicus Josephus","Fery, Martinus",1,Undirected
+"De Vries, Ludovicus Josephus","Hövelman, Johannes Wilhelmus",1,Undirected
+"Fery, Martinus","Hövelman, Johannes Wilhelmus",1,Undirected
+"Bessemers, Michael","Brunin, Petrus Josephus",1,Undirected
+"Bessemers, Michael","Denique, Petrus Augustinus",1,Undirected
+"Bessemers, Michael","Van Tieghem, Petrus Josephus",1,Undirected
+"Brunin, Petrus Josephus","Denique, Petrus Augustinus",1,Undirected
+"Brunin, Petrus Josephus","Haye, Michael",1,Undirected
+"Brunin, Petrus Josephus","Van Tieghem, Petrus Josephus",1,Undirected
+"Denique, Petrus Augustinus","Van Tieghem, Petrus Josephus",1,Undirected
+"Haye, Michael","Van Tieghem, Petrus Josephus",1,Undirected
+"Boel, Quirin","Eliart, Joannes Baptista",1,Undirected
+"Boel, Quirin","Sauvage, Joannes Petrus",1,Undirected
+"Eliart, Joannes Baptista","Sauvage, Joannes Petrus",1,Undirected
+"Hoecx, Lambertus","Page, Martinus",1,Undirected
+"Hoecx, Lambertus","Van der Stucken, Petrus Celestinus",1,Undirected
+"Hoecx, Lambertus","Verhoeven, Joannes",1,Undirected
+"Page, Martinus","Van der Stucken, Petrus Celestinus",1,Undirected
+"Van der Stucken, Petrus Celestinus","Verhoeven, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Eliart, Joannes Baptista",1,Undirected
+"Eliart, Joannes Baptista","Harrewijn, François",1,Undirected
+"Eliart, Joannes Baptista","Heijlen, Petrus Josephus",1,Undirected
+"Eliart, Joannes Baptista","Verhoeven, Joannes",1,Undirected
+"Boel, Quirin","Du Bois, Nicolas",1,Undirected
+"Boel, Quirin","Wustenraedt, Adrianus",1,Undirected
+"Du Bois, Nicolas","Wustenraedt, Adrianus",1,Undirected
+"Du Bois, Nicolas","de Gosen, Hieronymus Iacobus",1,Undirected
+"Mennekens, Arnoldus","Wustenraedt, Adrianus",1,Undirected
+"Rucholle, Peeter","Wustenraedt, Adrianus",1,Undirected
+"Wustenraedt, Adrianus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Becker, Charles","van Muijsen, Aegidius",1,Undirected
+"Denique, Petrus Augustinus","van Muijsen, Aegidius",1,Undirected
+"Harrewijn, François","Wuyts, Petrus",1,Undirected
+"Harrewijn, François","van Muijsen, Aegidius",1,Undirected
+"Simons, Antonius","Stas, Joannes",1,Undirected
+"Bermyn, Joannes Baptista","Deboeck, Bernardus Josephus",1,Undirected
+"Blendeff, Lambert","Bolswert, Boëtius Adamsz",1,Undirected
+"Blendeff, Lambert","Lamine, Nicolaus",1,Undirected
+"Blendeff, Lambert","Vande Cruys, Sebastianus",1,Undirected
+"Blendeff, Lambert","van Bommel, Cornelius",1,Undirected
+"Boel, Quirin","Bolswert, Boëtius Adamsz",1,Undirected
+"Boel, Quirin","Huybrechts, Peeter",1,Undirected
+"Boel, Quirin","Lamine, Nicolaus",1,Undirected
+"Boel, Quirin","Vande Cruys, Sebastianus",1,Undirected
+"Boel, Quirin","van Bommel, Cornelius",1,Undirected
+"Bolswert, Boëtius Adamsz","Lamine, Nicolaus",1,Undirected
+"Bolswert, Boëtius Adamsz","Loemans, Arnold",1,Undirected
+"Bolswert, Boëtius Adamsz","Vande Cruys, Sebastianus",1,Undirected
+"Bolswert, Boëtius Adamsz","Wyckmans, François",1,Undirected
+"Bolswert, Boëtius Adamsz","van Bommel, Cornelius",1,Undirected
+"Haye, Michael","Vande Cruys, Sebastianus",1,Undirected
+"Haye, Michael","van Bommel, Cornelius",1,Undirected
+"Huybrechts, Peeter","Lamine, Nicolaus",1,Undirected
+"Huybrechts, Peeter","Vande Cruys, Sebastianus",1,Undirected
+"Huybrechts, Peeter","Wyckmans, François",1,Undirected
+"Huybrechts, Peeter","van Bommel, Cornelius",1,Undirected
+"Lamine, Nicolaus","Loemans, Arnold",1,Undirected
+"Lamine, Nicolaus","Vande Cruys, Sebastianus",1,Undirected
+"Lamine, Nicolaus","Wyckmans, François",1,Undirected
+"Lamine, Nicolaus","van Bommel, Cornelius",1,Undirected
+"Loemans, Arnold","Vande Cruys, Sebastianus",1,Undirected
+"Loemans, Arnold","van Bommel, Cornelius",1,Undirected
+"Vande Cruys, Sebastianus","Wyckmans, François",1,Undirected
+"Vande Cruys, Sebastianus","van Bommel, Cornelius",1,Undirected
+"Wyckmans, François","van Bommel, Cornelius",1,Undirected
+"Denique, Petrus Augustinus","Marij, Maximilianus Emmanuel",1,Undirected
+"Denique, Petrus Augustinus","Thomas, Jan",1,Undirected
+"Denique, Petrus Augustinus","van Billoen, Philippus",1,Undirected
+"Haye, Michael","Marij, Maximilianus Emmanuel",1,Undirected
+"Haye, Michael","van Billoen, Philippus",1,Undirected
+"Loemans, Arnold","Marij, Maximilianus Emmanuel",1,Undirected
+"Loemans, Arnold","van Billoen, Philippus",1,Undirected
+"Marij, Maximilianus Emmanuel","Thomas, Jan",1,Undirected
+"Marij, Maximilianus Emmanuel","van Billoen, Philippus",1,Undirected
+"Thomas, Jan","van Billoen, Philippus",1,Undirected
+"Blendeff, Lambert","De Libotton, Joannes Josephus",1,Undirected
+"De Libotton, Joannes Josephus","Denique, Petrus Augustinus",1,Undirected
+"De Libotton, Joannes Josephus","Haye, Michael",1,Undirected
+"De Libotton, Joannes Josephus","Huybrechts, Peeter",1,Undirected
+"De Libotton, Joannes Josephus","Page, Martinus",1,Undirected
+"De Libotton, Joannes Josephus","Verhoeven, Joannes",1,Undirected
+"De Libotton, Joannes Josephus","Verlaine, Carolus",1,Undirected
+"Haye, Michael","Page, Martinus",1,Undirected
+"Haye, Michael","Verlaine, Carolus",1,Undirected
+"Huybrechts, Peeter","Page, Martinus",1,Undirected
+"Huybrechts, Peeter","Verhoeven, Joannes",1,Undirected
+"Huybrechts, Peeter","Verlaine, Carolus",1,Undirected
+"Verhoeven, Joannes","Verlaine, Carolus",1,Undirected
+"Becker, Charles","Duquesne, Robertus Josephus",1,Undirected
+"Duquesne, Robertus Josephus","Fortune, Nicolaus",1,Undirected
+"Becker, Charles","Jacobi, Joannes",1,Undirected
+"Sauvage, Joannes Petrus","Schruers, Joannes Cyprianus",1,Undirected
+"Denique, Petrus Augustinus","van Beynen, Waltherus",1,Undirected
+"Harrewijn, François","van Beynen, Waltherus",1,Undirected
+"Verhoeven, Joannes","van Beynen, Waltherus",1,Undirected
+"Becker, Charles","Le Lievre, Joachim",1,Undirected
+"Le Lievre, Joachim","Van der Linden, Petrus Bernardus",1,Undirected
+"Brouwers, P. M","van Leempoel, Willem Walric",1,Undirected
+"Bolswert, Boëtius Adamsz","Claude, Guilielmus",1,Undirected
+"Bolswert, Boëtius Adamsz","Verhoeven, Joannes",1,Undirected
+"Bolswert, Boëtius Adamsz","van Damme, Joannes",1,Undirected
+"Claude, Guilielmus","Verhoeven, Joannes",1,Undirected
+"Claude, Guilielmus","van Damme, Joannes",1,Undirected
+"Verhoeven, Joannes","van Damme, Joannes",1,Undirected
+"Cinck, Antonius","Haye, Michael",1,Undirected
+"Du Bois, Natalis","Haye, Michael",1,Undirected
+"Dues, Arnoldus Godefridus","Haye, Michael",1,Undirected
+"Denique, Petrus Augustinus","Lauvaux, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Wauters, Gisbertus",1,Undirected
+"Harrewijn, François","Lauvaux, Joannes",1,Undirected
+"Harrewijn, François","Wauters, Gisbertus",1,Undirected
+"Lauvaux, Joannes","Wauters, Gisbertus",1,Undirected
+"Eyben, Arnoldus","Huijgen, Thomas",1,Undirected
+"Huijgen, Thomas","de Neve, Adrianus",1,Undirected
+"Colaert, Joannes","Haye, Michael",1,Undirected
+"Colaert, Joannes","Huygens, Gommarus",1,Undirected
+"Colaert, Joannes","Quellinus, Erasmus",1,Undirected
+"Colaert, Joannes","de Gosen, Hieronymus Iacobus",1,Undirected
+"Colaert, Joannes","de Hollander, Gaspar",1,Undirected
+"Colaert, Joannes","de Passe, Crispijn",1,Undirected
+"Colaert, Joannes","van Merlen, Theodor Joannes",1,Undirected
+"Haye, Michael","Huygens, Gommarus",1,Undirected
+"Haye, Michael","Quellinus, Erasmus",1,Undirected
+"Huygens, Gommarus","Quellinus, Erasmus",1,Undirected
+"Huygens, Gommarus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Huygens, Gommarus","de Hollander, Gaspar",1,Undirected
+"Huygens, Gommarus","de Passe, Crispijn",1,Undirected
+"Huygens, Gommarus","van Merlen, Theodor Joannes",1,Undirected
+"Quellinus, Erasmus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Quellinus, Erasmus","de Hollander, Gaspar",1,Undirected
+"Quellinus, Erasmus","de Passe, Crispijn",1,Undirected
+"Quellinus, Erasmus","van Merlen, Theodor Joannes",1,Undirected
+"de Gosen, Hieronymus Iacobus","de Passe, Crispijn",1,Undirected
+"de Passe, Crispijn","van Merlen, Theodor Joannes",1,Undirected
+"Becker, Charles","Smeisters, Wilhelmus",1,Undirected
+"Becker, Charles","Van Audenrode, Petrus",1,Undirected
+"Blendeff, Lambert","Smeisters, Wilhelmus",1,Undirected
+"Blendeff, Lambert","Van Audenrode, Petrus",1,Undirected
+"Smeisters, Wilhelmus","Van Audenrode, Petrus",1,Undirected
+"Denique, Petrus Augustinus","Moers, Joannes",1,Undirected
+"Denique, Petrus Augustinus","de Meezemaker, Josephus Martinus Antonius",1,Undirected
+"Moers, Joannes","de Meezemaker, Josephus Martinus Antonius",1,Undirected
+"Collet, Jacobus","Mennekens, Arnoldus",1,Undirected
+"Blanche, Andreas","Blendeff, Lambert",1,Undirected
+"Blanche, Andreas","van Schoor, Dionisius",1,Undirected
+"Blendeff, Lambert","Wauckier, Joannes Baptista",1,Undirected
+"Blendeff, Lambert","van Schoor, Dionisius",1,Undirected
+"Loemans, Arnold","van Schoor, Dionisius",1,Undirected
+"Wauckier, Joannes Baptista","van Schoor, Dionisius",1,Undirected
+"Wyckmans, François","van Schoor, Dionisius",1,Undirected
+"Boel, Quirin","Roucourt, Joannes",1,Undirected
+"Roucourt, Joannes","Verhoeven, Joannes",1,Undirected
+"Roucourt, Joannes","de Gosen, Hieronymus Iacobus",1,Undirected
+"Becker, Charles","Goubau, Eugenius",1,Undirected
+"Denique, Petrus Augustinus","Goubau, Eugenius",1,Undirected
+"Forgeur, Josephus","Goubau, Eugenius",1,Undirected
+"Hermans, Carolus","Minckelers, Jan-Pieter",1,Undirected
+"Hermans, Carolus","Sproclants, Joannes Libertus",1,Undirected
+"Minckelers, Jan-Pieter","Sproclants, Joannes Libertus",1,Undirected
+"Becker, Charles","Ullens, Gaspar",1,Undirected
+"Harrewijn, François","Ullens, Gaspar",1,Undirected
+"Borghs, Guilielmus","Cornet, Hubertus",1,Undirected
+"Borghs, Guilielmus","Engelbert, Antonius Josephus",1,Undirected
+"Cornet, Hubertus","Engelbert, Antonius Josephus",1,Undirected
+"Boel, Quirin","Vanden Kerckhoven, Daniel",1,Undirected
+"Houbraken, Judocus","Rucholle, Peeter",1,Undirected
+"Houbraken, Judocus","Scheppers, Joannes Baptista",1,Undirected
+"Houbraken, Judocus","Vanden Kerckhoven, Daniel",1,Undirected
+"Houbraken, Judocus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Rucholle, Peeter","Vanden Kerckhoven, Daniel",1,Undirected
+"Scheppers, Joannes Baptista","Vanden Kerckhoven, Daniel",1,Undirected
+"Vanden Kerckhoven, Daniel","de Gosen, Hieronymus Iacobus",1,Undirected
+"Bricoult, Petrus Josephus","Sauvage, Joannes Petrus",1,Undirected
+"De Noefbourgh, Joannes Franciscus Josephus","Haye, Michael",1,Undirected
+"De Noefbourgh, Joannes Franciscus Josephus","Loemans, Arnold",1,Undirected
+"De Noefbourgh, Joannes Franciscus Josephus","Schiets, Judocus",1,Undirected
+"De Noefbourgh, Joannes Franciscus Josephus","Wyckmans, François",1,Undirected
+"Haye, Michael","Schiets, Judocus",1,Undirected
+"Loemans, Arnold","Schiets, Judocus",1,Undirected
+"Schiets, Judocus","Wyckmans, François",1,Undirected
+"Huart, Philippus","Schadaeus, Joannes",1,Undirected
+"Huart, Philippus","de Lerze, Anthonius",1,Undirected
+"Schadaeus, Joannes","de Lerze, Anthonius",1,Undirected
+"Blendeff, Lambert","Van Nuffel, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Van Nuffel, Joannes",1,Undirected
+"Page, Martinus","Van Nuffel, Joannes",1,Undirected
+"Van Nuffel, Joannes","Verlaine, Carolus",1,Undirected
+"Becker, Charles","Mormael, Joannes Baptista",1,Undirected
+"Becker, Charles","Misonne, Augustus Josephus",1,Undirected
+"Ghenne, Thomas Lambertus","Le Page, Guilielmus",1,Undirected
+"Le Page, Guilielmus","Petit, Hermannus Josephus",1,Undirected
+"Le Page, Guilielmus","Verhoeven, Joannes",1,Undirected
+"De Moitemont, Nicolaus Josephus Maximilianus","van Billoen, Philippus",1,Undirected
+"Deckers, Gerardus","Denique, Petrus Augustinus",1,Undirected
+"Deckers, Gerardus","Harrewijn, François",1,Undirected
+"Deckers, Gerardus","Lodewijckx, Dominicus Josephus",1,Undirected
+"Deckers, Gerardus","Verberght, Joannes Franciscus",1,Undirected
+"Denique, Petrus Augustinus","Lodewijckx, Dominicus Josephus",1,Undirected
+"Denique, Petrus Augustinus","Verberght, Joannes Franciscus",1,Undirected
+"Harrewijn, François","Lodewijckx, Dominicus Josephus",1,Undirected
+"Harrewijn, François","Verberght, Joannes Franciscus",1,Undirected
+"Lodewijckx, Dominicus Josephus","Verberght, Joannes Franciscus",1,Undirected
+"Boel, Quirin","Stapleaux, Hendricus",1,Undirected
+"Rucholle, Peeter","Stapleaux, Hendricus",1,Undirected
+"Rucholle, Peeter","de Jode, Pieter",1,Undirected
+"Stapleaux, Hendricus","de Gosen, Hieronymus Iacobus",1,Undirected
+"Stapleaux, Hendricus","de Jode, Pieter",1,Undirected
+"Becker, Charles","Gelders, Jacobus Josephus Emmanuel",1,Undirected
+"Denique, Petrus Augustinus","Gelders, Jacobus Josephus Emmanuel",1,Undirected
+"Gelders, Jacobus Josephus Emmanuel","Harrewijn, François",1,Undirected
+"Gelders, Jacobus Josephus Emmanuel","Heijlen, Petrus Josephus",1,Undirected
+"Gelders, Jacobus Josephus Emmanuel","Verhoeven, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Fruytiers, Lodewyck Joseph",1,Undirected
+"Denique, Petrus Augustinus","Petit, Hermannus Josephus",1,Undirected
+"Denique, Petrus Augustinus","Van Aerschot, Michael",1,Undirected
+"Fruytiers, Lodewyck Joseph","Petit, Hermannus Josephus",1,Undirected
+"Fruytiers, Lodewyck Joseph","Van Aerschot, Michael",1,Undirected
+"Bolle, Petrus","Du Chesne, Andreas",1,Undirected
+"Bolle, Petrus","Wyckmans, François",1,Undirected
+"Bolle, Petrus","de Passe, Crispijn",1,Undirected
+"Bolle, Petrus","van Lisebetten, Peter",1,Undirected
+"Du Chesne, Andreas","Wyckmans, François",1,Undirected
+"Du Chesne, Andreas","de Passe, Crispijn",1,Undirected
+"Du Chesne, Andreas","van Lisebetten, Peter",1,Undirected
+"Wyckmans, François","de Passe, Crispijn",1,Undirected
+"Wyckmans, François","van Lisebetten, Peter",1,Undirected
+"de Passe, Crispijn","van Lisebetten, Peter",1,Undirected
+"Van Peteghem, Joannes Guilielmus","Verlaine, Carolus",1,Undirected
+"Rossi, Carolus Hieronymus Victor","Verhoeven, Joannes",1,Undirected
+"Blendeff, Lambert","Rossi, Carolus Hieronymus Victor",1,Undirected
+"Blendeff, Lambert","Verheyden, Engelbertus",1,Undirected
+"Becker, Charles","Lippens, Joannes Franciscus",1,Undirected
+"Denique, Petrus Augustinus","Lippens, Joannes Franciscus",1,Undirected
+"Lippens, Joannes Franciscus","Rossi, Carolus Hieronymus Victor",1,Undirected
+"Lippens, Joannes Franciscus","Verheyden, Engelbertus",1,Undirected
+"Bosch, Jacobus","Harrewijn, François",1,Undirected
+"Harrewijn, François","Rossi, Carolus Hieronymus Victor",1,Undirected
+"Mannaij, Joannes Petrus","Van Vergelo, Philippus",1,Undirected
+"Mannaij, Joannes Petrus","Verlat, Mattheus",1,Undirected
+"Mannaij, Joannes Petrus","van Leempoel, Willem Walric",1,Undirected
+"Van Vergelo, Philippus","Verlat, Mattheus",1,Undirected
+"Van Vergelo, Philippus","van Leempoel, Willem Walric",1,Undirected
+"Verlat, Mattheus","van Leempoel, Willem Walric",1,Undirected
+"Delloye, Joannes","Desmarets, Ferdinandus Josephus",1,Undirected
+"Delloye, Joannes","Enoch, Gaspar Jean",1,Undirected
+"Delloye, Joannes","Francke, Hermannus",1,Undirected
+"Desmarets, Ferdinandus Josephus","Enoch, Gaspar Jean",1,Undirected
+"Desmarets, Ferdinandus Josephus","Francke, Hermannus",1,Undirected
+"Enoch, Gaspar Jean","Francke, Hermannus",1,Undirected
+"Broechem, Eustachius","ab Angelis, Guilielmus",1,Undirected
+"Broechem, Eustachius","van Dyck, Joannes",1,Undirected
+"ab Angelis, Guilielmus","van Dyck, Joannes",1,Undirected
+"Colins, Antonius","Loncinus, Matthias",1,Undirected
+"Colins, Antonius","Michon, Petrus",1,Undirected
+"Colins, Antonius","de Bundele, Johannes",1,Undirected
+"Loncinus, Matthias","Michon, Petrus",1,Undirected
+"Loncinus, Matthias","de Bundele, Johannes",1,Undirected
+"Michon, Petrus","de Bundele, Johannes",1,Undirected
+"de Meulder, Franciscus","van Cutsem, Guilielmus",1,Undirected
+"Debiefve, Carolus Josephus","Van Audenrode, Petrus Franciscus",1,Undirected
+"Huens, Joannes","Salembier, Petrus",1,Undirected
+"Huens, Joannes","de Leu, Thomas",1,Undirected
+"Salembier, Petrus","de Leu, Thomas",1,Undirected
+"Bonnart, Jean-Baptiste","Verhoeven, Joannes",1,Undirected
+"Bonnart, Jean-Baptiste","Zaman, Joannes Franciscus",1,Undirected
+"Bonnart, Jean-Baptiste","de Meulder, Franciscus",1,Undirected
+"Verhoeven, Joannes","de Meulder, Franciscus",1,Undirected
+"Zaman, Joannes Franciscus","de Meulder, Franciscus",1,Undirected
+"Fery, Martinus","Scheppers, Joannes",1,Undirected
+"Goronne, Martinus Andreas","Haye, Michael",1,Undirected
+"Goronne, Martinus Andreas","Loemans, Arnold",1,Undirected
+"Goronne, Martinus Andreas","Thomas, Jan",1,Undirected
+"Denique, Petrus Augustinus","Stalon, Joannes Franciscus",1,Undirected
+"Sauvage, Joannes Petrus","Stalon, Joannes Franciscus",1,Undirected
+"Haye, Michael","van Riethoven, Cornelius",1,Undirected
+"Lamine, Nicolaus","van Riethoven, Cornelius",1,Undirected
+"Lamine, Nicolaus","van den Hove, Joannes",1,Undirected
+"van Riethoven, Cornelius","van den Hove, Joannes",1,Undirected
+"Goudt, Philippus","Sillevoorts, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Simons, Antonius",1,Undirected
+"Bolswert, Boëtius Adamsz","De Decker, Léger Charles",1,Undirected
+"Bolswert, Boëtius Adamsz","van Goirle, Gaspar",1,Undirected
+"Bolswert, Boëtius Adamsz","van Kampen, Guilielmus",1,Undirected
+"De Decker, Léger Charles","Huybrechts, Peeter",1,Undirected
+"De Decker, Léger Charles","van Kampen, Guilielmus",1,Undirected
+"Haye, Michael","van Kampen, Guilielmus",1,Undirected
+"Huybrechts, Peeter","van Goirle, Gaspar",1,Undirected
+"Huybrechts, Peeter","van Kampen, Guilielmus",1,Undirected
+"van Goirle, Gaspar","van Kampen, Guilielmus",1,Undirected
+"Billiet, Augustinus","Fery, Martinus",1,Undirected
+"Froidebize, Matthias","van Houthem, Joannes",1,Undirected
+"Bardoul, Nicolaus","van Houthem, Joannes",1,Undirected
+"Billiet, Augustinus","Forgeur, Josephus",1,Undirected
+"Forgeur, Josephus","van Zandycke, Franciscus",1,Undirected
+"Denique, Petrus Augustinus","Zaman, Joannes Franciscus",1,Undirected
+"Harrewijn, François","Zaman, Joannes Franciscus",1,Undirected
+"Mertens, Matthias","Van Vianen, Matthaeus",1,Undirected
+"Mertens, Joannes Baptista","Wuyts, Petrus",1,Undirected
+"Gerard, Joannes Josephus","Nys, Petrus Franciscus",1,Undirected
+"Tambuyser, Servatius","de Blanckart, Franciscus Theodoricus",1,Undirected
+"Becker, Charles","De Goes, Carolus",1,Undirected
+"Hermans, Thomas","Verhoeven, Joannes",1,Undirected
+"Hermans, Thomas","van Haecht, Joannes",1,Undirected
+"Verhoeven, Joannes","van Haecht, Joannes",1,Undirected
+"Moituyer, Matthaeus","Schandelius, Tilmannus",1,Undirected
+"Moituyer, Matthaeus","Tambuyser, Servatius",1,Undirected
+"Schandelius, Tilmannus","Tambuyser, Servatius",1,Undirected
+"Becker, Charles","Proost, Joannes",1,Undirected
+"Denique, Petrus Augustinus","Proost, Joannes",1,Undirected

@@ -1,0 +1,1146 @@
+Record_ID,contrib_role,contrib_name,pedagogy
+9984817940101488,professor,"Werpin, Henricus",Falconis
+9984817940101488,professor,"Van Vianen, Franciscus",Falconis
+9984817940101488,student,"Ketelers, Augustinus",Falconis
+9984882080101488,professor,"Verberght, Joannes Franciscus",Porci
+9984882080101488,professor,"van Hamont, Christianus",Porci
+9984882080101488,engraver,"Verhoeven, Joannes",Porci
+9984889740101488,professor,"Eyben, Arnoldus",Porci
+9984889740101488,professor,"de Neve, Adrianus",Porci
+9984889740101488,professor,"Sarens, Guilielmus",Porci
+9984889740101488,professor,"Stoffels, Adamus",Porci
+9984889740101488,student,"de Fode, Jacobus",Porci
+9984889740101488,engraver,"Loemans, Arnold",Porci
+9984889740101488,engraver,"Wyckmans, François",Porci
+9984889740101488,engraver,"Galle, Theodoor",Porci
+9984889740101488,engraver,"Rucholle, Peeter",Porci
+9984889740101488,engraver,"Galle, Joannes",Porci
+9984889740101488,engraver,"de Hollander, Gaspar",Porci
+9984889740101488,engraver,"van Merlen, Theodor Joannes",Porci
+9984889740101488,engraver,"Haye, Michael",Porci
+9984813000101488,professor,"Thibaut, Sebastianus",Castri
+9984813000101488,professor,"Flemalle, Ludovicus",Castri
+9984813000101488,student,"Verdonck, Martinus",Castri
+9984813000101488,engraver,"Haye, Michael",Castri
+9984813000101488,engraver,"Tielemans, H.",Castri
+9984813000101488,engraver,"Loemans, Arnold",Castri
+9984813000101488,engraver,"Wyckmans, François",Castri
+9984831760101488,professor,"Houbraken, Judocus",Porci
+9984831760101488,professor,"Servatii, Simon",Porci
+9984831760101488,student,"Quisthoudt, Guilielmus",Porci
+9984831760101488,engraver,"Boel, Quirin",Porci
+9984915010101488,student,"van Geest, Joannes",Porci
+9984909340101488,professor,"Werpin, Henricus",Falconis
+9984909340101488,professor,"Van Vianen, Franciscus",Falconis
+9984909340101488,student,"Ketelers, Augustinus",Falconis
+9984806480101488,professor,"Thibaut, Sebastianus",Castri
+9984806480101488,professor,"Flemalle, Ludovicus",Castri
+9984806480101488,student,"Verdonck, Martinus",Castri
+9984806480101488,engraver,"Loemans, Arnold",Castri
+9984806480101488,engraver,"Wyckmans, François",Castri
+9984806480101488,engraver,"Lommelin, Adriaen",Castri
+9984806480101488,engraver,"de Hollander, Gaspar",Castri
+9984806480101488,engraver,"de Gosen, Hieronymus Iacobus",Castri
+9984806480101488,engraver,"Bouttats, Frederik",Castri
+9984806480101488,engraver,"Haye, Michael",Castri
+9984806480101488,engraver,"Boel, Quirin",Castri
+9984809220101488,professor,"Thibaut, Sebastianus",Castri
+9984809220101488,student,"Verdonck, Martinus",Castri
+9984809220101488,engraver,"Boel, Quirin",Castri
+9984809220101488,engraver,"de Gosen, Hieronymus Iacobus",Castri
+9984879010101488,student,"During, Joseph",Porci
+9984879010101488,engraver,"Becker, Charles",Porci
+9984825290101488,professor,"Werpin, Henricus",Falconis
+9984825290101488,student,"Ketelers, Augustinus",Falconis
+9992137179101488,student,"De Leuse, Dionius Josephus",Lilii
+9992137179101488,engraver,"Becker, Charles",Lilii
+9992137297401488,professor,"Van der Linden, Petrus Bernardus",Porci
+9992137297401488,student,"Verhulst, Petrus Josephus",Porci
+9992137297401488,engraver,"Becker, Charles",Porci
+9992136105801488,professor,"Deckers, Gerardus",Porci
+9992136105801488,professor,"Wuyts, Petrus",Porci
+9992136105801488,student,"Huleu, Joannes Franciscus Gislenus",Porci
+9992136105801488,student,"van Meldert, Joannes Josephus",Porci
+9992146151501488,professor,"Bermyn, Joannes Baptista",Lilii
+9992136098101488,professor,"Zaman, Joannes Franciscus",Lilii
+9992136098101488,professor,"Forgeur, Josephus",Lilii
+9992136098101488,student,"Stienon, Lambertus Josephus",Lilii
+9992137296201488,student,"van Lissum, Ignatius",Castri
+9992137296201488,engraver,"Becker, Charles",Castri
+9992137290401488,professor,"Van Audenrode, Petrus Franciscus",Porci
+9992137290401488,student,"de Leuze, Joannes Ludovicus",Porci
+9992137290401488,engraver,"Becker, Charles",Porci
+9992146706401488,professor,"Page, Martinus",Porci
+9992146706401488,student,"Lambillon, Joannes Josephus",Porci
+9992146706401488,engraver,"Denique, Petrus Augustinus",Porci
+9992136094301488,professor,"Page, Martinus",Porci
+9992136094301488,professor,"Bultot, Joannes Baptista",Porci
+9992136094301488,student,"Lambillon, Joannes Josephus",Porci
+9992136094301488,engraver,"Verhoeven, Joannes",Porci
+9992136094301488,engraver,"Denique, Petrus Augustinus",Porci
+9992136093101488,student,"Lahaye, Franciscus Josephus",Falconis
+9992146323901488,student,"Lahaye, Franciscus Josephus",Falconis
+9992146321001488,student,"Lahaye, Franciscus Josephus",Falconis
+9992146321001488,engraver,"Becker, Charles",Falconis
+9992146318201488,student,"Lahaye, Franciscus Josephus",Falconis
+9992146318201488,engraver,"Becker, Charles",Falconis
+9992146988901488,professor,"Mottin, Joannes Josephus",Falconis
+9992146988901488,student,"Lahaye, Franciscus Josephus",Falconis
+9992146988901488,engraver,"Becker, Charles",Falconis
+9992146985601488,professor,"Mottin, Joannes Josephus",Falconis
+9992146985601488,professor,"van Haecht, Joannes",Falconis
+9992146985601488,student,"Lahaye, Franciscus Josephus",Falconis
+9992146985601488,engraver,"Becker, Charles",Falconis
+9992135943601488,professor,"Birlens, Symon",Castri
+9992135943601488,professor,"Lauwkens, Laurentius",Castri
+9992135943601488,student,"Bunnen, Ludovicus",Castri
+9992135943601488,engraver,"Boel, Quirin",Castri
+9992135943601488,engraver,"de Gosen, Hieronymus Iacobus",Castri
+9992135943601488,engraver,"Rucholle, Peeter",Castri
+9992146860001488,student,"Blommaert, Franciscus",Falconis
+9992146860001488,engraver,"Becker, Charles",Falconis
+9992146857301488,professor,"Verheyden, Engelbertus",Castri
+9992146857301488,student,"Staumont, Remigius Franciscus",Castri
+9992146857301488,engraver,"Becker, Charles",Castri
+9992136085301488,professor,"van Damme, Joannes",Castri
+9992136085301488,student,"Gillieaux, Franciscus",Castri
+9992136083201488,professor,"Bosch, Jacobus",Castri
+9992136083201488,student,"De Kock, Laurentius Franciscus",Castri
+9992136083201488,engraver,"Verhoeven, Joannes",Castri
+9992136082201488,professor,"Bosch, Jacobus",Castri
+9992136082201488,professor,"Verheyden, Engelbertus",Castri
+9992136082201488,student,"De Kock, Laurentius Franciscus",Castri
+9992136082201488,engraver,"Denique, Petrus Augustinus",Castri
+9992146848801488,professor,"Minckelers, Jan-Pieter",Falconis
+9992146848801488,student,"Marselle, Joannes Josephus",Falconis
+9992146848801488,engraver,"Becker, Charles",Falconis
+9992147495401488,professor,"Minckelers, Jan-Pieter",Falconis
+9992147495401488,student,"Marselle, Joannes Josephus",Falconis
+9992147495401488,engraver,"Becker, Charles",Falconis
+9992147782501488,professor,"De Decker, Léger Charles",Castri
+9992147782501488,professor,"van Goirle, Gaspar",Castri
+9992147782501488,student,"Boonen, Petrus",Castri
+9992147782501488,engraver,"Haye, Michael",Castri
+9992148095901488,student,"Geerts, Tilmannus",Castri
+9992148095901488,engraver,"Becker, Charles",Castri
+9992136072701488,professor,"Vincent, Lambertus",Falconis
+9992136072701488,student,"Hologne, Guilielmus",Falconis
+9992136072701488,student,"Pannecoeck, Hieronimus",Falconis
+9992148605801488,professor,"Verheyden, Engelbertus",Castri
+9992148605801488,student,"Barjon, Caesarius",Castri
+9992136545901488,professor,"van den Hove, Joannes",Castri
+9992136545901488,professor,"de Quareux, Gerardus Josephus",Castri
+9992136545901488,student,Wagemaeckers Abrahamus,Castri
+9992136545901488,engraver,"Loemans, Arnold",Castri
+9992136545901488,engraver,"Rucholle, Peeter",Castri
+9992148802601488,student,"Persijn, Aegidius Augustus",Castri
+9992148802601488,engraver,"Haye, Michael",Castri
+9992148802601488,engraver,"Possemier, A.",Castri
+9992148600301488,student,"van Spoelberch, Joannes Henricus Josephus",Lilii
+9992133091401488,professor,"Liebaert, Joannes Baptista",Lilii
+9992133091401488,student,"Huveners, Joannes Franciscus",Lilii
+9992149184401488,student,"Vanderlinde, Joannes",Porci
+9992149181501488,professor,"Wuyts, Petrus",Porci
+9992149181501488,student,"Lengellez, Henricus",Porci
+9992149490701488,engraver,"Verhoeven, Joannes",Castri
+9992149490701488,engraver,"Denique, Petrus Augustinus",Castri
+9992149165001488,professor,"Vincent, Lambertus",Falconis
+9992149165001488,student,"Mastelein, Joannes Franciscus",Falconis
+9992149165001488,engraver,"Boel, Quirin",Falconis
+9992149165001488,engraver,"de Gosen, Hieronymus Iacobus",Falconis
+9992133203501488,professor,"Mennekens, Arnoldus",Porci
+9992133203501488,professor,"Du Bois, Nicolas",Porci
+9992133203501488,student,"Van Wijckersloot, Cornelius",Porci
+9992133203501488,engraver,"Rucholle, Peeter",Porci
+9992150601501488,professor,"Damas, Ignatius",Lilii
+9992150601501488,student,"Le Febvre, Sismundus",Lilii
+9992150601501488,engraver,"Verhoeven, Joannes",Lilii
+9992150904801488,professor,"Sauvage, Joannes Petrus",Falconis
+9992150904801488,professor,"Heijlen, Petrus Josephus",Falconis
+9992150904801488,professor,"Hermans, Carolus",Falconis
+9992150904801488,student,"Eelkens, Petrus Carolus Josephus",Falconis
+9992150904801488,engraver,"Becker, Charles",Falconis
+9992150960001488,professor,"Verlat, Mattheus",Porci
+9992150960001488,student,"Quewet, Joannes Josephus",Porci
+9992150960001488,student,"Gobbe, Norbertus",Porci
+9992150960001488,engraver,"Becker, Charles",Porci
+9992151405501488,engraver,"Denique, Petrus Augustinus",Castri
+9992151405501488,engraver,"Becker, Charles",Castri
+9992151397201488,engraver,"Verhoeven, Joannes",Castri
+9992151397201488,engraver,"Denique, Petrus Augustinus",Castri
+9992151397201488,engraver,"Loemans, Arnold",Castri
+9992151606301488,engraver,"Harrewijn, François",Castri
+9992151606301488,engraver,"Denique, Petrus Augustinus",Castri
+9992151606301488,engraver,"Loemans, Arnold",Castri
+9992137277301488,professor,"Cornet, Hubertus",Lilii
+9992137277301488,professor,"Graven, Franciscus Antonius",Lilii
+9992137277301488,student,"Grondel, Judocus Henricus",Lilii
+9992133560601488,professor,"Renardi, Guilielmus",Porci
+9992133560601488,professor,"Raelen, Hubertus",Porci
+9992133560601488,professor,Wibert,Porci
+9992133560601488,student,"Yernaux, Franciscus",Porci
+9992133560601488,student,"Yernaux, Ingelbertus",Porci
+9992133560601488,student,"Henry, Eduardus Josephus Alexander",Porci
+9992138591301488,professor,"Page, Martinus",Porci
+9992138591301488,professor,"Bultot, Joannes Baptista",Porci
+9992138591301488,student,"Bossart, Joannes Franciscus",Porci
+9992138591301488,engraver,"Boel, Quirin",Porci
+9992138591301488,engraver,"Denique, Petrus Augustinus",Porci
+9992133547201488,professor,"Graven, Franciscus Antonius",Lilii
+9992133547201488,professor,"de Meezemaker, Josephus Martinus Antonius",Lilii
+9992133547201488,student,"Chainaie, Hubertus",Lilii
+9992139690401488,professor,"Bosch, Jacobus",Castri
+9992139690401488,professor,"Verheyden, Engelbertus",Castri
+9992139690401488,engraver,"Becker, Charles",Castri
+9992134599601488,professor,"Simons, Antonius",Porci
+9992134599601488,student,"Jacquelart, Xavier",Porci
+9992140106801488,student,"Jacquelart, Xavier",Porci
+9992140105701488,student,"Jacquelart, Xavier",Porci
+9992137306701488,professor,"Graven, Franciscus Antonius",Lilii
+9992137306701488,professor,"Damas, Ignatius",Lilii
+9992137306701488,student,"van Parijs, Joannes Emmanuel",Lilii
+9992137306701488,engraver,"Verhoeven, Joannes",Lilii
+9992137306701488,engraver,"Loemans, Arnold",Lilii
+9992140195101488,professor,"Gerard, Joannes Josephus",Porci
+9992140195101488,student,"Poullet, Ivo Josephus",Porci
+9992134688101488,student,"Poullet, Ivo Josephus",Porci
+9992140188701488,student,"Poullet, Ivo Josephus",Porci
+9992140188701488,engraver,"Becker, Charles",Porci
+9992134685601488,student,"de Nison, Remigius Josephus",Porci
+9992140182701488,student,"de Nison, Remigius Josephus",Porci
+9992140181501488,student,"de Nison, Remigius Josephus",Porci
+9992139924001488,professor,"Bessemers, Michael",Falconis
+9992139924001488,student,"van Anderwerelt, Joannes",Falconis
+9992139924001488,engraver,"Haye, Michael",Falconis
+9992139924001488,engraver,"Harrewijn, François",Falconis
+9992140588701488,professor,"Cocquette, Joannes Baptista",Lilii
+9992140588701488,professor,"Amand, Thomas Josephus",Lilii
+9992140588701488,student,"Plischart, Maximillianus",Lilii
+9992140588701488,engraver,"Blendeff, Lambert",Lilii
+9992140588701488,engraver,"Denique, Petrus Augustinus",Lilii
+9992140588701488,engraver,"Verhoeven, Joannes",Lilii
+9992140588701488,engraver,"Crepy, Louis",Lilii
+9992140588701488,engraver,"Haye, Michael",Lilii
+9992140348301488,professor,"Minckelers, Jan-Pieter",Falconis
+9992140134901488,student,"Collet, Petrus Jacobus Josephus",Lilii
+9992140134901488,engraver,"Becker, Charles",Lilii
+9992134681701488,professor,"Damas, Ignatius",Lilii
+9992134681701488,professor,"Zaman, Joannes Franciscus",Lilii
+9992134681701488,student,"Gigault, Carolus Leopoldus Josephus",Lilii
+9992134681701488,engraver,"Verhoeven, Joannes",Lilii
+9992137304801488,professor,"Vrammout, Petrus Josephus",Lilii
+9992137304801488,professor,"Chokier, Jacobus Mathias",Lilii
+9992137304801488,student,"Forrette, Joannes Franciscus",Lilii
+9992137304801488,engraver,"Becker, Charles",Lilii
+9992140340101488,student,"Lunden, Joannes Josephus",Porci
+9992140340101488,student,"Lunden, Joannes Baptista",Porci
+9992140340101488,engraver,"Becker, Charles",Porci
+9992140339801488,student,"Lunden, Joannes Josephus",Porci
+9992140339801488,student,"Lunden, Joannes Baptista",Porci
+9992140339801488,engraver,"Becker, Charles",Porci
+9992140338901488,student,"Lunden, Joannes Josephus",Porci
+9992140338901488,student,"Lunden, Joannes Baptista",Porci
+9992134347801488,professor,"Paridanus, Henricus",Porci
+9992134347801488,professor,"Gaiffier, Henricus",Porci
+9992134347801488,student,"Verherent, Antonius",Porci
+9992134347801488,engraver,"Haye, Michael",Porci
+9992140333701488,professor,"Narez, Ursmarus",Porci
+9992140333701488,student,"Steijart, Jacobus",Porci
+9992140333701488,engraver,"Haye, Michael",Porci
+9992141305401488,professor,"Philippi, Guilielmus",Lilii
+9992141305401488,professor,"Stockmans, Sebastianus",Lilii
+9992141305401488,student,"Wandre, Philippus",Lilii
+9992135452901488,professor,"Philippi, Guilielmus",Lilii
+9992135452901488,professor,"Stockmans, Sebastianus",Lilii
+9992135452901488,student,"de Wauldret, Philippus C.",Lilii
+9992207004501488,student,"De Vries, Ludovicus Josephus",Castri
+9992207401401488,professor,"Fery, Martinus",Castri
+9992207401401488,professor,"Hövelman, Johannes Wilhelmus",Castri
+9992207401401488,student,"De Vries, Ludovicus Josephus",Castri
+9977344860101488,student,"de Laudnoys, Nicolaus",Lilii
+9977313230101488,professor,"Philippi, Guilielmus",Lilii
+9977313230101488,student,"van der Goos, Alexander",Lilii
+9977279980101488,professor,"Damman, Petrus",Lilii
+9977279980101488,student,"Damaij, Simon Petrus",Lilii
+9977279980101488,engraver,"le Roy, Jacques",Lilii
+9977549140101488,professor,"Muel, Egidius",Lilii
+9977549140101488,professor,"Werici, Deodatus",Lilii
+9977549140101488,student,"Cox, Balthasar",Lilii
+9977549140101488,engraver,"van Merlen, Theodor Joannes",Lilii
+9977549140101488,engraver,"Loemans, Arnold",Lilii
+9977549140101488,engraver,"Bouttats, Frederik",Lilii
+9977549140101488,engraver,"Blendeff, Lambert",Lilii
+9977549140101488,engraver,"Boel, Quirin",Lilii
+9977549140101488,engraver,"Haye, Michael",Lilii
+9977549140101488,engraver,"Peeters, Jan",Lilii
+9977348420101488,professor,"Cornet, Hubertus",Lilii
+9977348420101488,student,"Souppart, Joannes Bernardus",Lilii
+9977348420101488,engraver,"Verhoeven, Joannes",Lilii
+9977348420101488,engraver,"Loemans, Arnold",Lilii
+9977440210101488,professor,"Engelbert, Franciscus Josephus",Lilii
+9977440210101488,professor,"Cornet, Hubertus",Lilii
+9977440210101488,student,"Gonzalez, Franciscus Josephus",Lilii
+9977440210101488,engraver,"Loemans, Arnold",Lilii
+9977440210101488,engraver,"Blendeff, Lambert",Lilii
+9977440210101488,engraver,"Harrewijn, François",Lilii
+9977440210101488,engraver,"Haye, Michael",Lilii
+9977253760101488,professor,"van Cutsem, Guilielmus",Lilii
+9977253760101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977254090101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977262400101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977262400101488,engraver,"Becker, Charles",Lilii
+9977262940101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977262940101488,engraver,"Hertel, Johann Georg",Lilii
+9977262940101488,engraver,"Becker, Charles",Lilii
+9977263370101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977263370101488,engraver,"Hertel, Johann Georg",Lilii
+9977263640101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977263640101488,engraver,"Hertel, Johann Georg",Lilii
+9977263640101488,engraver,"Becker, Charles",Lilii
+9977265180101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977265180101488,engraver,"Becker, Charles",Lilii
+9977265700101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977266570101488,student,"Bertram, Ludovicus Alexander",Lilii
+9977266570101488,engraver,"Becker, Charles",Lilii
+9977279820101488,professor,"Sentelet, Joannes Ferdinandus",Lilii
+9977279820101488,professor,"Liebaert, Joannes Baptista",Lilii
+9977279820101488,professor,"Haen, Matthias",Lilii
+9977279820101488,student,"Gheersen, Benedictus Josephus Dijonisius",Lilii
+9977310530101488,professor,"Verbois, Carolus Alexander",Lilii
+9977310530101488,student,"Gheersen, Benedictus Josephus Dijonisius",Lilii
+9977312870101488,professor,"Zaman, Joannes Franciscus",Lilii
+9977312870101488,professor,"Forgeur, Josephus",Lilii
+9977312870101488,student,"Vandepoele, Josephus Robertus",Lilii
+9977590330101488,professor,"Birlens, Symon",Castri
+9977590330101488,student,"Brongnart, Ogerus",Castri
+9977590330101488,engraver,"Rucholle, Peeter",Castri
+9977590330101488,engraver,"Haye, Michael",Castri
+9977449110101488,professor,"Boudart, Jacobus",Castri
+9977449110101488,student,"Taijmont, Vincentius",Castri
+9977372040101488,student,"Pirmez, Joannes Baptista",Castri
+9977372040101488,engraver,"Haye, Michael",Castri
+9977372040101488,engraver,"Becker, Charles",Castri
+9977373610101488,student,"du Mont, Joannes",Castri
+9977373610101488,engraver,"Harrewijn, François",Castri
+9977426430101488,professor,"Bosch, Jacobus",Castri
+9977426430101488,professor,"Verheyden, Engelbertus",Castri
+9977426430101488,student,"Masselis, Guilielmus Judocus",Castri
+9977426430101488,engraver,"Becker, Charles",Castri
+9977468650101488,student,"Geerts, Tilmannus",Castri
+9977481560101488,professor,"Timmermans, Petrus",Castri
+9977481560101488,student,"van Overloop, Benedictus",Castri
+9977481560101488,engraver,"Becker, Charles",Castri
+998150740101488,student,"Staumont, Andreas Josephus",Castri
+998150740101488,engraver,"Becker, Charles",Castri
+998296080101488,professor,"Van Horick, Andreas",Castri
+998296080101488,professor,"Thijsbaert, Franciscus Joannes",Castri
+998296080101488,student,"du Mont, Joannes",Castri
+9977783060101488,student,"Radoux, Franciscus",Falconis
+9977783060101488,engraver,"Verhoeven, Joannes",Falconis
+9977783060101488,engraver,"de Gosen, Hieronymus Iacobus",Falconis
+9983730050101488,professor,"Magermans, Gaspar",Falconis
+9983730050101488,professor,"Cuisset, Theodorus Franciscus",Falconis
+9983730050101488,student,"Vandeneede, Marcus Antonius",Falconis
+9983730050101488,engraver,"Haye, Michael",Falconis
+9914031280101488,professor,"van Billoen, Philippus",Falconis
+9914031280101488,professor,"Lilivelt, Laurentius",Falconis
+9914031280101488,professor,"Steyaert, Martin",Falconis
+9914031280101488,student,"Seiger, Joannes Ferdinandus",Falconis
+9914031280101488,engraver,"Verhoeven, Joannes",Falconis
+9977620970101488,professor,"Baillij, Joannes Franciscus",Falconis
+9977620970101488,student,"D'aubioul, Clemens Josephus",Falconis
+9977638180101488,professor,"Petit, Hermannus Josephus",Falconis
+9977638180101488,professor,"Ghenne, Thomas Lambertus",Falconis
+9977638180101488,student,"Van Aerschot, Michael",Falconis
+9977638180101488,engraver,"Verhoeven, Joannes",Falconis
+9977654930101488,professor,"Sauvage, Joannes Petrus",Falconis
+9977654930101488,professor,"Heijlen, Petrus Josephus",Falconis
+9977654930101488,student,"Ullens, Gaspar",Falconis
+9977654930101488,engraver,"Denique, Petrus Augustinus",Falconis
+9977672720101488,professor,"Hermans, Carolus",Falconis
+9977672720101488,student,"Schruers, Joannes Cyprianus",Falconis
+9977672720101488,engraver,"Becker, Charles",Falconis
+9977675380101488,professor,"Mottin, Joannes Josephus",Falconis
+9977675380101488,student,"Schruers, Joannes Cyprianus",Falconis
+9977686300101488,professor,"van Haecht, Joannes",Falconis
+9977686300101488,engraver,"Becker, Charles",Falconis
+9978955270101488,professor,"de Novilia, Robertus",Falconis
+9978955270101488,professor,"Snellaerts, Dominicus",Falconis
+9978955270101488,student,"Jodoigne, Georgius",Falconis
+9978955270101488,student,"de Molder, Petrus",Falconis
+9978955270101488,student,"Van Esse, Joannes",Falconis
+9978955270101488,engraver,"Haye, Michael",Falconis
+9978955270101488,engraver,"Huybrechts, Peeter",Falconis
+9922947680101488,professor,"Mottin, Joannes Josephus",Falconis
+9922947680101488,student,"Chaster, Joannes Baptista",Falconis
+9932447570101488,professor,"Sauvage, Joannes Petrus",Falconis
+9932447570101488,professor,"Heijlen, Petrus Josephus",Falconis
+9932447570101488,student,"Eelkens, Petrus Carolus Josephus",Falconis
+9932447570101488,engraver,"Becker, Charles",Falconis
+9937199870101488,professor,"Magermans, Gaspar",Falconis
+9937199870101488,professor,"Cuisset, Theodorus Franciscus",Falconis
+9937199870101488,student,"Tilman, Henricus Jacobus Josephus",Falconis
+9937199870101488,engraver,"Denique, Petrus Augustinus",Falconis
+9977720580101488,professor,"Malderus, Joannes",Porci
+9977720580101488,student,"Coggeman, Simon",Porci
+9977731120101488,professor,"Malderus, Joannes",Porci
+9977731120101488,student,"Coggeman, Simon",Porci
+9977786480101488,professor,"Mennekens, Arnoldus",Porci
+9977786480101488,professor,"Scheppers, Joannes Baptista",Porci
+9977786480101488,student,"Massongne, Joannes",Porci
+9977739730101488,professor,"Mennekens, Arnoldus",Porci
+9977739730101488,professor,"Du Bois, Nicolas",Porci
+9977739730101488,student,"Watier, Petrus",Porci
+9978968940101488,professor,"Mennekens, Arnoldus",Porci
+9978968940101488,professor,"Martini, Aegidius",Porci
+9978968940101488,student,"de Wael, Jacobus",Porci
+9978968940101488,engraver,"Wyckmans, François",Porci
+9978968940101488,engraver,"Galle, Cornelius",Porci
+9978968940101488,engraver,"Galle, Joannes",Porci
+9978968940101488,engraver,"de Wees, N.",Porci
+9978968940101488,engraver,"Boel, Quirin",Porci
+9977764740101488,professor,"Mennekens, Arnoldus",Porci
+9977764740101488,student,"Swillens, Martinus",Porci
+9977764740101488,student,"Guillielmi, Guillielmus",Porci
+9977764740101488,engraver,"Galle, Joannes",Porci
+9977764740101488,engraver,"Wyckmans, François",Porci
+9977764740101488,engraver,"Rucholle, Peeter",Porci
+9977764740101488,engraver,"Bouttats, Frederik",Porci
+9977764740101488,engraver,"van Merlen, Theodor Joannes",Porci
+9977764740101488,engraver,"Waumans, Coenraad",Porci
+9977764740101488,engraver,"Meyssens, Joannes",Porci
+9977764740101488,engraver,"Wierix, Hieronymus",Porci
+9977764740101488,engraver,Piermans,Porci
+9977803120101488,student,"van der Meren, Franciscus",Porci
+9977803120101488,professor,"Mennekens, Arnoldus",Porci
+9977803120101488,engraver,"de Jode, Pieter",Porci
+9977803120101488,engraver,"Bouttats, Frederik",Porci
+9977803120101488,engraver,"van Merlen, Theodor Joannes",Porci
+9977803120101488,engraver,"Boel, Quirin",Porci
+9977803120101488,engraver,"de Gosen, Hieronymus Iacobus",Porci
+9978981200101488,professor,"Grosse, Joannes Franciscus",Porci
+9978981200101488,professor,"Hoecx, Lambertus",Porci
+9978981200101488,student,"de Ponthier, Joannes Lambertus",Porci
+9978990300101488,student,"Buisserez, Nicolaus Josephus",Porci
+9979601780101488,professor,"Verlat, Mattheus",Porci
+9979601780101488,student,"van Henis, Henricus Joannes",Porci
+9979601780101488,engraver,"Harrewijn, François",Porci
+9979740960101488,professor,"Wuyts, Petrus",Porci
+9979740960101488,student,"Broers, Joannes Guillelmus",Porci
+9979740960101488,engraver,"Denique, Petrus Augustinus",Porci
+9979742740101488,student,"Molyn, Joannes Baptista Josephus",Porci
+9915089830101488,professor,"van Hamont, Joannes Guilielmus",Porci
+9915089830101488,professor,"Verlat, Mattheus",Porci
+9915089830101488,student,"Huart, Carolus Dominicus",Porci
+9915089830101488,engraver,"Denique, Petrus Augustinus",Porci
+9979911060101488,professor,"Verlat, Mattheus",Porci
+9979911060101488,student,"Quewet, Joannes Josephus",Porci
+9979911060101488,engraver,"Becker, Charles",Porci
+9979915920101488,professor,"van Kessel, Petrus Franciscus",Porci
+9979915920101488,engraver,"Denique, Petrus Augustinus",Porci
+9979915920101488,engraver,"Harrewijn, François",Porci
+9979915920101488,engraver,"Becker, Charles",Porci
+9979901050101488,student,"de Nison, Remigius Josephus",Porci
+9979901050101488,engraver,"Becker, Charles",Porci
+9979902360101488,student,"de Nison, Remigius Josephus",Porci
+9979902360101488,engraver,"Becker, Charles",Porci
+9979944780101488,professor,"Fortune, Nicolaus",Porci
+9979944780101488,professor,"Simons, Antonius",Porci
+9979944780101488,student,"Gaethoffs, Joannes Michael",Porci
+9979944780101488,engraver,"Verhoeven, Joannes",Porci
+9979944780101488,engraver,"Becker, Charles",Porci
+998161350101488,professor,"Van Audenrode, Petrus Franciscus",Porci
+998161350101488,professor,"Van der Linden, Petrus Bernardus",Porci
+998161350101488,student,"Wautier, Carolus Georgius",Porci
+9979964850101488,student,"Lunden, Joannes Josephus",Porci
+9979964850101488,student,"Lunden, Joannes Baptista",Porci
+9979967470101488,professor,"Gerard, Joannes Josephus",Porci
+9979974500101488,student,"Walkiers, Petrus Jacobus Franciscus",Porci
+9979974500101488,engraver,"Becker, Charles",Porci
+9979975230101488,student,"Walkiers, Petrus Jacobus Franciscus",Porci
+9979975230101488,engraver,"Becker, Charles",Porci
+9979976860101488,student,"Walkiers, Petrus Jacobus Franciscus",Porci
+9979977170101488,student,"Lunden, Joannes Josephus",Porci
+9979977170101488,student,"Lunden, Joannes Baptista",Porci
+9979977270101488,student,"Lunden, Joannes Josephus",Porci
+9979977270101488,student,"Lunden, Joannes Baptista",Porci
+9979977270101488,engraver,"Becker, Charles",Porci
+9979979380101488,student,"Poullet, Ivo Josephus",Porci
+9979980370101488,student,"Poullet, Ivo Josephus",Porci
+9979980370101488,engraver,"Becker, Charles",Porci
+9979988900101488,student,"Poullet, Ivo Josephus",Porci
+9979988900101488,engraver,"Becker, Charles",Porci
+9979991410101488,professor,"Grosse, Joannes Franciscus",Porci
+9979991410101488,student,"van Broeckhoven, Guilielmus",Porci
+9979994270101488,student,"Sirjacob, Joannes Baptista",Porci
+9979994270101488,engraver,"Becker, Charles",Porci
+9979996150101488,student,"Sirjacob, Joannes Baptista",Porci
+9979996150101488,engraver,"Becker, Charles",Porci
+9980006270101488,student,"Sirjacob, Joannes Baptista",Porci
+9980006270101488,engraver,"Becker, Charles",Porci
+9980008520101488,professor,"van Leempoel, Willem Walric",Porci
+9980008520101488,student,"Sirjacob, Joannes Baptista",Porci
+9980008520101488,engraver,"Haye, Michael",Porci
+9980008520101488,engraver,"Becker, Charles",Porci
+9980010920101488,professor,"Van der Linden, Petrus Bernardus",Porci
+9980010920101488,student,"Verhulst, Petrus Josephus",Porci
+9980013690101488,professor,"van Leempoel, Willem Walric",Porci
+9980013690101488,student,"Verhulst, Petrus Josephus",Porci
+9980015510101488,student,"Xhignesse, Antonius Josephus",Porci
+9980015510101488,engraver,"Becker, Charles",Porci
+9980025940101488,student,"Boreux, Joannes Josephus Natalis",Porci
+9980025940101488,engraver,"Becker, Charles",Porci
+9974819880101488,professor,"Page, Martinus",Porci
+9974819880101488,professor,"van Hamont, Christianus",Porci
+9974819880101488,student,"Renard, Sebastianus Josephus",Porci
+9974819880101488,engraver,"Verhoeven, Joannes",Porci
+9974819880101488,engraver,"Harrewijn, François",Porci
+9932490870101488,professor,"Verlaine, Carolus",Porci
+9980044110101488,professor,"Vrammout, Petrus Josephus",Lilii
+9980044110101488,professor,"Forgeur, Josephus",Lilii
+9980044110101488,student,"Jonckers, Antonius Josephus",Lilii
+9980044110101488,engraver,"Verhoeven, Joannes",Lilii
+9980047390101488,professor,"Vrammout, Petrus Josephus",Lilii
+9980047390101488,professor,"Forgeur, Josephus",Lilii
+9980047390101488,student,"Jonckers, Antonius Josephus",Lilii
+9980047390101488,engraver,"Denique, Petrus Augustinus",Lilii
+9980047390101488,engraver,"Harrewijn, François",Lilii
+9980047390101488,engraver,"Becker, Charles",Lilii
+9918340830101488,student,"Adams, Henricus Franciscus",Falconis
+9918340830101488,engraver,"de Jode, Pieter",Falconis
+9918340830101488,engraver,"de Hollander, Gaspar",Falconis
+9980116750101488,professor,"van Leempoel, Willem Walric",Porci
+9980116750101488,student,"Crampen, Henricus",Porci
+9980116750101488,engraver,"Becker, Charles",Porci
+998409340101488,student,"du Bois, Philippus",Lilii
+9980783110101488,student,"Bouqueau, Carolus",Falconis
+9980783110101488,engraver,"Becker, Charles",Falconis
+9983088940101488,professor,"Fortune, Nicolaus",Porci
+9983088940101488,student,"Ramoen, Jacobus",Porci
+9983089150101488,student,"Corselis, Josephus",Falconis
+9985204270101488,student,"Meeusen, Adrianus",Falconis
+9985204270101488,engraver,"Becker, Charles",Falconis
+9988171170101488,professor,"van den Hove, Joannes",Castri
+9988171170101488,professor,"de Quareux, Gerardus Josephus",Castri
+9988171170101488,student,"Lisiers, Norbertus Josephus",Castri
+9988171170101488,engraver,"Loemans, Arnold",Castri
+9988171170101488,engraver,"Haye, Michael",Castri
+9988171170101488,engraver,"Huybrechts, Peeter",Castri
+9988171070101488,professor,"van den Hove, Joannes",Castri
+9988171070101488,professor,"de Quareux, Gerardus Josephus",Castri
+9988171070101488,student,"Lisiers, Norbertus Josephus",Castri
+9988171070101488,engraver,"Loemans, Arnold",Castri
+9988171070101488,engraver,"Haye, Michael",Castri
+9988171070101488,engraver,"Blendeff, Lambert",Castri
+9988171070101488,engraver,"Boel, Quirin",Castri
+9989636720101488,professor,"Stoupy, Joannes Franciscus",Lilii
+9989636720101488,student,"Placeur, Henricus",Lilii
+9989636720101488,engraver,"Haye, Michael",Lilii
+9990180740101488,professor,"van Kessel, Petrus Franciscus",Porci
+9990180740101488,engraver,"Becker, Charles",Porci
+9992066370101488,professor,"Van Waes, Jacobus",Falconis
+9992066370101488,student,"Dewael, Henricus",Falconis
+9992070040101488,professor,"Baillij, Joannes Franciscus",Falconis
+9992070040101488,student,"Dewael, Henricus",Falconis
+9992075290101488,professor,"Van Waes, Jacobus",Falconis
+9992075290101488,student,"Dewael, Henricus",Falconis
+9992075290101488,engraver,"Harrewijn, François",Falconis
+9991877070101488,professor,"Mennekens, Arnoldus",Porci
+9991877070101488,professor,"Du Bois, Nicolas",Porci
+9991877070101488,student,"Van Wijckersloot, Cornelius",Porci
+9991877070101488,engraver,"Rucholle, Peeter",Porci
+9992112188001488,student,"Rucquoy, Michael Josephus",Porci
+9992119909401488,professor,"van Haecht, Joannes",Falconis
+9992119909401488,student,"Meuclet, Ph.",Falconis
+9992119909401488,engraver,"Denique, Petrus Augustinus",Falconis
+9992119909401488,engraver,"Baes, Martin",Falconis
+998151430101488,professor,"Liebaert, Jean-Baptiste",Lilii
+998151430101488,student,"Ruinet, Ludovicus",Lilii
+998151430101488,engraver,"Becker, Charles",Lilii
+9992139606701488,student,"de His, Carolus",Lilii
+9992265095501488,professor,"Bardoul, Nicolaus",Falconis
+9992265095501488,student,"van Houthem, Joannes",Falconis
+9992265092101488,professor,"Froidebize, Matthias",Falconis
+9992265092101488,student,"van Houthem, Joannes",Falconis
+9977402560101488,professor,"Damman, Petrus",Lilii
+9977402560101488,professor,"Faes, Cornelius",Lilii
+9977402560101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977402560101488,engraver,"Haye, Michael",Lilii
+9977402560101488,engraver,"Verhoeven, Joannes",Lilii
+9977402560101488,engraver,"de Hollander, Gaspar",Lilii
+9977402560101488,engraver,"van Merlen, Theodor Joannes",Lilii
+9977402560101488,engraver,"Meyssen, joannes",Lilii
+9977402560101488,engraver,"de Gosen, Hieronymus Iacobus",Lilii
+9977402560101488,engraver,"Meyssens, Joannes",Lilii
+9977403690101488,professor,"Damman, Petrus",Lilii
+9977403690101488,professor,"Faes, Cornelius",Lilii
+9977403690101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977403690101488,engraver,"de Jode, Pieter",Lilii
+9977403690101488,engraver,"de Wees, N.",Lilii
+9977403690101488,engraver,"de Hollander, Gaspar",Lilii
+9977403690101488,engraver,"Warmans, Coenraad",Lilii
+9977403690101488,engraver,"Diepenbeeck, Abraham van",Lilii
+9977403690101488,engraver,"Lommelin, Adriaen",Lilii
+9977403690101488,engraver,"Bouttats, Frederik",Lilii
+9977413430101488,professor,"Damman, Petrus",Lilii
+9977413430101488,professor,"Faes, Cornelius",Lilii
+9977413430101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977413430101488,engraver,"de Passe, Crispijn",Lilii
+9977413430101488,engraver,"Piccino, J.",Lilii
+9977413430101488,engraver,"Haye, Michael",Lilii
+9977567710101488,professor,"Damman, Petrus",Lilii
+9977567710101488,professor,"Faes, Cornelius",Lilii
+9977567710101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977567710101488,engraver,"Haye, Michael",Lilii
+9977710810101488,professor,"Damman, Petrus",Lilii
+9977710810101488,professor,"Blanche, Andreas",Lilii
+9977710810101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977710810101488,engraver,"de Jode, Pieter",Lilii
+9977710810101488,engraver,"de Hollander, Gaspar",Lilii
+9977710810101488,engraver,"de Passe, Crispijn",Lilii
+9977438360101488,professor,"Damman, Petrus",Lilii
+9977438360101488,professor,"Blanche, Andreas",Lilii
+9977438360101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977438360101488,engraver,"Haye, Michael",Lilii
+9977438360101488,engraver,"van Merlen, Theodor Joannes",Lilii
+9977438360101488,engraver,"de Hollander, Gaspar",Lilii
+9977438160101488,professor,"Damman, Petrus",Lilii
+9977438160101488,professor,"Blanche, Andreas",Lilii
+9977438160101488,student,"van Cantelbeke, Henricus Joannes",Lilii
+9977438160101488,engraver,"Haye, Michael",Lilii
+9977438160101488,engraver,"de Jode, Pieter",Lilii
+9981118750101488,student,"Drugman, Josephus",Lilii
+9977348230101488,professor,"Roucourt, Joannes",Castri
+9977348230101488,professor,"Randaxhe, Joannes Udalricus",Castri
+9977348230101488,student,"van der Masen, Gerardus",Castri
+9977348230101488,engraver,"Galle, Theodoor",Castri
+9977348230101488,engraver,"de Mallery, Charles",Castri
+9977348230101488,engraver,"Galle, Joannes",Castri
+9977348230101488,engraver,"Galle, Cornelius",Castri
+9977348230101488,engraver,"van Merlen, Theodor Joannes",Castri
+9977348230101488,engraver,"Allard, Huych",Castri
+9977504050101488,professor,"de Loen, Johannes",Castri
+9977504050101488,professor,"de Huesden, Anthonius",Castri
+9977504050101488,student,"Lombaert, Joannes",Castri
+9977689530101488,professor,"Bleuwart, Nicolaus",Falconis
+9977689530101488,student,"Vaes, Lambertus",Falconis
+9978977230101488,professor,"Stevenot, Joannes",Porci
+9978977230101488,student,"van den Biesche, Michael",Porci
+9978977230101488,engraver,"Haye, Michael",Porci
+9992337086601488,student,"Proost, Joannes",Lilii
+9992337086601488,engraver,"Becker, Charles",Lilii
+9992337086601488,engraver,"Denique, Petrus Augustinus",Lilii
+9992345588901488,engraver,"Becker, Charles",Castri
+9983532560101488,professor,"Martini, Aegidius",Porci
+9983532560101488,student,"Hermans, Antonius",Porci
+9983532560101488,engraver,"Boel, Quirin",Porci
+9983532560101488,engraver,"Verhoeven, Joannes",Porci
+9983532560101488,engraver,"de Gosen, Hieronymus Iacobus",Porci
+9983532560101488,engraver,"Tielemans, H.",Porci
+9983684110101488,professor,"Van Gameren, Henricus Gabriël",Castri
+9983684110101488,student,"van Ginderthalen, Philippus",Castri
+9983684110101488,engraver,"Denique, Petrus Augustinus",Castri
+9983680640101488,professor,"Van Gameren, Henricus Gabriël",Castri
+9983680640101488,professor,"de Smet, Laurentius",Castri
+9983680640101488,professor,"Zagers, Cornelius",Castri
+9983680640101488,student,"van Ginderthalen, Philippus",Castri
+9983680640101488,engraver,"Denique, Petrus Augustinus",Castri
+9983686250101488,professor,"Goffoul, Joannes Baptista",Castri
+9983686250101488,student,"Devisscher, Christophorus",Castri
+9983686250101488,engraver,"Denique, Petrus Augustinus",Castri
+9983694770101488,professor,"Audenaert, Aegidius Franciscus",Castri
+9983694770101488,student,"Devisscher, Christophorus",Castri
+9983694770101488,engraver,"Denique, Petrus Augustinus",Castri
+9983694770101488,engraver,"Haye, Michael",Castri
+9983694770101488,engraver,"Huybrechts, Peeter",Castri
+9983528950101488,professor,"Brabant, Aegidius",Lilii
+9983528950101488,professor,"Damman, Petrus",Lilii
+9983528950101488,student,"van Winde, Henricus",Lilii
+9983528950101488,engraver,"Loemans, Arnold",Lilii
+9983528950101488,engraver,"Wyckmans, François",Lilii
+9983530360101488,professor,"Sauvage, Joannes Petrus",Falconis
+9983530360101488,student,"Dubois, Joannes Laurentius",Falconis
+9983530360101488,engraver,"Verhoeven, Joannes",Falconis
+9983530360101488,engraver,"Becker, Charles",Falconis
+9982428510101488,student,"de Brienen, Carolus Maximilianus",Falconis
+9982428510101488,engraver,"Becker, Charles",Falconis
+9982442420101488,professor,"Van den Gheyn, Emmanuel Balthasar",Castri
+9982442420101488,student,"Beaucarne, Joannes Franciscus",Castri
+9982442420101488,engraver,"Becker, Charles",Castri
+9982443260101488,professor,"Van den Gheyn, Emmanuel Balthasar",Castri
+9982443260101488,student,"Beaucarne, Joannes Franciscus",Castri
+9982443260101488,engraver,"Becker, Charles",Castri
+9982444200101488,student,"Beaucarne, Joannes Franciscus",Castri
+9982447290101488,professor,"van Damme, Joannes",Castri
+9982447290101488,student,"de Backer, Ludovicus",Castri
+9982447290101488,engraver,"Becker, Charles",Castri
+9982451950101488,student,"Bernardin, Antonius",Porci
+9982453500101488,professor,"Van Audenrode, Petrus Franciscus",Porci
+9982453500101488,student,"Stevenart, Joannes Baptista",Porci
+9982453500101488,engraver,"Becker, Charles",Porci
+9982454010101488,professor,"Simons, Antonius",Porci
+9982454010101488,student,"Estievenart, Joannes Baptista",Porci
+9982454010101488,engraver,"Becker, Charles",Porci
+9982454010101488,engraver,"Verhoeven, Joannes",Porci
+9982460260101488,professor,"van Hamont, Joannes Guilielmus",Porci
+9982460260101488,student,"Le Grand, Carolus",Porci
+9982461000101488,student,"Le Grand, Carolus",Porci
+9982461000101488,engraver,"Becker, Charles",Porci
+9982462360101488,professor,"Bosch, Jacobus",Castri
+9982462360101488,student,"Beaucarne, Joannes Baptista",Castri
+9982465140101488,professor,"Verheyden, Engelbertus",Castri
+9982465140101488,student,"Beaucarne, Jacobus Ludovicus",Castri
+9982465140101488,engraver,"Becker, Charles",Castri
+9982465140101488,engraver,"Verhoeven, Joannes",Castri
+9982465140101488,engraver,"Denique, Petrus Augustinus",Castri
+9982465140101488,engraver,"Harrewijn, François",Castri
+9982468040101488,professor,"Van Audenrode, Petrus Franciscus",Porci
+9982468040101488,student,"Sterpin, Lambertus Antonius",Porci
+9982468040101488,engraver,"Becker, Charles",Porci
+9982481200101488,student,"Cruijt, Jacobus Bernardus",Falconis
+9982481200101488,engraver,"Becker, Charles",Falconis
+9982483310101488,professor,"Heijlen, Petrus Josephus",Falconis
+9982483310101488,student,"Cruijt, Jacobus Bernardus",Falconis
+9988018010101488,professor,"Mennekens, Arnoldus",Porci
+9988018010101488,professor,"Paulus, Joannes",Porci
+9988018010101488,student,"Wouters, Joannes",Porci
+9988018010101488,engraver,"Rucholle, Peeter",Porci
+9992196052801488,student,"Meesters, Arnoldus",Falconis
+9992258099101488,student,"Vanderheeren, Bernardus",Lilii
+9992258097401488,student,"Vanderheeren, Bernardus",Lilii
+9992258093501488,professor,"van Cutsem, Guilielmus",Lilii
+9992258093501488,student,"de Meulder, Franciscus",Lilii
+9992258806901488,professor,"Zaman, Joannes Franciscus",Lilii
+9992258806901488,student,"de Meulder, Franciscus",Lilii
+9992258806901488,engraver,"Verhoeven, Joannes",Lilii
+9992258806901488,engraver,"Bonnart, Jean-Baptiste",Lilii
+9992258483101488,professor,"Salembier, Petrus",Castri
+9992258483101488,student,"Huens, Joannes",Castri
+9992258483101488,engraver,"de Leu, Thomas",Castri
+9992258476501488,professor,"Van Audenrode, Petrus Franciscus",Porci
+9992258476501488,student,"Debiefve, Carolus Josephus",Porci
+9992258465901488,engraver,"Denique, Petrus Augustinus",Falconis
+9992259306201488,professor,"Goudt, Philippus",Falconis
+9992259306201488,student,"Sillevoorts, Joannes",Falconis
+9992259094501488,professor,"Lamine, Nicolaus",Castri
+9992259094501488,professor,"van den Hove, Joannes",Castri
+9992259094501488,student,"van Riethoven, Cornelius",Castri
+9992259094501488,engraver,"Haye, Michael",Castri
+9992258987101488,professor,"van Damme, Joannes",Castri
+9992258987101488,student,"Scheppers, Joannes",Castri
+9992258987101488,engraver,"Becker, Charles",Castri
+9992258985601488,professor,"Fery, Martinus",Castri
+9992258985601488,student,"Scheppers, Joannes",Castri
+9992258985601488,engraver,"Becker, Charles",Castri
+9992258984001488,professor,"van Damme, Joannes",Castri
+9992258984001488,student,"Scheppers, Joannes",Castri
+9992258981901488,professor,"van Damme, Joannes",Castri
+9992258981901488,student,"Scheppers, Joannes",Castri
+9992259064001488,professor,"Sauvage, Joannes Petrus",Falconis
+9992259064001488,student,"Stalon, Joannes Franciscus",Falconis
+9992259064001488,engraver,"Denique, Petrus Augustinus",Falconis
+9992259055901488,professor,"Goronne, Martinus Andreas",Lilii
+9992259055901488,engraver,"Haye, Michael",Lilii
+9992259055901488,engraver,"Thomas, Jan",Lilii
+9992259055901488,engraver,"Loemans, Arnold",Lilii
+9992259680001488,engraver,"Verhoeven, Joannes",Falconis
+9992259762901488,student,"van Zandycke, Franciscus",Lilii
+9992259762901488,student,"Billiet, Augustinus",Lilii
+9992259659001488,engraver,"Becker, Charles",Lilii
+9992259742801488,engraver,"Becker, Charles",Lilii
+9992259740301488,engraver,"Becker, Charles",Lilii
+9992259739501488,professor,"Fery, Martinus",Castri
+9992259739501488,engraver,"Becker, Charles",Castri
+9992260067701488,professor,"Fery, Martinus",Castri
+9992260067701488,engraver,"Becker, Charles",Castri
+9992260297901488,professor,"De Decker, Léger Charles",Castri
+9992260297901488,professor,"van Goirle, Gaspar",Castri
+9992260297901488,student,"van Kampen, Guilielmus",Castri
+9992260297901488,student,"Haye, Michael",Castri
+9992260297901488,engraver,"Huybrechts, Peeter",Castri
+9992260297901488,engraver,"Bolswert, Boëtius Adamsz",Castri
+9992260295001488,professor,"Van den Gheyn, Emmanuel Balthasar",Castri
+9992260288901488,professor,"Simons, Antonius",Porci
+9992260288901488,engraver,"Denique, Petrus Augustinus",Porci
+9992260279201488,professor,"Fery, Martinus",Castri
+9992260909301488,professor,"Fery, Martinus",Castri
+9992260909301488,student,"Billiet, Augustinus",Castri
+9992260909301488,engraver,"Becker, Charles",Castri
+9992260794101488,professor,"Zaman, Joannes Franciscus",Lilii
+9992271603901488,professor,"Forgeur, Josephus",Lilii
+9992271603901488,student,"van Zandycke, Franciscus",Lilii
+9992271603901488,student,"Billiet, Augustinus",Lilii
+9992271603901488,engraver,"Becker, Charles",Lilii
+9992271601801488,student,"van Zandycke, Franciscus",Lilii
+9992271601801488,student,"Billiet, Augustinus",Lilii
+9992271601801488,engraver,"Becker, Charles",Lilii
+9992272998501488,professor,"Gerard, Joannes Josephus",Porci
+9992272998501488,engraver,"Becker, Charles",Porci
+9992272987701488,student,"van Zandycke, Franciscus",Lilii
+9992272987701488,student,"Billiet, Augustinus",Lilii
+9992274371401488,professor,"Zaman, Joannes Franciscus",Lilii
+9992274371401488,engraver,"Harrewijn, François",Lilii
+9992274371401488,engraver,"Denique, Petrus Augustinus",Lilii
+9992274362101488,professor,"Bosch, Jacobus",Castri
+9992274362101488,engraver,"Becker, Charles",Castri
+9992274354001488,student,"Billiet, Augustinus",Lilii
+9992274455601488,professor,"Wuyts, Petrus",Porci
+9992274455601488,student,"Mertens, Joannes Baptista",Porci
+9992274448601488,student,"van Alphen, Antonius",Castri
+9992274445301488,professor,"Van Vianen, Matthaeus",Falconis
+9992274445301488,student,"Mertens, Matthias",Falconis
+9992257388201488,professor,"Loncinus, Matthias",Castri
+9992257388201488,professor,"Colins, Antonius",Castri
+9992257388201488,student,"Michon, Petrus",Castri
+9992257388201488,student,"de Bundele, Johannes",Castri
+9992257382701488,professor,"ab Angelis, Guilielmus",Porci
+9992257382701488,professor,"Broechem, Eustachius",Porci
+9992257382701488,student,"van Dyck, Joannes",Porci
+9992257274001488,professor,"Enoch, Gaspar Jean",Castri
+9992257274001488,professor,"Delloye, Joannes",Castri
+9992257274001488,professor,"Desmarets, Ferdinandus Josephus",Castri
+9992257274001488,student,"Francke, Hermannus",Castri
+9992197660301488,professor,"Malderus, Joannes",Porci
+9992197660301488,student,"de Villegas, Franciscus",Porci
+9992195577201488,professor,"Blanche, Andreas",Lilii
+9992195577201488,professor,"Wauckier, Joannes Baptista",Lilii
+9992195577201488,student,"Daco, Leo Josephus",Lilii
+9992195577201488,engraver,"Haye, Michael",Lilii
+9992195577201488,engraver,"Lauwers, Coenraad",Lilii
+9992195577201488,engraver,"Loemans, Arnold",Lilii
+9992195577201488,engraver,"Wyckmans, François",Lilii
+9992197676501488,professor,"Vincent, Lambertus",Falconis
+9992197676501488,professor,"de Novilia, Robertus",Falconis
+9992197676501488,student,"van Colen, Ludovicus",Falconis
+9992198301301488,professor,"Vincent, Lambertus",Falconis
+9992198301301488,professor,"de Novilia, Robertus",Falconis
+9992198301301488,student,"van Colen, Ludovicus",Falconis
+9992275208101488,professor,"Tambuyser, Servatius",Castri
+9992275208101488,student,"de Blanckart, Franciscus Theodoricus",Castri
+9992196008901488,professor,"Scheppers, Joannes Baptista",Porci
+9992196008901488,student,"van der Meersche, Franciscus",Porci
+9992196008901488,engraver,"Boel, Quirin",Porci
+9992196008901488,engraver,"de Gosen, Hieronymus Iacobus",Porci
+9992196008901488,engraver,"Valdor, Joannes",Porci
+9992196008901488,engraver,"Rucholle, Peeter",Porci
+9992198362701488,professor,"van Damme, Joannes",Castri
+9992198362701488,student,"Limnander, Amandus Benedictus",Castri
+9992198362701488,engraver,"Denique, Petrus Augustinus",Castri
+9992196173301488,professor,"Verheyden, Engelbertus",Castri
+9992196173301488,professor,"Van den Gheyn, Emmanuel Balthasar",Castri
+9992196173301488,student,"Pierssens, Joannes Antonius",Castri
+9992196173301488,engraver,"Becker, Charles",Castri
+9992198353501488,professor,"Minckelers, Jan-Pieter",Falconis
+9992198353501488,student,"Le Comte, Philippus Josephus",Falconis
+9992198353501488,engraver,"Becker, Charles",Falconis
+9992198705001488,professor,"van Cutsem, Guilielmus",Lilii
+9992198705001488,professor,"Liebaert, Joannes Baptista",Lilii
+9992198705001488,student,"Janssens, Joannes Bernardus",Lilii
+9992198705001488,engraver,"Becker, Charles",Lilii
+9992198692501488,professor,"Gerard, Joannes Josephus",Porci
+9992198692501488,engraver,"Becker, Charles",Porci
+9992199509901488,student,"Quewet, Joannes Josephus",Porci
+9992199509901488,student,"Gobbe, Norbertus",Porci
+9992199509901488,engraver,"Becker, Charles",Porci
+9992199501501488,professor,"Forgeur, Josephus",Lilii
+9992199501501488,engraver,"Denique, Petrus Augustinus",Lilii
+9992199501501488,engraver,"Harrewijn, François",Lilii
+9992199501501488,engraver,"Becker, Charles",Lilii
+9992199492601488,professor,"Vrammout, Petrus Josephus",Lilii
+9992199492601488,professor,"Forgeur, Josephus",Lilii
+9992274990501488,student,"Wustenraedt, Adrianus",Porci
+9992275076501488,professor,"Gerard, Joannes Josephus",Porci
+9992275076501488,student,"Nys, Petrus Franciscus",Porci
+9992199378401488,professor,"Forgeur, Josephus",Lilii
+9992199378401488,professor,"Ryckaert, Petrus",Lilii
+9992199378401488,student,"Willems, Guilielmus",Lilii
+9992199376001488,professor,"Wuyts, Petrus",Porci
+9992199376001488,professor,"Gerard, Joannes Josephus",Porci
+9992199376001488,student,"Cools, Joannes Baptista",Porci
+9992199376001488,engraver,"Becker, Charles",Porci
+9992199801401488,professor,"Forgeur, Josephus",Lilii
+9992199886201488,student,"Demarbaix, Carolus Josephus Xaverius",Falconis
+9992199886201488,engraver,"Denique, Petrus Augustinus",Falconis
+9992199879701488,student,"Demarbaix, Carolus Josephus Xaverius",Falconis
+9992199879701488,engraver,"Becker, Charles",Falconis
+9992204604701488,student,"Demarbaix, Carolus Josephus Xaverius",Falconis
+9992204604701488,engraver,"Denique, Petrus Augustinus",Falconis
+9992204399801488,professor,"Moituyer, Matthaeus",Castri
+9992204399801488,professor,"T'Sas, Cornelius",Castri
+9992204399801488,student,"Leonardi, Anthonius",Castri
+9992204399801488,student,"van der Masen, Gerardus",Castri
+9992219566501488,professor,"Van Tieghem, Petrus Josephus",Falconis
+9992219566501488,professor,"Bessemers, Michael",Falconis
+9992219566501488,student,"Brunin, Petrus Josephus",Falconis
+9992219566501488,engraver,"Denique, Petrus Augustinus",Falconis
+9992219566501488,engraver,"Haye, Michael",Falconis
+9992219790001488,professor,"Sauvage, Joannes Petrus",Falconis
+9992219790001488,student,"Eliart, Joannes Baptista",Falconis
+9992219790001488,engraver,"Boel, Quirin",Falconis
+9992220586401488,professor,"Heijlen, Petrus Josephus",Falconis
+9992220586401488,student,"Eliart, Joannes Baptista",Falconis
+9992220586401488,engraver,"Verhoeven, Joannes",Falconis
+9992220586401488,engraver,"Denique, Petrus Augustinus",Falconis
+9992220586401488,engraver,"Harrewijn, François",Falconis
+9992220529701488,professor,"Hoecx, Lambertus",Porci
+9992220529701488,professor,"Page, Martinus",Porci
+9992220529701488,student,"Van der Stucken, Petrus Celestinus",Porci
+9992220529701488,engraver,"Verhoeven, Joannes",Porci
+9992220680601488,professor,"Mennekens, Arnoldus",Porci
+9992220680601488,professor,"Du Bois, Nicolas",Porci
+9992220680601488,student,"Wustenraedt, Adrianus",Porci
+9992220680601488,engraver,"Boel, Quirin",Porci
+9992220680601488,engraver,"de Gosen, Hieronymus Iacobus",Porci
+9992220680601488,engraver,"Rucholle, Peeter",Porci
+9992222391301488,student,"Gijsens, Martinus",Porci
+9992221654601488,professor,"Wuyts, Petrus",Porci
+9992221654601488,student,"van Muijsen, Aegidius",Porci
+9992221650701488,professor,"Wuyts, Petrus",Porci
+9992221650701488,student,"van Muijsen, Aegidius",Porci
+9992221650701488,engraver,"Becker, Charles",Porci
+9992221650701488,engraver,"Denique, Petrus Augustinus",Porci
+9992221650701488,engraver,"Harrewijn, François",Porci
+9992223592201488,student,"Stas, Joannes",Porci
+9992223592201488,engraver,"Becker, Charles",Porci
+9992223582801488,professor,"Simons, Antonius",Porci
+9992223582801488,student,"Stas, Joannes",Porci
+9992223582801488,engraver,"Becker, Charles",Porci
+9992223573501488,engraver,"Loemans, Arnold",Porci
+9992223573501488,engraver,"Wyckmans, François",Porci
+9992224302001488,professor,"van Leempoel, Willem Walric",Porci
+9992224302001488,engraver,"Becker, Charles",Porci
+9992225265001488,student,"Reijnaerts, Christianus",Falconis
+9992225573501488,professor,"Bermyn, Joannes Baptista",Lilii
+9992225573501488,student,"Deboeck, Bernardus Josephus",Lilii
+9992225794601488,professor,"Lamine, Nicolaus",Castri
+9992225794601488,professor,"Vande Cruys, Sebastianus",Castri
+9992225794601488,student,"van Bommel, Cornelius",Castri
+9992225794601488,engraver,"Loemans, Arnold",Castri
+9992225794601488,engraver,"Wyckmans, François",Castri
+9992225794601488,engraver,"Haye, Michael",Castri
+9992225794601488,engraver,"Huybrechts, Peeter",Castri
+9992225794601488,engraver,"Boel, Quirin",Castri
+9992225794601488,engraver,"Blendeff, Lambert",Castri
+9992225794601488,engraver,"Bolswert, Boëtius Adamsz",Castri
+9992225787101488,professor,"Stevenot, Joannes",Porci
+9992225787101488,engraver,"Haye, Michael",Porci
+9992227193601488,professor,"van Billoen, Philippus",Falconis
+9992227193601488,student,"Marij, Maximilianus Emmanuel",Falconis
+9992227193601488,engraver,"Denique, Petrus Augustinus",Falconis
+9992227193601488,engraver,"Thomas, Jan",Falconis
+9992227193601488,engraver,"Loemans, Arnold",Falconis
+9992227193601488,engraver,"Haye, Michael",Falconis
+9992238364601488,professor,"Cinck, Antonius",Porci
+9992238364601488,professor,"Du Bois, Natalis",Porci
+9992238364601488,student,"Dues, Arnoldus Godefridus",Porci
+9992238364601488,engraver,"Haye, Michael",Porci
+9992238550601488,professor,"Lauvaux, Joannes",Castri
+9992238550601488,student,"Wauters, Gisbertus",Castri
+9992238550601488,engraver,"Denique, Petrus Augustinus",Castri
+9992238550601488,engraver,"Harrewijn, François",Castri
+9992239103601488,professor,"Huygens, Gommarus",Falconis
+9992239103601488,student,"Colaert, Joannes",Falconis
+9992239103601488,engraver,"van Merlen, Theodor Joannes",Falconis
+9992239103601488,engraver,"Quellinus, Erasmus",Falconis
+9992239103601488,engraver,"Haye, Michael",Falconis
+9992239103601488,engraver,"de Passe, Crispijn",Falconis
+9992239103601488,engraver,"de Hollander, Gaspar",Falconis
+9992239103601488,engraver,"de Gosen, Hieronymus Iacobus",Falconis
+9992238994801488,professor,"Eyben, Arnoldus",Porci
+9992238994801488,professor,"de Neve, Adrianus",Porci
+9992238994801488,student,"Huijgen, Thomas",Porci
+9992238992201488,professor,"Cinck, Antonius",Porci
+9992238992201488,professor,"Du Bois, Natalis",Porci
+9992238992201488,student,"Dues, Arnoldus Godefridus",Porci
+9992238872201488,professor,"Cinck, Antonius",Porci
+9992238872201488,student,"Dues, Arnoldus Godefridus",Porci
+9992238865401488,professor,"Du Bois, Natalis",Porci
+9992238865401488,student,"Dues, Arnoldus Godefridus",Porci
+9992228007701488,professor,"Verlaine, Carolus",Porci
+9992228007701488,professor,"Page, Martinus",Porci
+9992228007701488,student,"De Libotton, Joannes Josephus",Porci
+9992228007701488,engraver,"Verhoeven, Joannes",Porci
+9992228007701488,engraver,"Blendeff, Lambert",Porci
+9992228007701488,engraver,"Denique, Petrus Augustinus",Porci
+9992228007701488,engraver,"Haye, Michael",Porci
+9992228007701488,engraver,"Huybrechts, Peeter",Porci
+9992228576901488,student,"van Beynen, Waltherus",Porci
+9992228576901488,engraver,"Verhoeven, Joannes",Porci
+9992228576901488,engraver,"Harrewijn, François",Porci
+9992228576901488,engraver,"Denique, Petrus Augustinus",Porci
+9992228573401488,professor,"Sauvage, Joannes Petrus",Falconis
+9992228573401488,student,"Schruers, Joannes Cyprianus",Falconis
+9992228573401488,engraver,"Becker, Charles",Falconis
+9992228090401488,student,"Lelievre, Josephus",Porci
+9992228090401488,engraver,"Becker, Charles",Porci
+9992228088701488,student,"Lelievre, Josephus",Porci
+9992228088701488,engraver,"Becker, Charles",Porci
+9992228440101488,student,"Lelievre, Josephus",Porci
+9992228440101488,engraver,"Becker, Charles",Porci
+9992228435401488,student,"Jacobi, Joannes",Porci
+9992228435401488,engraver,"Becker, Charles",Porci
+9992228433301488,professor,"Fortune, Nicolaus",Porci
+9992228433301488,student,"Duquesne, Robertus Josephus",Porci
+9992228433301488,engraver,"Becker, Charles",Porci
+9992229309201488,professor,"van Leempoel, Willem Walric",Porci
+9992229309201488,student,"Brouwers, P. M",Porci
+9992229308001488,professor,"Van der Linden, Petrus Bernardus",Porci
+9992229308001488,student,"Le Lievre, Joachim",Porci
+9992229308001488,engraver,"Becker, Charles",Porci
+9992229609401488,professor,"van Damme, Joannes",Castri
+9992229609401488,student,"Claude, Guilielmus",Castri
+9992229609401488,engraver,"Verhoeven, Joannes",Castri
+9992229609401488,engraver,"Bolswert, Boëtius Adamsz",Castri
+9992239580201488,professor,"Mennekens, Arnoldus",Porci
+9992239580201488,student,"Collet, Jacobus",Porci
+9992239418601488,professor,"Van Audenrode, Petrus",Porci
+9992239418601488,student,"Smeisters, Wilhelmus",Porci
+9992239418601488,engraver,"Blendeff, Lambert",Porci
+9992239418601488,engraver,"Becker, Charles",Porci
+9992239531301488,professor,"de Meezemaker, Josephus Martinus Antonius",Lilii
+9992239531301488,student,"Moers, Joannes",Lilii
+9992239531301488,engraver,"Denique, Petrus Augustinus",Lilii
+9992241201701488,professor,"Forgeur, Josephus",Lilii
+9992241201701488,student,"Goubau, Eugenius",Lilii
+9992241201701488,engraver,"Denique, Petrus Augustinus",Lilii
+9992241201701488,engraver,"Becker, Charles",Lilii
+9992241185901488,professor,"Roucourt, Joannes",Castri
+9992241185901488,engraver,"de Gosen, Hieronymus Iacobus",Castri
+9992241185901488,engraver,"Verhoeven, Joannes",Castri
+9992241185901488,engraver,"Boel, Quirin",Castri
+9992241172901488,professor,"Blanche, Andreas",Lilii
+9992241172901488,professor,"Wauckier, Joannes Baptista",Lilii
+9992241172901488,student,"van Schoor, Dionisius",Lilii
+9992241172901488,engraver,"Blendeff, Lambert",Lilii
+9992241172901488,engraver,"Loemans, Arnold",Lilii
+9992241172901488,engraver,"Wyckmans, François",Lilii
+9992241391701488,professor,"Vrammout, Petrus Josephus",Lilii
+9992241391701488,professor,"Forgeur, Josephus",Lilii
+9992241391701488,student,"Jonckers, Antonius Josephus",Lilii
+9992241391701488,engraver,"Verhoeven, Joannes",Lilii
+9992241391701488,engraver,"Becker, Charles",Lilii
+9992241391701488,engraver,"Denique, Petrus Augustinus",Lilii
+9992242003001488,professor,"Heijlen, Petrus Josephus",Falconis
+9992242003001488,student,"Ullens, Gaspar",Falconis
+9992242003001488,engraver,"Denique, Petrus Augustinus",Falconis
+9992242003001488,engraver,"Becker, Charles",Falconis
+9992242003001488,engraver,"Harrewijn, François",Falconis
+9992241898401488,professor,"Hermans, Carolus",Falconis
+9992241898401488,professor,"Minckelers, Jan-Pieter",Falconis
+9992241898401488,student,"Sproclants, Joannes Libertus",Falconis
+9992243101701488,professor,"Engelbert, Antonius Josephus",Lilii
+9992243101701488,professor,"Cornet, Hubertus",Lilii
+9992243101701488,student,"Borghs, Guilielmus",Lilii
+9992246369501488,professor,"Sauvage, Joannes Petrus",Falconis
+9992246369501488,student,"Bricoult, Petrus Josephus",Falconis
+9992246345201488,professor,"Scheppers, Joannes Baptista",Porci
+9992246345201488,professor,"Houbraken, Judocus",Porci
+9992246345201488,student,"Vanden Kerckhoven, Daniel",Porci
+9992246345201488,engraver,"Boel, Quirin",Porci
+9992246345201488,engraver,"de Gosen, Hieronymus Iacobus",Porci
+9992246345201488,engraver,"Rucholle, Peeter",Porci
+9992246804101488,professor,"Schiets, Judocus",Castri
+9992246804101488,student,"De Noefbourgh, Joannes Franciscus Josephus",Castri
+9992246804101488,engraver,"Loemans, Arnold",Castri
+9992246804101488,engraver,"Wyckmans, François",Castri
+9992246804101488,engraver,"Haye, Michael",Castri
+9992246897201488,professor,"Huart, Philippus",Porci
+9992246897201488,professor,"Schadaeus, Joannes",Porci
+9992246897201488,student,"de Lerze, Anthonius",Porci
+9992247586101488,professor,"Verlaine, Carolus",Porci
+9992247586101488,professor,"Page, Martinus",Porci
+9992247586101488,student,"Van Nuffel, Joannes",Porci
+9992247586101488,engraver,"Denique, Petrus Augustinus",Porci
+9992247586101488,engraver,"Blendeff, Lambert",Porci
+9992249305001488,student,"Mormael, Joannes Baptista",Porci
+9992249305001488,engraver,"Becker, Charles",Porci
+9992249505501488,student,"Misonne, Augustus Josephus",Porci
+9992249505501488,engraver,"Becker, Charles",Porci
+9992249588801488,professor,"Verberght, Joannes Franciscus",Porci
+9992249588801488,professor,"Deckers, Gerardus",Porci
+9992249588801488,student,"Lodewijckx, Dominicus Josephus",Porci
+9992249588801488,engraver,"Denique, Petrus Augustinus",Porci
+9992249588801488,engraver,"Harrewijn, François",Porci
+9992249573501488,professor,"van Billoen, Philippus",Falconis
+9992249573501488,student,"De Moitemont, Nicolaus Josephus Maximilianus",Falconis
+9992249564201488,professor,"Petit, Hermannus Josephus",Falconis
+9992249564201488,professor,"Ghenne, Thomas Lambertus",Falconis
+9992249564201488,student,"Le Page, Guilielmus",Falconis
+9992249564201488,engraver,"Verhoeven, Joannes",Falconis
+9992250087401488,student,"Stapleaux, Hendricus",Lilii
+9992250087401488,engraver,"Boel, Quirin",Lilii
+9992250087401488,engraver,"de Gosen, Hieronymus Iacobus",Lilii
+9992250087401488,engraver,"Rucholle, Peeter",Lilii
+9992250087401488,engraver,"de Jode, Pieter",Lilii
+9992196166601488,student,"Verspecht, Henricus",Falconis
+9992196166601488,engraver,"Blendeff, Lambert",Falconis
+9992196166601488,engraver,"Haye, Michael",Falconis
+9992196026501488,professor,"Page, Martinus",Porci
+9992196026501488,professor,"van Hamont, Christianus",Porci
+9992196026501488,student,"Petit-Jean, Gaspar Josephus",Porci
+9992196026501488,engraver,"Verhoeven, Joannes",Porci
+9992196026501488,engraver,"Boel, Quirin",Porci
+9992251595401488,professor,"Heijlen, Petrus Josephus",Falconis
+9992251595401488,student,"Gelders, Jacobus Josephus Emmanuel",Falconis
+9992251595401488,engraver,"Verhoeven, Joannes",Falconis
+9992251595401488,engraver,"Denique, Petrus Augustinus",Falconis
+9992251595401488,engraver,"Harrewijn, François",Falconis
+9992251595401488,engraver,"Becker, Charles",Falconis
+9992251672801488,professor,"Petit, Hermannus Josephus",Falconis
+9992251672801488,student,"Van Aerschot, Michael",Falconis
+9992251672801488,engraver,"Fruytiers, Lodewyck Joseph",Falconis
+9992251672801488,engraver,"Denique, Petrus Augustinus",Falconis
+9992252579401488,professor,"Verlaine, Carolus",Porci
+9992252579401488,professor,"Van Peteghem, Joannes Guilielmus",Porci
+9992252883301488,student,"Rossi, Carolus Hieronymus Victor",Castri
+9992252883301488,engraver,"Verhoeven, Joannes",Castri
+9992253783001488,student,"Rossi, Carolus Hieronymus Victor",Castri
+9992253783001488,engraver,"Becker, Charles",Castri
+9992253682801488,professor,"Verheyden, Engelbertus",Castri
+9992253682801488,student,"Rossi, Carolus Hieronymus Victor",Castri
+9992253682801488,engraver,"Denique, Petrus Augustinus",Castri
+9992253682801488,engraver,"Becker, Charles",Castri
+9992253682801488,engraver,"Blendeff, Lambert",Castri
+9992254699401488,professor,"Lippens, Joannes Franciscus",Castri
+9992254699401488,professor,"Verheyden, Engelbertus",Castri
+9992254699401488,student,"Rossi, Carolus Hieronymus Victor",Castri
+9992254699401488,engraver,"Denique, Petrus Augustinus",Castri
+9992254699401488,engraver,"Becker, Charles",Castri
+9992255197101488,professor,"Bosch, Jacobus",Castri
+9992255197101488,professor,"Verheyden, Engelbertus",Castri
+9992255197101488,student,"Rossi, Carolus Hieronymus Victor",Castri
+9992255197101488,engraver,"Denique, Petrus Augustinus",Castri
+9992255197101488,engraver,"Becker, Charles",Castri
+9992256102601488,professor,"Bosch, Jacobus",Castri
+9992256102601488,professor,"Verheyden, Engelbertus",Castri
+9992256102601488,student,"Rossi, Carolus Hieronymus Victor",Castri
+9992256102601488,engraver,"Denique, Petrus Augustinus",Castri
+9992256102601488,engraver,"Becker, Charles",Castri
+9992256102601488,engraver,"Harrewijn, François",Castri
+9992256608701488,student,"De Goes, Carolus",Castri
+9992276681901488,student,"De Goes, Carolus",Castri
+9992276679901488,student,"De Goes, Carolus",Castri
+9992276677401488,student,"De Goes, Carolus",Castri
+9992276677401488,engraver,"Becker, Charles",Castri
+9992276579101488,student,"De Goes, Carolus",Castri
+9992276576501488,student,"De Goes, Carolus",Castri
+9992276575601488,student,"De Goes, Carolus",Castri
+9992276573901488,student,"De Goes, Carolus",Castri
+9992276749601488,student,"De Goes, Carolus",Castri
+9992276739201488,student,"De Goes, Carolus",Castri
+9992256704701488,professor,"Jacquet, Servatius Josephus",Falconis
+9992256589701488,professor,"Verlat, Mattheus",Porci
+9992256589701488,professor,"van Leempoel, Willem Walric",Porci
+9992256589701488,student,"Mannaij, Joannes Petrus",Porci
+9992256589701488,student,"Van Vergelo, Philippus",Porci
+9992276735001488,professor,"van Haecht, Joannes",Falconis
+9992276735001488,student,"Hermans, Thomas",Falconis
+9992276735001488,engraver,"Verhoeven, Joannes",Falconis
+9992251687801488,professor,"Du Chesne, Andreas",Falconis
+9992251687801488,student,"Bolle, Petrus",Falconis
+9992251687801488,engraver,"Wyckmans, François",Falconis
+9992251687801488,engraver,"van Lisebetten, Peter",Falconis
+9992251687801488,engraver,"de Passe, Crispijn",Falconis
+9992282003601488,professor,"Moituyer, Matthaeus",Castri
+9992282003601488,professor,"Tambuyser, Servatius",Castri
+9992282003601488,student,"Schandelius, Tilmannus",Castri
